@@ -97,7 +97,7 @@ distributed as a single, portable `zip file`_ that is updated weekly.
 
 See the :ref:`FAQ <Licenses>` for details on the open source licenses.
 
-**Project Sharing**
+**Sharing a Project**
 
 -----------------------------------------------
 
@@ -132,8 +132,7 @@ repositories with version control like **GitHub**.
 ==================================== ===========================================
                      
 
-.. centered:: **Folder Structure**
-.. centered:: required prefix shown in brackets
+.. centered:: Folder Structure \n required prefix shown in brackets
 
 .. code-block:: bash
 
