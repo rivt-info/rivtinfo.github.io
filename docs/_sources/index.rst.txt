@@ -27,36 +27,37 @@ Home
 .. |space8| unicode:: U+00A0 U+00A0 U+00A0 U+00A0 U+00A0 U+00A0 U+00A0 U+00A0 U+00A0 U+00A0 U+00A0 U+00A0
 
 .. |rivt_logo| image:: _static/img/rivt-finalb.png
-   :width: 70px
+   :width: 60px
    :align: middle
    :target: https://pypi.org/project/rivtlib      
 
-.. |rivtdev_logo| image:: _static/img/rvpython.jpg
-   :width: 70px
-   :align: middle
-   :target: https://github.com/rivt-info/rivtStudio/releases/latest
-
-.. |git_logo| image:: _static/img/githubsrch.png
-   :width: 45px
-   :align: middle
-   :target: :ref:`GitHub search <search-interface>`
    
-.. |open_logo| image:: _static/img/openmod2.png
-   :width: 45px
-   :align: middle
-   :target:  https://openmodels.engineering 
-
-
 .. |conda_logo| image:: _static/img/conda.png
-   :width: 45px
+   :width: 60px
    :align: middle
    :target: https://www.anaconda.com/docs/getting-started/concepts/anaconda-or-miniconda#miniconda
 
 .. |codium_logo| image:: _static/img/codium.png
-   :width: 45px
+   :width: 60px
    :align: middle
    :target: <https://vscodium.com/>
+
+.. |rivtdev_logo| image:: _static/img/rvpython.jpg
+   :width: 60px
+   :align: middle
+   :target: https://github.com/rivt-info/rivtStudio/releases/latest
+
+.. |git_logo| image:: _static/img/githubsrch.png
+   :width: 60px
+   :align: middle
+   :target: :ref:`GitHub search <search-interface>`
    
+.. |open_logo| image:: _static/img/openmod2.png
+   :width: 60px
+   :align: middle
+   :target:  https://openmodels.engineering 
+
+
 
 .. _rivt: https://github.com/rivt-info/rivtStudio/releases/latest
 .. _rivtlib.py: https://pypi.org/project/rivtlib
