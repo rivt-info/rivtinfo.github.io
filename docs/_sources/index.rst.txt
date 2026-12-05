@@ -82,7 +82,7 @@ an example of an HTML *rivt doc*. Other examples of *rivt files* and *docs* are
 The program is developed using several open source components and
 distributed as a single, portable `zip file`_ that is updated weekly.
 
-**| rivt Components |**
+**rivt Components**
 
 .. table:: 
    :class: v-align-middle
@@ -97,14 +97,16 @@ distributed as a single, portable `zip file`_ that is updated weekly.
 
 See the :ref:`FAQ <Licenses>` for details on the open source licenses.
 
-**| Project Sharing |**
+**Project Sharing**
 
-A *rivt project* is a group of Python, text, PDF and image files organized in a
-*rivt* folder structure. By limiting file types, a high level of security is
-ensured when sharing. The entire project or only parts of a *rivt file* may be
-shared, using *rivt markup* features. Projects and files may be distributed
-through cloud databases like *Google Drive*, or through account based
-repositories with version control like *GitHub*.
+-----------------------------------------------
+
+A **rivt project** is a group of text, PDF and image files organized in a
+**rivt project folder**. By limiting the file types, a high level of security
+is ensured when sharing. Using **rivt markup** designated sections of 
+**rivt files** may be exported for sharing. Projects and files may be distributed
+through cloud databases like **Google Drive**, or through account-registered
+repositories with version control like **GitHub**.
 
 .. table:: 
    :class: v-align-middle
@@ -115,22 +117,26 @@ repositories with version control like *GitHub*.
    | |git_logo| |spaces| :ref:`GitHub search <search-interface>` - interface for finding public *rivt* files on GitHub       |
    +-------------------------------------------------------------------------------------------------------------------------+
 
-**| File and Folder Naming Conventions |**
+**File and Folder Naming Conventions**
 
-=================================== =================================================================================
-Folder or File Name                     Description
-=================================== =================================================================================
-**rivt-** project_name               The enclosing folder for a *rivt* project
-**rvreport-** report_folder_name     The enclosing folder for a *rivt* report 
-**rvhandbk-** handbook_folder_name   The enclosing folder for a *rivt* handbook 
-**rvDSS-** file_name.py              *rivt* file that generates a *rivt* doc - the basic unit of a *rivt* report
-=================================== =================================================================================
+-----------------------------------------------
+
+==================================== ===========================================
+[Folder] or File Name                  Description
+==================================== ===========================================
+required prefix in bold                
+[**rivt-** project_name]               *rivt* project folder
+[**rvreport-** report_name]            *rivt* report folder
+[**rvhandbk-** handbook_name]          *rivt* handbook folder 
+[**_rvpublic-** report_name]           *rivt* generated public report folder
+**rvDSS-** file_name.py                *rivt* file - generates a *rivt* doc 
+==================================== ===========================================
                      
-**| Folder Structure |**
+**Folder Structure**
 
-The high level *rivt* folder structure is shown below. Mulitple reports and
-handbooks may be included in a single project. See :ref:`here <complete-folders>`
-for the expanded folder structure.
+-----------------------------------------------
+
+The *rivt*  top level folder structure is shown below. 
 
 .. code-block:: bash
 
@@ -156,6 +162,9 @@ for the expanded folder structure.
                ├── [bk1-]chapter name/       chapter folder                 
                ├── [bk2-]chapter name/       chapter folder 
                └── [bk3-]chapter name/       chapter folder
+
+Mulitple reports and handbooks may be included in a single project. See
+:ref:`here <complete-folders>` for the expanded folder structure.
 
 *rivt* was developed because there are :ref:`many benefits <rvmotivation>` to
 freely sharing live, editable engineering documents. For questions and 
