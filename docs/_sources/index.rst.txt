@@ -117,23 +117,15 @@ repositories with version control like *GitHub*.
 
 **File and Folder Naming Conventions**
 
-.. table:: 
-   :class: v-align-middle
-        
-   +-----------------------------------------------------------------------------------------------------------+
-   | |space2| **rivt-** project_name - The enclosing folder for a *rivt* project                               |
-   +-----------------------------------------------------------------------------------------------------------+
-   | |space4| **rvreport-** report_folder_name - The enclosing folder for a *rivt* report                      |
-   |                                                                                                           |    
-   | |space4| **rvhandbk-** handbook_folder_name - The enclosing folder for a *rivt* handbook                  |
-   +-----------------------------------------------------------------------------------------------------------+
-   | |space8| **rvDSS-** file_name.py - A file that generates a *rivt* doc - the basic unit of a *rivt* report |
-   |                                                                                                           |    
-   | |space8| **rvrun-** file_name.py - A Python script that extends *rivt* functionality                      |
-   |                                                                                                           |    
-   | |space8| **rvtask-** file_name.shelltype - A shell file that runs external programs                       |
-   +-----------------------------------------------------------------------------------------------------------+
-
+=================================== =================================================================================
+Folder or File Name                     Description
+=================================== =================================================================================
+**rivt-** project_name               The enclosing folder for a *rivt* project
+**rvreport-** report_folder_name     The enclosing folder for a *rivt* report 
+**rvhandbk-** handbook_folder_name   The enclosing folder for a *rivt* handbook 
+**rvDSS-** file_name.py              *rivt* file that generates a *rivt* doc - the basic unit of a *rivt* report
+=================================== =================================================================================
+                     
 **Folder Structure**
 
 The high level *rivt* folder structure is shown below. Mulitple reports and
