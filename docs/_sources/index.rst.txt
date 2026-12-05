@@ -31,15 +31,10 @@ Home
    :align: middle
    :target: https://pypi.org/project/rivtlib      
 
-.. |studio_logo| image:: _static/img/rvstudio2.jpg
+.. |rivtdev_logo| image:: _static/img/rvpython.jpg
    :width: 70px
    :align: middle
    :target: https://github.com/rivt-info/rivtStudio/releases/latest
-
-.. |remote_logo| image:: _static/img/rvremote.png
-   :width: 70px
-   :align: middle
-   :target: https://github.com/rivtlib-dev/rivtlib
 
 .. |git_logo| image:: _static/img/githubsrch.png
    :width: 45px
@@ -52,93 +47,126 @@ Home
    :target:  https://openmodels.engineering 
 
 
-*rivt* is an open source `Python <https://www.python.org/>`_ project for
-writing and sharing live engineering documents and their sources. Python
-knowledge isn't necessary, but knowing or learning it can increase *rivt*
-capabilities. 
+.. |conda_logo| image:: _static/img/conda.png
+   :width: 45px
+   :align: middle
+   :target: https://www.anaconda.com/docs/getting-started/concepts/anaconda-or-miniconda#miniconda
 
+.. |codium_logo| image:: _static/img/codium.png
+   :width: 45px
+   :align: middle
+   :target: <https://vscodium.com/>
+   
 
-.. table:: 
-   :class: v-align-middle
-      
-   +------------------------------------------------------------------------------------------------------------------------+
-   | |rivt_logo| |spaces| `rivtlib`_ is a library for processing *rivt* Python files. ( `rivtlib source`_ )                 |
-   +------------------------------------------------------------------------------------------------------------------------+
-
-*rivtlib* is distributed  under the `MIT open source license <https://opensource.org/license/mit>`_ (:ref:`FAQ <Licenses>` ) .
-
-.. table:: 
-   :class: v-align-middle
-      
-   +-----------------------------------------------------------------------------------------------------------------------+
-   | |studio_logo| |spaces| `rivtStudio`_  is a portable, desktop publishing environment. ( `rivtStudio downloads`_ )      |
-   +-----------------------------------------------------------------------------------------------------------------------+
-
-1. *rivtStudio-Codium* uses `VSCodium <https://vscodium.com/>`_   
-2. *rivtStudio-Pyzo* uses `Pyzo <https://pyzo.org/>`_ . 
-
-.. table:: 
-   :class: v-align-middle
-      
-   +-----------------------------------------------------------------------------------------------------------------+
-   | |remote_logo| |spaces| `rivtRemote`_ is *rivtStudio* running in a browser  ( `rivtRemote container`_ )          |
-   +-----------------------------------------------------------------------------------------------------------------+
-
-1. *rivtRemote-CodeSpaces* runs in `GitHub Codespaces <https://github.com/features/codespaces/>`_ .  
-
+.. _rivt: https://github.com/rivt-info/rivtStudio/releases/latest
+.. _rivtlib.py: https://pypi.org/project/rivtlib
 .. _rivtlib source: https://pypi.org/project/rivtlib/
-.. _rivtStudio downloads: https://github.com/rivt-info/rivtStudio/releases/latest
-.. _rivtRemote container: https://github.com/rivtlib-dev/rivtStudio-devcontainer-1.0.0a20
-
-.. _rivtlib: https://pypi.org/project/rivtlib
-.. _rivtStudio: https://github.com/rivt-info/rivtStudio/releases/latest
-.. _rivtRemote: https://pypi.org/project/rivtlib
+.. _zip file: https://github.com/rivt-info/rivtStudio/releases/latest
+.. _Miniconda: https://www.anaconda.com/docs/getting-started/concepts/anaconda-or-miniconda#miniconda
+.. _VSCodium: <https://vscodium.com/>
+.. _openModels: https://openmodels.engineering
+.. _Matlab: https://www.mathworks.com/products/matlab.html
+.. _Matlab runtime: https://www.mathworks.com/products/compiler/matlab-runtime.html
+.. _MathCad: https://www.mathcad.com/
 .. _openModels: https://openmodels.engineering
 
-**Sharing**
+
+*rivt* is an open source program, similar to `Matlab`_ or `MathCad`_ ,
+designed for writing and sharing live engineering documents and their sources.
+It may be run in conjunction with GenAI or as a standalone desktop tool.
+*rivt* documents are formatted as text, PDF and HTML files. This user
+manual is an example of an HTML *rivt doc*.
+
+The program was developed using several open source components and is
+distributed as a single, portable `zip file`_ that is updated weekly. Other
+examples of *rivt files* and *docs* are :ref:`here <rivt-tutor>`.
+
+**rivt Components**
 
 .. table:: 
    :class: v-align-middle
       
-   +------------------------------------------------------------------------------------------------------------------------+
-   | |open_logo| |spaces| `openModels`_ - online database of shared model and document files ( including *rivt* )           |
-   |                                                                                                                        |
-   | |git_logo| |spaces| :ref:`GitHub search <search-interface>` - find public *rivt* files on GitHub                       |
-   +------------------------------------------------------------------------------------------------------------------------+
+   +----------------------------------------------------------------------------------------------------------+   
+   | |rivtdev_logo| |spaces| `rivtlib.py`_ is the Python library, similar in function to the Matlab runtime.  |
+   +----------------------------------------------------------------------------------------------------------+
+   | |conda_logo| |spaces| `Miniconda`_ and libraries is the Python distribution.                             |
+   +----------------------------------------------------------------------------------------------------------+
+   | |codium_logo| |spaces| `VSCodium`_ and extensions is the user interface                                  | 
+   +----------------------------------------------------------------------------------------------------------+
 
+See the :ref:`FAQ <Licenses>` for details on the open source licenses.
 
-*rivt* documents are generated from Python files and folders designed for open source
-sharing and distributed through cloud databases like *Google Drive* that are
-simple to access, or through public repositories like *GitHub* that provide
-version control and automation.
+**Project Sharing**
 
+A *rivt project* is a group of Python, text, PDF and image files organized in a
+*rivt* folder structure. By limiting file types, a high level of security is
+ensured when sharing. The entire project or only parts of a *rivt file* may be
+shared, using *rivt markup* features. Projects and files may be distributed
+through cloud databases like *Google Drive*, or through account based
+repositories with version control like *GitHub*.
 
-**rivt Files and Folders**
+.. table:: 
+   :class: v-align-middle
+      
+   +-------------------------------------------------------------------------------------------------------------------------+
+   | |open_logo| |spaces| `openModels`_ - online Google Drive database of shared models and files ( including *rivt* )       |
+   +-------------------------------------------------------------------------------------------------------------------------+
+   | |git_logo| |spaces| :ref:`GitHub search <search-interface>` - interface for finding public *rivt* files on GitHub       |
+   +-------------------------------------------------------------------------------------------------------------------------+
+
+**File and Folder Naming Conventions**
 
 .. table:: 
    :class: v-align-middle
         
-   +------------------------------------------------------------------------------------------------------------------------+
-   | |space2| **rivt-project_folder_name** - The enclosing folder for a *rivt* project                                      |
-   +------------------------------------------------------------------------------------------------------------------------+
-   | |space4| **rvreport-report_folder_name** - The enclosing folder for a *rivt* report                                    |
-   |                                                                                                                        |    
-   | |space4| **rvhandbk-handbook_folder_name** - The enclosing folder for a *rivt* handbook                                |
-   +------------------------------------------------------------------------------------------------------------------------+
-   | |space8| **rvDDSS-file_name.py** - A file that generates a *rivt* doc - the basic unit of a *rivt* document report     |
-   |                                                                                                                        |    
-   | |space8| **rvscript-file_name.py** - A Pyhon file that extends *rivt* functionality                                    |
-   |                                                                                                                        |    
-   | |space8| **rvtask-file_name.shelltype** - A shell file that runs external programs                                     |
-   +------------------------------------------------------------------------------------------------------------------------+
+   +-----------------------------------------------------------------------------------------------------------+
+   | |space2| **rivt-** project_name - The enclosing folder for a *rivt* project                               |
+   +-----------------------------------------------------------------------------------------------------------+
+   | |space4| **rvreport-** report_folder_name - The enclosing folder for a *rivt* report                      |
+   |                                                                                                           |    
+   | |space4| **rvhandbk-** handbook_folder_name - The enclosing folder for a *rivt* handbook                  |
+   +-----------------------------------------------------------------------------------------------------------+
+   | |space8| **rvDSS-** file_name.py - A file that generates a *rivt* doc - the basic unit of a *rivt* report |
+   |                                                                                                           |    
+   | |space8| **rvrun-** file_name.py - A Python script that extends *rivt* functionality                      |
+   |                                                                                                           |    
+   | |space8| **rvtask-** file_name.shelltype - A shell file that runs external programs                       |
+   +-----------------------------------------------------------------------------------------------------------+
 
+**Folder Structure**
 
-Examples of *rivt files* and *docs* are :ref:`here <rivt-tutor>`. This user
-manual is written in *rivt*
+The high level *rivt* folder structure is shown below. Mulitple reports and
+handbooks may be included in a single project. See :ref:`here <complete-folders>`
+for the expanded folder structure.
+
+.. code-block:: bash
+
+    [rivt-]Project-Label/             project folder       
+         ├── .help/                        rivt help files
+         ├── .vscode/                      optional VSCodium settings
+         ├── .git                          optional git repository (removed when shared)
+         ├── README.txt                    rivt-generated report            
+         ├── [_rvpublic-Report-Label]/     rivt-generated selective public project        
+         ├── [rvreport-]Report-Label/      report folder                    
+            ├── [_published]/                 rivt-generated docs and reports
+            ├── [_rstdocs]/                   rivt-generated rst files
+            ├── [_rvstor]/                    rivt-generated source files
+            ├── [rvsrc]/                      author provided source files
+            ├── [rivtreport-]Label.py         report generating script
+            ├── [rv101-]filename1.py          rivt file
+            ├── [rv102-]filename2.py          rivt file       
+            └── [rv201-]filename3.py          rivt file     
+         └── [rvhandbk-]Book-Label/        handbook folder              
+               ├── [_pdfdocs]/               rivt-generated docs and report
+               ├── [_rstdocs]/               rivt-generated rst files
+               ├── [_rvstor]/                rivt-generated source files
+               ├── [bk1-]chapter name/       chapter folder                 
+               ├── [bk2-]chapter name/       chapter folder 
+               └── [bk3-]chapter name/       chapter folder
 
 *rivt* was developed because there are :ref:`many benefits <rvmotivation>` to
-writing and freely sharing live, editable engineering documents. For questions and 
-comments please send emails to questions@openmodels.engineering
+freely sharing live, editable engineering documents. For questions and 
+comments please send an email to questions.comments@openmodels.engineering
 
 .. raw:: html
 
@@ -153,8 +181,7 @@ comments please send emails to questions@openmodels.engineering
    :hidden:
 
    rvA01-overview.rst
-   rvB01-rivt.rst
+   rvB01-api.rst
    rvC01-publish.rst
-   rvD01-rivtstudio.rst
-   rvE01-aiwork.rst
-   rvF01-quickref.rst
+   rvD01-vscodium.rst
+   rvE01-quickref.rst

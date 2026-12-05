@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 
 
@@ -28,20 +27,21 @@
   </noscript>
   
   <!-- Loaded before other Sphinx assets -->
-  <link href="_static/styles/theme.css?digest=8878045cc6db502f8baf" rel="stylesheet" />
-<link href="_static/styles/pydata-sphinx-theme.css?digest=8878045cc6db502f8baf" rel="stylesheet" />
+  <link href="_static/styles/theme.css?digest=75c7c72ae941e8b558d8" rel="stylesheet" />
+<link href="_static/styles/pydata-sphinx-theme.css?digest=75c7c72ae941e8b558d8" rel="stylesheet" />
 
     <link rel="stylesheet" type="text/css" href="_static/pygments.css?v=8f2a1f02" />
     <link rel="stylesheet" type="text/css" href="_static/togglebutton.css?v=9c3e77be" />
     <link rel="stylesheet" type="text/css" href="_static/copybutton.css?v=76b2166b" />
-    <link rel="stylesheet" type="text/css" href="_static/sphinx-design.min.css?v=95c83b7e" />
+    <link rel="stylesheet" type="text/css" href="_static/sphinx-new-tab-link.css?v=d87cb1ac" />
+    <link rel="stylesheet" type="text/css" href="_static/sphinx-design.min.css?v=6a604523" />
     <link rel="stylesheet" type="text/css" href="_static/css/custom.css?v=ac1d8aaf" />
   
   <!-- So that users can add custom icons -->
-  <script src="_static/scripts/fontawesome.js?digest=8878045cc6db502f8baf"></script>
+  <script defer src="_static/scripts/fontawesome.js?digest=75c7c72ae941e8b558d8"></script>
   <!-- Pre-loaded scripts that we'll load fully later -->
-  <link rel="preload" as="script" href="_static/scripts/bootstrap.js?digest=8878045cc6db502f8baf" />
-<link rel="preload" as="script" href="_static/scripts/pydata-sphinx-theme.js?digest=8878045cc6db502f8baf" />
+  <link rel="preload" as="script" href="_static/scripts/bootstrap.js?digest=75c7c72ae941e8b558d8" />
+<link rel="preload" as="script" href="_static/scripts/pydata-sphinx-theme.js?digest=75c7c72ae941e8b558d8" />
 
     <script src="_static/jquery.js?v=5d32c60e"></script>
     <script src="_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
@@ -53,31 +53,39 @@
     <script>let toggleHintShow = 'Click to show';</script>
     <script>let toggleHintHide = 'Click to hide';</script>
     <script>let toggleOpenOnPrint = 'true';</script>
-    <script src="_static/togglebutton.js?v=1ae7504c"></script>
+    <script src="_static/togglebutton.js?v=b8b12719"></script>
     <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
-    <script src="_static/design-tabs.js?v=f930bc37"></script>
+    <script data-sd-tabs-storage-prefix="sphinx-design-tab-id-" src="_static/design-tabs.js?v=fcb327ea"></script>
     <script>DOCUMENTATION_OPTIONS.pagename = 'rvA02-run';</script>
+    <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
     <link rel="index" title="Index" href="genindex.html" />
     <link rel="search" title="Search" href="search.html" />
     <link rel="next" title="A.3 | Tutorial" href="rvA03-tutor.html" />
     <link rel="prev" title="A.1 | Start" href="rvA01-overview.html" />
   <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="color-scheme" content="light dark"/>
   <meta name="docsearch:language" content="en"/>
   <meta name="docsearch:version" content="" />
+  
+    
+    <script src="_static/searchtools.js"></script>
+    <script src="_static/language_data.js"></script>
+    <script src="searchindex.js"></script>
+  
   </head>
-  
-  
-  <body data-bs-spy="scroll" data-bs-target=".bd-toc-nav" data-offset="180" data-bs-root-margin="0px 0px -60%" data-default-mode="dark">
-
+  <body data-default-mode="dark">
   
   
   <div id="pst-skip-link" class="skip-link d-print-none"><a href="#main-content">Skip to main content</a></div>
+
   
   <div id="pst-scroll-pixel-helper"></div>
   
   <button type="button" class="btn rounded-pill" id="pst-back-to-top">
     <i class="fa-solid fa-arrow-up"></i>Back to top</button>
-
+  
+  
+  
   
   <dialog id="pst-search-dialog">
     
@@ -103,9 +111,9 @@
 </div>
 
   
-    <header class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
+    <header id="pst-header" class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
 <div class="bd-header__inner bd-page-width">
-  <button class="pst-navbar-icon sidebar-toggle primary-toggle" aria-label="Site navigation">
+  <button type="button" class="pst-navbar-icon sidebar-toggle primary-toggle" aria-label="Site navigation" aria-expanded="false" aria-controls="pst-primary-sidebar-modal">
     <span class="fa-solid fa-bars"></span>
   </button>
   
@@ -153,7 +161,7 @@
 
 
 <li class="nav-item ">
-  <a class="nav-link nav-internal" href="rvB01-rivt.html">
+  <a class="nav-link nav-internal" href="rvB01-api.html">
     B.1 | R-I-V-T
   </a>
 </li>
@@ -167,21 +175,14 @@
 
 
 <li class="nav-item ">
-  <a class="nav-link nav-internal" href="rvD01-rivtstudio.html">
-    D.1 | rivtStudio
+  <a class="nav-link nav-internal" href="rvD01-vscodium.html">
+    D.1 | VSCodium
   </a>
 </li>
 
 
 <li class="nav-item ">
-  <a class="nav-link nav-internal" href="rvE01-aiwork.html">
-    E.1 | AI Workflow
-  </a>
-</li>
-
-
-<li class="nav-item ">
-  <a class="nav-link nav-internal" href="rvF01-quickref.html">
+  <a class="nav-link nav-internal" href="rvE01-quickref.html">
     F.1 | Quick Reference
   </a>
 </li>
@@ -197,7 +198,7 @@
         <div class="navbar-item navbar-persistent--container">
           
 
-<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+<button type="button" class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
  <i class="fa-solid fa-magnifying-glass"></i>
  <span class="search-button__default-text">Search</span>
  <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
@@ -207,11 +208,18 @@
       
         <div class="navbar-item">
 
-<button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button pst-js-only" aria-label="Color mode" data-bs-title="Color mode"  data-bs-placement="bottom" data-bs-toggle="tooltip">
-  <i class="theme-switch fa-solid fa-sun                fa-lg" data-mode="light" title="Light"></i>
-  <i class="theme-switch fa-solid fa-moon               fa-lg" data-mode="dark"  title="Dark"></i>
-  <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto"  title="System Settings"></i>
-</button></div>
+<div class="theme-switch-container dropdown pst-js-only" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Color mode">
+  <button type="button" class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
+    <i class="theme-switch fa-solid fa-sun fa-lg" data-mode="light" title="Light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg" data-mode="dark" title="Dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto" title="System Settings"></i>
+  </button>
+  <ul class="dropdown-menu dropdown-menu-end">
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg me-1"></i>System Settings</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg me-1"></i>Light</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg me-1"></i>Dark</button></li>
+  </ul>
+</div></div>
       
     </div>
     
@@ -220,7 +228,7 @@
   
     <div class="navbar-persistent--mobile">
 
-<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+<button type="button" class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
  <i class="fa-solid fa-magnifying-glass"></i>
  <span class="search-button__default-text">Search</span>
  <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
@@ -229,7 +237,7 @@
   
 
   
-    <button class="pst-navbar-icon sidebar-toggle secondary-toggle" aria-label="Sections">
+    <button type="button" class="pst-navbar-icon sidebar-toggle secondary-toggle" aria-label="Sections" aria-expanded="false" aria-controls="pst-secondary-sidebar-modal">
       <span class="fa-solid fa-outdent"></span>
     </button>
   
@@ -243,7 +251,7 @@
       
       
       
-      <dialog id="pst-primary-sidebar-modal"></dialog>
+      <dialog id="pst-primary-sidebar-modal" tabindex="-1"></dialog>
       <div id="pst-primary-sidebar" class="bd-sidebar-primary bd-sidebar">
         
 
@@ -267,7 +275,7 @@
 
 
 <li class="nav-item ">
-  <a class="nav-link nav-internal" href="rvB01-rivt.html">
+  <a class="nav-link nav-internal" href="rvB01-api.html">
     B.1 | R-I-V-T
   </a>
 </li>
@@ -281,21 +289,14 @@
 
 
 <li class="nav-item ">
-  <a class="nav-link nav-internal" href="rvD01-rivtstudio.html">
-    D.1 | rivtStudio
+  <a class="nav-link nav-internal" href="rvD01-vscodium.html">
+    D.1 | VSCodium
   </a>
 </li>
 
 
 <li class="nav-item ">
-  <a class="nav-link nav-internal" href="rvE01-aiwork.html">
-    E.1 | AI Workflow
-  </a>
-</li>
-
-
-<li class="nav-item ">
-  <a class="nav-link nav-internal" href="rvF01-quickref.html">
+  <a class="nav-link nav-internal" href="rvE01-quickref.html">
     F.1 | Quick Reference
   </a>
 </li>
@@ -312,11 +313,18 @@
         
           <div class="navbar-item">
 
-<button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button pst-js-only" aria-label="Color mode" data-bs-title="Color mode"  data-bs-placement="bottom" data-bs-toggle="tooltip">
-  <i class="theme-switch fa-solid fa-sun                fa-lg" data-mode="light" title="Light"></i>
-  <i class="theme-switch fa-solid fa-moon               fa-lg" data-mode="dark"  title="Dark"></i>
-  <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto"  title="System Settings"></i>
-</button></div>
+<div class="theme-switch-container dropdown pst-js-only" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Color mode">
+  <button type="button" class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
+    <i class="theme-switch fa-solid fa-sun fa-lg" data-mode="light" title="Light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg" data-mode="dark" title="Dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto" title="System Settings"></i>
+  </button>
+  <ul class="dropdown-menu dropdown-menu-end">
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg me-1"></i>System Settings</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg me-1"></i>Light</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg me-1"></i>Dark</button></li>
+  </ul>
+</div></div>
         
       </div>
     
@@ -327,7 +335,7 @@
 <nav class="bd-docs-nav bd-links" aria-label="Docs">
     <p class="bd-links__title" role="heading" aria-level="1">Docs</p>
     <div class="bd-toc-item navbar-nav"><ul class="current nav bd-sidenav">
-<li class="toctree-l1 current active"><a class="current reference internal" href="#"><strong>A.2 |</strong> Run rivt</a></li>
+<li class="toctree-l1 current active"><a aria-current="page" class="current reference internal" href="#"><strong>A.2 |</strong> Run rivt</a></li>
 <li class="toctree-l1"><a class="reference internal" href="rvA03-tutor.html"><strong>A.3 |</strong> Tutorial</a></li>
 <li class="toctree-l1"><a class="reference internal" href="rvA04-exfile.html"><strong>A.4 |</strong> rivt Example File</a></li>
 <li class="toctree-l1"><a class="reference internal" href="rvA05-txtdoc.html"><strong>A.5 |</strong> TEXT doc</a></li>
@@ -370,7 +378,7 @@
     
     <li class="breadcrumb-item breadcrumb-home">
       <a href="index.html" class="nav-link" aria-label="Home">
-        <i class="fa-solid fa-home"></i>
+        <i class="fa-solid fa-house"></i>
       </a>
     </li>
     
@@ -397,35 +405,13 @@
 <h1><strong>A.2 |</strong> Run rivt<a class="headerlink" href="#a-2-run-rivt" title="Link to this heading">#</a></h1>
 <section id="summary">
 <span id="run-rivt"></span><h2><strong>[1]</strong> Summary<a class="headerlink" href="#summary" title="Link to this heading">#</a></h2>
-<p>This section covers installation of <em>rivt</em> and running examples. <em>rivt</em> files may be
-edited in a simple text processor and run from the command line but efficient
-editing and compiling is typically done in an <a class="reference internal" href="rvF02-terms.html#term-IDE"><span class="xref std std-term">IDE</span></a>. Any Python IDE may
-be used, but <em>VSCodium</em> with extensions is the IDE component used in
-<em>rivtStudio</em>.</p>
-<p>There are three ways to run <em>rivtlib</em>.</p>
-<ol class="arabic simple">
-<li><p>For most users the best way to get started is to download
-<em>rivtStudio</em>  (~1 GB zipped, ~2 GB expanded).
-For further details see <a class="reference internal" href="#rivt-studio"><span class="std std-ref">here</span></a>.</p></li>
-</ol>
-<p>#. For users familiar with Github or containers in general, a version of
-<em>rivtStudio</em> named <em>rivtRemote</em> may be run in the browser.
-Further details are <a class="reference internal" href="#rivt-remote"><span class="std std-ref">here</span></a>.</p>
-<ol class="arabic simple">
-<li><p>For users familiar with Python, the <em>rivtlib</em> packagemay be installed at the
-system level using <em>pip</em> or  <em>uv</em>. Further details are <a class="reference internal" href="#rivt-sys"><span class="std std-ref">here</span></a>.</p></li>
-</ol>
-<hr class="docutils" />
-</section>
-<section id="rivtstudio">
-<span id="rivt-studio"></span><h2><strong>[2]</strong> rivtStudio<a class="headerlink" href="#rivtstudio" title="Link to this heading">#</a></h2>
-<p>A typical <strong>rivtStudio</strong> layout for editing a <em>rivt file</em> is shown
-below.</p>
-<figure class="align-center" id="id3">
+<p>This section covers installation of <em>rivt</em> and running examples. A typical
+<strong>rivt</strong> layout is shown below.</p>
+<figure class="align-center" id="id1">
 <a class="dark-light reference internal image-reference" href="_images/vscode3a.png"><img alt="ide layout" class="dark-light" src="_images/vscode3a.png" style="width: 95%;" />
 </a>
 <figcaption>
-<p><span class="caption-text">rivt files and docs in <strong>VSCode</strong> (click on image to enlarge)</span><a class="headerlink" href="#id3" title="Link to this image">#</a></p>
+<p><span class="caption-text">rivt files and docs in <strong>VSCode</strong> (click on image to enlarge)</span><a class="headerlink" href="#id1" title="Link to this image">#</a></p>
 </figcaption>
 </figure>
 <ul class="simple">
@@ -439,17 +425,19 @@ below.</p>
 panel and in the text doc output. An example
 <em>rivt file</em>, <em>docs</em> and tutorial are <a class="reference internal" href="rvA03-tutor.html#rivt-tutor"><span class="std std-ref">here</span></a> and may be
 downloaded for local use</p>
-<p><strong>Install rivtStudio</strong></p>
-<p><em>rivtStudio</em>  may be downloaded from
+</section>
+<section id="download">
+<span id="download-rivt"></span><h2><strong>[2]</strong> Download<a class="headerlink" href="#download" title="Link to this heading">#</a></h2>
+<p><em>rivt</em>  may be downloaded from
 <a class="reference external" href="https://github.com/rivtlib-dev/rivtstudio/releases/" rel="noreferrer" target="_blank">Github</a>.
-The <em>rivtStudio</em> zip file naming convention uses semantic versioning. When an “a”
+The <em>rivt</em> zip file naming convention uses semantic versioning. When an “a”
 is appended it indicates an alpha release.</p>
 <div class="highlight-text notranslate"><div class="highlight"><pre><span></span>rivtStudio-major#.minor#.patch#
 </pre></div>
 </div>
 <p>The zip file contents must be unzipped into a directory with read-write access
 which is typically the users home folder or a flash drive. After unzipping,
-click the <em>rivtStudio</em> shortcut to open the interface.</p>
+click the <em>rivt</em> shortcut to open the interface.</p>
 <ul class="simple">
 <li><p>Open the rivt project folder.</p></li>
 <li><p>Accept the trust prompts as needed.</p></li>
@@ -461,100 +449,8 @@ file and output text, pdf or html docs, depending on the | PUBLISH | setting.
 See the <a class="reference internal" href="rvC01-publish.html#rivt-publish"><span class="std std-ref">publish settings</span></a> for details.</p>
 <p><em>rivtStudio</em> includes preinstalled extensions designed to simplify editing
 navigation and running <em>rivt files</em>. They are listed in
-<a class="reference internal" href="rvD01-rivtstudio.html#rivtstudio-settings"><span class="std std-ref">rivtStudio settings</span></a> and may be explored and
+<a class="reference internal" href="rvD01-vscodium.html#rivtstudio-settings"><span class="std std-ref">rivtStudio settings</span></a> and may be explored and
 modified in the interface.</p>
-<hr class="docutils" />
-</section>
-<section id="rivtremote">
-<span id="rivt-remote"></span><h2><strong>[3]</strong> rivtRemote<a class="headerlink" href="#rivtremote" title="Link to this heading">#</a></h2>
-<p>For users with a <a class="reference external" href="https://github.com" rel="noreferrer" target="_blank">GitHub</a> account or limitations
-on running local software, the best way to get started is to fork and run
-<a class="reference internal" href="#rivt-remote"><span class="std std-ref">rivtRemote</span></a> in a browser.</p>
-<p><a class="reference external" href="https://code.visualstudio.com/" rel="noreferrer" target="_blank">VSCode</a> is a customizable code editor that
-can be run locally or in the cloud. The cloud version of <em>VSCode</em> is referred
-to as a <a class="reference external" href="https://github.com/features/codespaces" rel="noreferrer" target="_blank">Codespace</a> . A
-<a class="reference internal" href="rvF02-terms.html#term-rivt-Codespace"><span class="xref std std-term">rivt Codespace</span></a> is a <em>VSCode</em> cloud environment with <em>rivt</em> extensions
-for editing and running <em>rivt files</em>.</p>
-<p>Codespaces are run in a personal GitHub account. When rivtstudiospace is forked
-into a personal account and run, an example rivt file is loaded. The example
-file may be run and edited in the Codespace and the rivt interface extensions
-may be explored.</p>
-<p>The first time a rivtstudiospace is run, it may take a few minutes to load and
-initialize the environment. After it is set up, it will load in a few seconds.
-The same delays apply to running a rivt file. The first time will be a minute
-or two to compile the Python files. Subsequent runs will be a few seconds. The
-rivtstudiospace environment is persistent and will save any changes made to the
-example files.</p>
-<p>Steps for running rivtstudiospace are provided in the README <a class="reference external" href="https://github.com/rivtlib-dev/rivtlib" rel="noreferrer" target="_blank">here</a>.</p>
-<figure class="align-center">
-<a class="dark-light reference internal image-reference" href="_images/codespace2.png"><img alt="rivt Codespace repo" class="dark-light" src="_images/codespace2.png" style="width: 90%;" />
-</a>
-</figure>
-<hr class="docutils" />
-</section>
-<section id="rivt-system">
-<span id="rivt-sys"></span><h2><strong>[4]</strong> rivt System<a class="headerlink" href="#rivt-system" title="Link to this heading">#</a></h2>
-<p><em>rivt</em> may be installed into a system level Python.</p>
-<aside class="topic">
-<p class="topic-title">Step 1. Install Python</p>
-<p>Install Python using <a class="reference external" href="https://www.python.org/downloads/" rel="noreferrer" target="_blank">Python installers</a>
-if not already installed. The minimum required version is Python 3.14.</p>
-</aside>
-<aside class="topic">
-<p class="topic-title">Step 2. install rivtlib and dependencies</p>
-<p>Install <em>rivtlib</em> and dependencies using pip</p>
-<div class="highlight-bash notranslate"><div class="highlight"><pre><span></span>pip<span class="w"> </span>install<span class="w"> </span>rivtlib
-</pre></div>
-</div>
-</aside>
-<p>A list of the installed dependencies is <a class="reference internal" href="rvF01-quickref.html#rivt-depend"><span class="std std-ref">here</span></a>.</p>
-<p><em>rivt</em> may also be installed and isolated environment using the <a class="reference external" href="https://docs.astral.sh/uv/" rel="noreferrer" target="_blank">uv package
-manager</a>. The primary advantage of <em>uv</em> is the
-simplicity of insalling and updating packages while keeping them isolated from
-the system Python.</p>
-<p><em>rivt-uv</em> installation is recommended for users with some familiarity with
-Python and programming.</p>
-<aside class="topic">
-<p class="topic-title">Step 1. Install uv</p>
-<p>Different methods for installing <em>uv</em> are described
-<a class="reference external" href="https://docs.astral.sh/uv/getting-started/installation/#pypi" rel="noreferrer" target="_blank">here</a>.</p>
-<p>The recommended method for installing <em>uv</em> is from the command line:</p>
-<p>Windows:</p>
-<div class="highlight-bash notranslate"><div class="highlight"><pre><span></span>winget<span class="w"> </span>install<span class="w"> </span>--id<span class="o">=</span>astral-sh.uv<span class="w">  </span>-e
-
-or
-
-powershell<span class="w"> </span>-ExecutionPolicy<span class="w"> </span>ByPass<span class="w"> </span>-c<span class="w"> </span><span class="s2">&quot;irm https://astral.sh/uv/install.ps1 | iex</span>
-</pre></div>
-</div>
-<p>macOS and Linux:</p>
-<div class="highlight-bash notranslate"><div class="highlight"><pre><span></span>curl<span class="w"> </span>-LsSf<span class="w"> </span>https://astral.sh/uv/install.sh<span class="w"> </span><span class="p">|</span><span class="w"> </span>sh
-</pre></div>
-</div>
-</aside>
-<aside class="topic">
-<p class="topic-title">Step 2. Create the rivt environment</p>
-<p>After installing <em>uv</em>, the following rivt install scripts
-will install an isolated <em>rivt environment</em>  folder named <em>rivt-start</em>
-in the users <em>Home</em> directory.</p>
-<p>Windows:  <a class="reference download internal" download="" href="_downloads/3883216e7f8a8167bfab705f585bda9c/rivtuv.cmd"><code class="xref download docutils literal notranslate"><span class="pre">rivtuv.cmd</span></code></a></p>
-<p>OSX and Linux: <a class="reference download internal" download="" href="_downloads/8aea5313b4752f6c507744d1c20b200b/rivtuv.sh"><code class="xref download docutils literal notranslate"><span class="pre">rivtuv.sh</span></code></a></p>
-<p>The uv environment can be completely removed with the following commands.</p>
-<div class="highlight-bash notranslate"><div class="highlight"><pre><span></span>uv<span class="w"> </span>deactivate
-rmdir<span class="w"> </span>/s<span class="w"> </span>/q<span class="w"> </span>rivt-examples
-uv<span class="w"> </span>cache<span class="w"> </span>clean
-</pre></div>
-</div>
-</aside>
-<aside class="topic">
-<p class="topic-title">Step 3. Download example rivt report folders</p>
-<p>Example folders can be downloaded and unzipped through
-<a class="reference external" href="https://www.openmodels.info" rel="noreferrer" target="_blank">openmodels.info</a> or directly from
-<a class="reference external" href="https://drive.google.com/drive/u/1/folders/1NP04tdp3FRAir0ErvL2hlm3YBaFlLk5V" rel="noreferrer" target="_blank">Google Cloud</a> .</p>
-<p><em>rivt</em> also includes the <a class="reference external" href="https://pyzo.org/" rel="noreferrer" target="_blank">Pyzo</a> IDE for editing and
-running examples. Pyzo may be configured in the uv environment and
-provides an effective environment for running rivt examples.</p>
-</aside>
 </section>
 </section>
 
@@ -593,7 +489,7 @@ provides an effective environment for running rivt examples.</p>
             
             
               
-                <dialog id="pst-secondary-sidebar-modal"></dialog>
+                <dialog id="pst-secondary-sidebar-modal" tabindex="-1"></dialog>
                 <div id="pst-secondary-sidebar" class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
 
 
@@ -603,12 +499,10 @@ provides an effective environment for running rivt examples.</p>
     class="page-toc tocsection onthispage">
     <i class="fa-solid fa-list"></i> Sections
   </div>
-  <nav class="bd-toc-nav page-toc" aria-labelledby="pst-page-navigation-heading-2">
-    <ul class="visible nav section-nav flex-column">
+  <nav id="pst-page-toc-nav" class="page-toc" aria-labelledby="pst-page-navigation-heading-2">
+    <ul class="pst-show_toc_level nav section-nav flex-column">
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#summary"><strong>[1]</strong> Summary</a></li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#rivtstudio"><strong>[2]</strong> rivtStudio</a></li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#rivtremote"><strong>[3]</strong> rivtRemote</a></li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#rivt-system"><strong>[4]</strong> rivt System</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#download"><strong>[2]</strong> Download</a></li>
 </ul>
   </nav></div>
 
@@ -625,8 +519,8 @@ provides an effective environment for running rivt examples.</p>
   </div>
   
   <!-- Scripts loaded after <body> so the DOM is not blocked -->
-  <script defer src="_static/scripts/bootstrap.js?digest=8878045cc6db502f8baf"></script>
-<script defer src="_static/scripts/pydata-sphinx-theme.js?digest=8878045cc6db502f8baf"></script>
+  <script defer src="_static/scripts/bootstrap.js?digest=75c7c72ae941e8b558d8"></script>
+<script defer src="_static/scripts/pydata-sphinx-theme.js?digest=75c7c72ae941e8b558d8"></script>
 
   <footer class="bd-footer">
 <div class="bd-footer__inner bd-page-width">

@@ -88,28 +88,28 @@ file* names and prefixes are shown in brackets.
 
 .. code-block:: bash
 
-    [rivt-]project-Label/             project folder       
-        ├── .help/                        help files
-        ├── .vscode/                      optional VSCode settings
+    [rivt-]Project-Label/             project folder       
+        ├── .help/                        rivt help files
+        ├── .vscode/                      optional VSCodium settings
         ├── .git                          optional git repository
         ├── README.txt                    rivt-generated text report                  
         ├── [_rvpublic-]reptlabel/        rivt-generated public files        
-        ├── [rvreport-]reptlabel/         report folder               
-            ├── [rivtreport]-1.py            report generating script
+        ├── [rvreport-]Report-Label/      report folder               
+            ├── [rivtreport]-1.py             report generating script
             ├── [rv101-]filename1.py          rivt file
             ├── [rv102-]filename2.py          rivt file       
             ├── [rv201-]filename3.py          rivt file          
             ├── [rvsrc]/                      author provided files and folders        
             ├── [_rvstor]/                    rivt-generated source files
-            ├── [_published]/                 rivt-published docs and reports
+            ├── [_published]/                 rivt-generated docs and reports
             └── [_rstdocs]/                   rivt-generated rst files
-         ├─ [rvhandbk-]booklabel/         handbook folder              
+         ├─ [rvhandbk-]Book-Label/        handbook folder              
                 ├── [_rstdocs]/               rivt-generated rst files
-                ├── [_pdfdocs]/               pdf docs and rivtbook report
+                ├── [_pdfdocs]/               rivt-generated docs and report
                 ├── [_rvstor]/                rivt-generated source files
                 ├── [bk1-]chapter name/       chapter folder                 
                 ├── [bk2-]chapter name/       chapter folder 
-                └── [bk3-]chapter name        chapter folder
+                └── [bk3-]chapter name/       chapter folder
 
 .. _report-folders:
 
@@ -222,11 +222,10 @@ steps. To insert a *rivtbook subdivision* into a *rivt doc or report*:
                 ...
             ├── [rvsrc]/                      author provided files and folders        
                 ├── [data]/                        tables    
+                    ├── conc-vals.txt 
                     └── steel-vals.csv    
-                ├── [attach]/                      attach or download files      
-                    ├── doc1.pdf    
-                    └── conc-vals.txt 
                 ├── [img]/                         images              
+                    ├── doc1.pdf   
                     ├── favicon.png    
                     ├── covlogo1.png    
                     ├── runlogo1.png
@@ -238,21 +237,18 @@ steps. To insert a *rivtbook subdivision* into a *rivt doc or report*:
                 ├── tools/                         OS shell commands               
                     └── opensees.sh                                          
             ├── [_rvstor]/                     rivt-generated source files
-                ├── [data]/                        value files
-                    ├── v101-log.txt
-                    └── v102-log.txt
+                ├── [values]/                        value files
+                    ├── v101-1.csv
+                    └── v102-3.csv
                 ├── [logs]/                        log files
                     ├── rv101-log.txt
                     └── rv102-log.txt
-                ├── [sect]/                        sections not printed                    
+                ├── [output]/                      rv.r output
                     ├── rv202-5d.txt  
                     ├── rv103-4t.txt                         
                     └── rv301-2r.txt               
-                ├── [temp]/                        temp files
-                    └── rv101-label3.tex
-                ├── output.dat
-                ├── v101-2.csv
-                └── v102-3.csv         
+                └── [temp]/                         temp files
+                    └── rv101-label3.tex       
             ├── [_published]/                  rivt-published docs and reports
                 ├── [docs]/                        html docs
                     ├── html auxiliary folders    
@@ -318,23 +314,21 @@ steps. To insert a *rivtbook subdivision* into a *rivt doc or report*:
                     └── v102-3.csv         
                 └── output.dat 
             ├── [bk1-]folder name                  handbook chapter folder
-                ├── [rv001-]filename1.py              rivt file       
-                ├── [downloads]/                      files to download      
-                    └── conc-vals.txt 
+                ├── [rv001-]filename1.py              rivt file          
+                ├── [data]/                           tables and values    
+                    ├── conc-vals.txt 
+                    ├── steel-vals.csv              
+                    ├── v101-2.csv
+                    └── v102-3.csv         
                 ├── [img]/                            page layout images              
                     ├── favicon.png    
                     ├── covlogo1.png    
                     ├── runlogo1.png
                     └── fig1.png
-                ├── [data]/                           tables and values    
-                    └── steel-vals.csv              
-                    ├── v101-2.csv
-                    └── v102-3.csv         
                 ├── [scripts]/                        scripts
+                    ├── opensees.sh                   OS shell commands
                     ├── beam1.py    
                     └── text.rst  
-                └── tools/                            OS shell commands               
-                    └── opensees.sh                           
             ├── [bk2-]folder name                  handbook chapter folder
                     ...        
             └── [bk3-]folder name                  handbook chapter folder

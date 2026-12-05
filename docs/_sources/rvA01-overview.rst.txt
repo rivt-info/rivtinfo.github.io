@@ -6,16 +6,13 @@
 **[1]** Overview
 -------------------------------------------------------------------------------- 
 
-*rivt* is an open source project for writing, sharing and reusing engineering
-calculation documents [1]_. It runs on the desktop and in the cloud. 
-The project components include: 
+*rivt* is an open source project for writing and sharing engineering
+calculation documents [1]_. It runs on the Windows, Linux and macOS platforms.
+*rivt* files include:
 
-- *rivtlib* - a `Python package <https://pypi.org/project/rivtlib/>`_ that 
-  formats and compiles *rivt files* into *rivt docs*
+- *rivtlib* - a `Python package <https://pypi.org/project/rivtlib/>`_ that formats and compiles *rivt files* into *rivt docs*
 - *rivt files* - text documents written using *rivt markup*
 - *rivt docs* - formatted text, HTML and PDF *docs* output from *rivt files*
-- *rivtStudio* - an integrated desktop editor that manages and publishes 
-- *rivtRemote* - a cloud version of *rivtStudio* that runs on a server in a browser 
 
 A *rivt* file (.py) uses *rivt markup* to organize text, calculations, images,
 code and external programs to publish *rivt doc*. A *doc* is a formatted
