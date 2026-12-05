@@ -117,9 +117,8 @@ repositories with version control like **GitHub**.
    | |git_logo| |spaces| :ref:`GitHub search <search-interface>` - interface for finding public *rivt* files on GitHub       |
    +-------------------------------------------------------------------------------------------------------------------------+
 
-**File and Folder Naming Conventions**
 
------------------------------------------------
+.. centered:: **File and Folder Naming Conventions**
 
 ==================================== ===========================================
 [Folder] or File Name                  Description
