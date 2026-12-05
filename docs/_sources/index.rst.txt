@@ -124,11 +124,11 @@ repositories with version control like **GitHub**.
 ==================================== ===========================================
 [Folder] or File Name                  Description
 ==================================== ===========================================
-[**rivt-**] project_name               *rivt* project folder
-[**rvreport-**] report_name            *rivt* report folder
-[**rvhandbk-**]handbook_name           *rivt* handbook folder 
-[**_rvpublic-**] report_name           *rivt* generated public report folder
-[**rvDSS-**] file_name.py              *rivt* file - generates a *rivt* doc 
+[**rivt-**] project_name               project folder
+[**rvreport-**] report_name            report folder
+[**rvhandbk-**]handbook_name           handbook folder 
+[**_rvpublic-**] report_name           generated public report folder
+[**rvDSS-**] file_name.py              **rivt file** - generates a **rivt doc**
 ==================================== ===========================================
                      
 
