@@ -119,23 +119,21 @@ repositories with version control like **GitHub**.
 
 
 .. centered:: **File and Folder Naming Conventions**
+.. centered:: required prefix shown in brackets
 
 ==================================== ===========================================
 [Folder] or File Name                  Description
 ==================================== ===========================================
-required prefix in bold                
-[**rivt-** project_name]               *rivt* project folder
-[**rvreport-** report_name]            *rivt* report folder
-[**rvhandbk-** handbook_name]          *rivt* handbook folder 
-[**_rvpublic-** report_name]           *rivt* generated public report folder
-**rvDSS-** file_name.py                *rivt* file - generates a *rivt* doc 
+[**rivt-**] project_name               *rivt* project folder
+[**rvreport-**] report_name            *rivt* report folder
+[**rvhandbk-**]handbook_name           *rivt* handbook folder 
+[**_rvpublic-**] report_name           *rivt* generated public report folder
+[**rvDSS-**] file_name.py              *rivt* file - generates a *rivt* doc 
 ==================================== ===========================================
                      
-**Folder Structure**
 
------------------------------------------------
-
-The *rivt*  top level folder structure is shown below. 
+.. centered:: **Folder Structure**
+.. centered:: required prefix shown in brackets
 
 .. code-block:: bash
 
