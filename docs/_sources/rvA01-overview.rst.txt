@@ -24,7 +24,7 @@ This :ref:`tutorial <rivt-tutor>` provides examples of a
 :ref:`rivt file <example-file>` and its :ref:`text <text-doc>`, 
 :ref:`PDF <pdf-doc>`, and :ref:`HTML <html-doc>` *docs*.  To get started 
 running examples see :ref:`install <rivt-overview>`. For *rivt
-with AI* see :ref:`here <rivt-context>`.
+with AI* see :ref:`here <rivt-ai>`.
 
 *rivt* projects, reports and handbooks may be shared and distributed as zip 
 files through any cloud storage service. Examples are available on 

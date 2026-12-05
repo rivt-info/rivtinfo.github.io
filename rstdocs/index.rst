@@ -72,17 +72,17 @@ Home
 .. _openModels: https://openmodels.engineering
 
 
-*rivt* is an open source program, similar to `Matlab`_ or `MathCad`_ ,
-designed for writing and sharing live engineering documents and their sources.
-It may be run in conjunction with GenAI or as a standalone desktop tool.
-*rivt* documents are formatted as text, PDF and HTML files. This user
-manual is an example of an HTML *rivt doc*.
+*rivt* is an open source program, similar to `Matlab`_ or `MathCad`_ , designed
+for writing and sharing engineering documents with their sources. It is a 
+standalone desktop tool that may be used in conjunction with :ref:`GenAI <rivt-ai>`. 
+*rivt* documents are formatted as text, PDF or HTML files. This user manual is 
+an example of an HTML *rivt doc*. Other examples of *rivt files* and *docs* are 
+:ref:`here <rivt-tutor>`.
 
-The program was developed using several open source components and is
-distributed as a single, portable `zip file`_ that is updated weekly. Other
-examples of *rivt files* and *docs* are :ref:`here <rivt-tutor>`.
+The program is developed using several open source components and
+distributed as a single, portable `zip file`_ that is updated weekly.
 
-**rivt Components**
+**| rivt Components |**
 
 .. table:: 
    :class: v-align-middle
@@ -97,7 +97,7 @@ examples of *rivt files* and *docs* are :ref:`here <rivt-tutor>`.
 
 See the :ref:`FAQ <Licenses>` for details on the open source licenses.
 
-**Project Sharing**
+**| Project Sharing |**
 
 A *rivt project* is a group of Python, text, PDF and image files organized in a
 *rivt* folder structure. By limiting file types, a high level of security is
@@ -115,7 +115,7 @@ repositories with version control like *GitHub*.
    | |git_logo| |spaces| :ref:`GitHub search <search-interface>` - interface for finding public *rivt* files on GitHub       |
    +-------------------------------------------------------------------------------------------------------------------------+
 
-**File and Folder Naming Conventions**
+**| File and Folder Naming Conventions |**
 
 =================================== =================================================================================
 Folder or File Name                     Description
@@ -126,7 +126,7 @@ Folder or File Name                     Description
 **rvDSS-** file_name.py              *rivt* file that generates a *rivt* doc - the basic unit of a *rivt* report
 =================================== =================================================================================
                      
-**Folder Structure**
+**| Folder Structure |**
 
 The high level *rivt* folder structure is shown below. Mulitple reports and
 handbooks may be included in a single project. See :ref:`here <complete-folders>`

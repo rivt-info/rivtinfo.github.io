@@ -15,7 +15,7 @@
 
    <hr>
 
-.. _rivt-context:
+.. _rivt-ai:
 
 
 **[1]** *rivt* and AI
