@@ -70,11 +70,11 @@ Home
 
 
 **rivt** is a a standalone desktop program for writing and sharing engineering
-documents and their sources. It processes text, images, equations, and
-functions - similar to `Matlab`_ and `MathCad`_ - and outputs formatted text,
-PDF or HTML documents (**docs**). This user manual is an example of an HTML
-**doc**. Additional examples of **rivt files** and **docs** are 
-:ref:`here <rivt-tutor>`.
+documents and their sources. It processes **rivt files** (.py) with text, images,
+equations, and functions - similar to `Matlab`_ and `MathCad`_ - and outputs
+formatted text, PDF or HTML documents (**docs**). This user manual is an
+example of an HTML **doc**. Additional examples of **rivt files** and **docs**
+are :ref:`here <rivt-tutor>`.
 
 **rivt** is distributed as an open source, cross-platform, portable zip file.
 
@@ -117,13 +117,13 @@ PDF or HTML documents (**docs**). This user manual is an example of an HTML
 
 -----------------------------------------------
 
-A **rivt project** is a group of **rivt source files** organized in a 
-**project folder**. Source files are limited to text, image and PDF files
-which provides for secure distribution. **rivt markup** can designate specific 
-sections of a **rivt project** for export and sharing. Projects and files are 
-distributed through cloud databases like **Google Drive**, or through 
-registered repositories like **GitHub** where version control and file 
-processing is needed.
+A **rivt project** is a group of **rivt source files** organized in a **project
+folder** to produce a report. Source files are limited to text, image and PDF
+files which provides for secure distribution. **rivt markup** can designate
+specific sections of a **rivt project** for export and sharing. Projects and
+files are distributed through cloud databases like **Google Drive**, or through
+registered repositories like **GitHub** when version and distribution
+control is needed.
 
 .. table:: 
    :class: v-align-middle
@@ -131,7 +131,7 @@ processing is needed.
    +-------------------------------------------------------------------------------------------------------------------------+
    | |open_logo| |spaces| `openModels`_ - online Google Drive database of shared models and files ( including **rivt** )     |
    +-------------------------------------------------------------------------------------------------------------------------+
-   | |git_logo| |spaces| :ref:`GitHub search <search-interface>` - interface for finding public **rivt** files on GitHub     |
+   | |git_logo| |spaces| :ref:`GitHub search <search-interface>` - interface for finding public **rivt projects** on GitHub  |
    +-------------------------------------------------------------------------------------------------------------------------+
 
 -----------------------------------------------
