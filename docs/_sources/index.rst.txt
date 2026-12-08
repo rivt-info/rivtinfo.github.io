@@ -72,17 +72,16 @@ Home
 **rivt** is a a standalone desktop program for writing and sharing engineering
 documents and their sources. It processes text, images, equations, and
 functions - similar to `Matlab`_ and `MathCad`_ - and outputs formatted text,
-PDF or HTML documents (**docs**). This user manual is an example of an HTML **doc**.
+PDF or HTML documents (**docs**). This user manual is an example of an HTML
+**doc**.
 
 **rivt** is distributed as an open source, cross-platform, portable zip file.
- Additional examples of **rivt files** and **docs** are :ref:`here <rivt-tutor>`.
+Additional examples of **rivt files** and **docs** are :ref:`here <rivt-tutor>`.
 
 
 .. table:: 
    :class: v-align-middle
-
-   +--------------------------------------------------------+---------------------------+
-   |                    program file                        |         description       |                               
+                       
    +--------------------------------------------------------+---------------------------+
    | `rivt-win64-m-mi-p.exe <https://rivtzip.dev>`_         |     Win64 distribution    |   
    +--------------------------------------------------------+---------------------------+
@@ -93,7 +92,7 @@ PDF or HTML documents (**docs**). This user manual is an example of an HTML **do
 
 ------------------------------------
 
-**Components**
+**rivt Components**
 
 ------------------------------------
 
