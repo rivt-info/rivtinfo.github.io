@@ -95,17 +95,18 @@ files** and **docs** are :ref:`here <rivt-tutor>`.
 
 ------------------------------------
 
-**Distributions**
+**Components**
 
 ------------------------------------
 
-**rivt** incorporates three open source distributions.
+**rivt** incorporates three open source distributions. See the :ref:`FAQ
+<Licenses>` for details on open source licenses.
 
 .. table:: 
    :class: v-align-middle
 
    +----------------+------------------+---------------------------------------------------------+
-   |  icon          | distribution        |               description                            |
+   |  icon          |  distribution    |               description                               |
    +----------------+------------------+---------------------------------------------------------+
    | |rivtdev_logo| | `rivtlib.py`_    |    Python library, similar to Matlab runtime.           |
    +----------------+------------------+---------------------------------------------------------+
@@ -113,10 +114,6 @@ files** and **docs** are :ref:`here <rivt-tutor>`.
    +----------------+------------------+---------------------------------------------------------+
    | |codium_logo|  | `VSCodium`_      |    IDE with profile and extensions                      |
    +----------------+------------------+---------------------------------------------------------+
-
-
-See the :ref:`FAQ <Licenses>` for details on open source licenses.
-
 
 ------------------------------------------------
 
@@ -140,37 +137,27 @@ repositories like **GitHub** if version control is needed.
    | |git_logo| |spaces| :ref:`GitHub search <search-interface>` - interface for finding public *rivt* files on GitHub       |
    +-------------------------------------------------------------------------------------------------------------------------+
 
+-----------------------------------------------
 
-.. centered:: **File and Folder Naming Conventions**
-.. centered:: required prefix shown in brackets
+Project folder (required prefix and generated names in brackets)
 
-==================================== ===========================================
-[Folder] or File Name                  Description
-==================================== ===========================================
-[**rivt-**] project_name               project folder
-[**rvreport-**] report_name            report folder
-[**rvhandbk-**]handbook_name           handbook folder 
-[**_rvpublic-**] report_name           generated public report folder
-[**rvDSS-**] file_name.py              **rivt file** - generates a **rivt doc**
-==================================== ===========================================
-                     
+-----------------------------------------------
 
-.. centered:: Project folder (required prefixes shown in brackets)
 
 .. code-block:: bash
 
     [rivt-]Project-Label/             project folder       
          ├── .help/                        rivt help files
-         ├── .vscode/                      optional VSCodium settings
-         ├── .git                          optional git repository (removed when shared)
-         ├── README.txt                    rivt-generated report            
-         ├── [_rvpublic-Report-Label]/     rivt-generated selective public project        
+         ├── .vscode/                      VSCodium settings (optional)
+         ├── .git                          git repository (optional)
+         ├── README.txt                    rivt-generated text report            
+         ├── [_rvpublic-Report-Label]/     rivt generated public project       
          ├── [rvreport-]Report-Label/      report folder                    
             ├── [_published]/                 rivt-generated docs and reports
             ├── [_rstdocs]/                   rivt-generated rst files
             ├── [_rvstor]/                    rivt-generated source files
             ├── [rvsrc]/                      author provided source files
-            ├── [rivtreport-]Label.py         report generating script
+            ├── [reportscript-]Label.py       report generating script
             ├── [rv101-]filename1.py          rivt file
             ├── [rv102-]filename2.py          rivt file       
             └── [rv201-]filename3.py          rivt file     

@@ -8,7 +8,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="viewport" content="width=device-width, initial-scale=1" />
     <link rel="icon" sizes="16x16" href="_static/favicon-16x16.png" type="image/png">
     <link rel="icon" sizes="32x32" href="_static/favicon-32x32.png" type="image/png">
-    <title>&lt;no title&gt; &#8212; rivt</title>
+    <title>Home &#8212; rivt</title>
   
   
   
@@ -355,11 +355,8 @@
 <div id="searchbox"></div>
                 <article class="bd-article">
                   
-  <div style="display:none">
-
-Home
-=================
-
+  <div style="display:none"><section id="home">
+<h1>Home<a class="headerlink" href="#home" title="Link to this heading">#</a></h1>
 </div><figure class="align-center">
 <a class="dark-light reference internal image-reference" href="_images/rivt-finalb.png"><img alt="rivt logo" class="dark-light" height="106" src="_images/rivt-finalb.png" width="133" />
 </a>
@@ -396,13 +393,14 @@ files</strong> and <strong>docs</strong> are <a class="reference internal" href=
 </table>
 </div>
 <hr class="docutils" />
-<p><strong>Distributions</strong></p>
+<p><strong>Components</strong></p>
 <hr class="docutils" />
-<p><strong>rivt</strong> incorporates three open source distributions.</p>
+<p><strong>rivt</strong> incorporates three open source distributions. See the <a class="reference internal" href="rvE03-faq.html#licenses"><span class="std std-ref">FAQ</span></a> for details on open source licenses.</p>
 <div class="pst-scrollable-table-container"><table class="v-align-middle table">
 <tbody>
 <tr class="row-odd"><td><p>icon</p></td>
-<td colspan="2"><p>distribution        |               description</p></td>
+<td><p>distribution</p></td>
+<td><p>description</p></td>
 </tr>
 <tr class="row-even"><td><p><a class="reference external" href="https://github.com/rivt-info/rivtStudio/releases/latest" rel="noreferrer" target="_blank"><img alt="rivtdev_logo" class="align-middle" src="_images/rvpython.jpg" style="width: 60px;" /></a></p></td>
 <td><p><a class="reference external" href="https://pypi.org/project/rivtlib" rel="noreferrer" target="_blank">rivtlib.py</a></p></td>
@@ -419,7 +417,6 @@ files</strong> and <strong>docs</strong> are <a class="reference internal" href=
 </tbody>
 </table>
 </div>
-<p>See the <a class="reference internal" href="rvE03-faq.html#licenses"><span class="std std-ref">FAQ</span></a> for details on open source licenses.</p>
 <hr class="docutils" />
 <p><strong>Sharing rivt Projects</strong></p>
 <hr class="docutils" />
@@ -438,46 +435,21 @@ repositories like <strong>GitHub</strong> if version control is needed.</p>
 </tbody>
 </table>
 </div>
-<p class="centered">
-<strong><strong>File and Folder Naming Conventions</strong></strong></p><p class="centered">
-<strong>required prefix shown in brackets</strong></p><div class="pst-scrollable-table-container"><table class="table">
-<thead>
-<tr class="row-odd"><th class="head"><p>[Folder] or File Name</p></th>
-<th class="head"><p>Description</p></th>
-</tr>
-</thead>
-<tbody>
-<tr class="row-even"><td><p>[<strong>rivt-</strong>] project_name</p></td>
-<td><p>project folder</p></td>
-</tr>
-<tr class="row-odd"><td><p>[<strong>rvreport-</strong>] report_name</p></td>
-<td><p>report folder</p></td>
-</tr>
-<tr class="row-even"><td><p>[<strong>rvhandbk-</strong>]handbook_name</p></td>
-<td><p>handbook folder</p></td>
-</tr>
-<tr class="row-odd"><td><p>[<strong>_rvpublic-</strong>] report_name</p></td>
-<td><p>generated public report folder</p></td>
-</tr>
-<tr class="row-even"><td><p>[<strong>rvDSS-</strong>] file_name.py</p></td>
-<td><p><strong>rivt file</strong> - generates a <strong>rivt doc</strong></p></td>
-</tr>
-</tbody>
-</table>
-</div>
-<p class="centered">
-<strong>Project folder (required prefixes shown in brackets)</strong></p><div class="highlight-bash notranslate"><div class="highlight"><pre><span></span><span class="o">[</span>rivt-<span class="o">]</span>Project-Label/<span class="w">             </span>project<span class="w"> </span>folder
+<hr class="docutils" />
+<p>Project folder (required prefix and generated names in brackets)</p>
+<hr class="docutils" />
+<div class="highlight-bash notranslate"><div class="highlight"><pre><span></span><span class="o">[</span>rivt-<span class="o">]</span>Project-Label/<span class="w">             </span>project<span class="w"> </span>folder
 <span class="w">     </span>├──<span class="w"> </span>.help/<span class="w">                        </span>rivt<span class="w"> </span><span class="nb">help</span><span class="w"> </span>files
-<span class="w">     </span>├──<span class="w"> </span>.vscode/<span class="w">                      </span>optional<span class="w"> </span>VSCodium<span class="w"> </span>settings
-<span class="w">     </span>├──<span class="w"> </span>.git<span class="w">                          </span>optional<span class="w"> </span>git<span class="w"> </span>repository<span class="w"> </span><span class="o">(</span>removed<span class="w"> </span>when<span class="w"> </span>shared<span class="o">)</span>
-<span class="w">     </span>├──<span class="w"> </span>README.txt<span class="w">                    </span>rivt-generated<span class="w"> </span>report
-<span class="w">     </span>├──<span class="w"> </span><span class="o">[</span>_rvpublic-Report-Label<span class="o">]</span>/<span class="w">     </span>rivt-generated<span class="w"> </span>selective<span class="w"> </span>public<span class="w"> </span>project
+<span class="w">     </span>├──<span class="w"> </span>.vscode/<span class="w">                      </span>VSCodium<span class="w"> </span>settings<span class="w"> </span><span class="o">(</span>optional<span class="o">)</span>
+<span class="w">     </span>├──<span class="w"> </span>.git<span class="w">                          </span>git<span class="w"> </span>repository<span class="w"> </span><span class="o">(</span>optional<span class="o">)</span>
+<span class="w">     </span>├──<span class="w"> </span>README.txt<span class="w">                    </span>rivt-generated<span class="w"> </span>text<span class="w"> </span>report
+<span class="w">     </span>├──<span class="w"> </span><span class="o">[</span>_rvpublic-Report-Label<span class="o">]</span>/<span class="w">     </span>rivt<span class="w"> </span>generated<span class="w"> </span>public<span class="w"> </span>project
 <span class="w">     </span>├──<span class="w"> </span><span class="o">[</span>rvreport-<span class="o">]</span>Report-Label/<span class="w">      </span>report<span class="w"> </span>folder
 <span class="w">        </span>├──<span class="w"> </span><span class="o">[</span>_published<span class="o">]</span>/<span class="w">                 </span>rivt-generated<span class="w"> </span>docs<span class="w"> </span>and<span class="w"> </span>reports
 <span class="w">        </span>├──<span class="w"> </span><span class="o">[</span>_rstdocs<span class="o">]</span>/<span class="w">                   </span>rivt-generated<span class="w"> </span>rst<span class="w"> </span>files
 <span class="w">        </span>├──<span class="w"> </span><span class="o">[</span>_rvstor<span class="o">]</span>/<span class="w">                    </span>rivt-generated<span class="w"> </span><span class="nb">source</span><span class="w"> </span>files
 <span class="w">        </span>├──<span class="w"> </span><span class="o">[</span>rvsrc<span class="o">]</span>/<span class="w">                      </span>author<span class="w"> </span>provided<span class="w"> </span><span class="nb">source</span><span class="w"> </span>files
-<span class="w">        </span>├──<span class="w"> </span><span class="o">[</span>rivtreport-<span class="o">]</span>Label.py<span class="w">         </span>report<span class="w"> </span>generating<span class="w"> </span>script
+<span class="w">        </span>├──<span class="w"> </span><span class="o">[</span>reportscript-<span class="o">]</span>Label.py<span class="w">       </span>report<span class="w"> </span>generating<span class="w"> </span>script
 <span class="w">        </span>├──<span class="w"> </span><span class="o">[</span>rv101-<span class="o">]</span>filename1.py<span class="w">          </span>rivt<span class="w"> </span>file
 <span class="w">        </span>├──<span class="w"> </span><span class="o">[</span>rv102-<span class="o">]</span>filename2.py<span class="w">          </span>rivt<span class="w"> </span>file
 <span class="w">        </span>└──<span class="w"> </span><span class="o">[</span>rv201-<span class="o">]</span>filename3.py<span class="w">          </span>rivt<span class="w"> </span>file
@@ -501,6 +473,7 @@ please send an email to <a class="reference external" href="mailto:questions&#46
  - Note: rivt is currently <i>alpha sofware</i>. Some features are
 incomplete and the program structure and markup may change.</p><div class="toctree-wrapper compound">
 </div>
+</section>
 
 
                 </article>
