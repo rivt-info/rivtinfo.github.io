@@ -73,11 +73,10 @@ Home
 documents and their sources. It processes text, images, equations, and
 functions - similar to `Matlab`_ and `MathCad`_ - and outputs formatted text,
 PDF or HTML documents (**docs**). This user manual is an example of an HTML
-**doc**.
+**doc**. Additional examples of **rivt files** and **docs** are 
+:ref:`here <rivt-tutor>`.
 
 **rivt** is distributed as an open source, cross-platform, portable zip file.
-Additional examples of **rivt files** and **docs** are :ref:`here <rivt-tutor>`.
-
 
 .. table:: 
    :class: v-align-middle
