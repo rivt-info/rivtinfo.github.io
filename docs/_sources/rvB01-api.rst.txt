@@ -6,9 +6,13 @@
 **[1]** Summary
 -------------------------------------------------------------------------------- 
 
-Four primary API methods are provided for assembling source materials into a
-*doc*. Source material can include external programs, images, functions,
-equations, data files and Python scripts.
+.. raw:: html
+
+    <hr>
+
+
+There are five primary API methods that utilize rivt markup and generate rivt
+docs.
 
 .. raw:: html
 
@@ -22,12 +26,14 @@ equations, data files and Python scripts.
 
     <b>T(): </b> Tasks - run external programs and capture output<br>
 
-A fifth API, **rv.D**, :ref:`publishes <rivt-publish>` a doc.
+    <b>D()</b> Docs - :ref:`publishes <rivt-publish>` a doc<br>
 
-The rivt API is designed to be incorporated into Python code as a markup
-language that is:
+**rivt markup** assembles source materials that include text, 
+images, functions, equations, data, scripts and external program results. 
+It is designed to be:
 
-- lightweight :term:`rivt markup` wraps and extends :term:`reStructuredText`
+- lightweight 
+   :term:`rivt markup` wraps and extends :term:`reStructuredText`
     using fewer than three dozen tags and commands. *Tags* format lines and blocks
     of text, *Commands* read and write files. *Assignments* process equations and
     functions.
@@ -50,16 +56,19 @@ language that is:
     and *yaml* files. Reports can be easily assembled by copy and paste from 
     existing projects.
 
-------------------------------------------------
-
 
 .. _rivt-api:
 
 **[2]** API
 --------------------------------------------------------- 
 
-The API methods are listed in the table below, where (rS) is a triple quoted 
-:term:`rivt string` argument.
+.. raw:: html
+
+    <hr>
+
+The API calls are listed in the table below, where **rv** is the imported
+rivtlib library instance and (rS) is a triple quoted :term:`rivt string`
+argument.
 
 ================= =============== ========================================
 API Function         Name             Purpose
@@ -81,13 +90,17 @@ interactive IDEs are used **rv.S** and **rv.X** can be used for debugging.
 
 The *rivt API* also provides scope for :ref:`rivt markup <rivt-markup>` 
 
------------------------------------------
+
 
 
 .. _rivt-settings:
 
 **[3]** File Structure
 -------------------------------------------------
+
+.. raw:: html
+
+    <hr>
 
 A rivt file begins with importing the rivt API followed by optional process
 settings. API method calls are processed sequentially and may be included in
@@ -126,6 +139,11 @@ See :ref:`rivt markup <rivt-markup>` for further details.
 
 **[4]** Header String 
 -------------------------------------------------
+
+
+.. raw:: html
+
+    <hr>
 
 Each *API method* defines a doc section and takes a raw, triple quoted
 :term:`rivt string` argument. The rivt string is composed of a 
@@ -207,6 +225,10 @@ Note: that section breaks at the *doc* level are specified in the
 
 **[5]** Content String
 ---------------------------------
+
+.. raw:: html
+
+    <hr>
 
 The :term:`content substring` is indented four spaces for legibility and 
 code folding. It includes :ref:`line tags <line summary>`, 

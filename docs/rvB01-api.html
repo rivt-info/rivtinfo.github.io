@@ -401,9 +401,8 @@
 <h1><strong>B.1 |</strong> R-I-V-T<a class="headerlink" href="#b-1-r-i-v-t" title="Link to this heading">#</a></h1>
 <section id="summary">
 <span id="rivt-summary"></span><h2><strong>[1]</strong> Summary<a class="headerlink" href="#summary" title="Link to this heading">#</a></h2>
-<p>Four primary API methods are provided for assembling source materials into a
-<em>doc</em>. Source material can include external programs, images, functions,
-equations, data files and Python scripts.</p>
+<hr><p>There are five primary API methods that utilize rivt markup and generate rivt
+docs.</p>
 <p style="border-width:2px; border-style:solid; border-color:#49b2c3;padding: 1em;">
 
 <b>R():</b> Run - run scripts on internal values <br>
@@ -412,14 +411,19 @@ equations, data files and Python scripts.</p>
 
 <b>V():</b> Values - calculate values from equations and functions <br>
 
-<b>T(): </b> Tasks - run external programs and capture output<br><p>A fifth API, <strong>rv.D</strong>, <a class="reference internal" href="rvC01-publish.html#rivt-publish"><span class="std std-ref">publishes</span></a> a doc.</p>
-<p>The rivt API is designed to be incorporated into Python code as a markup
-language that is:</p>
+<b>T(): </b> Tasks - run external programs and capture output<br>
+
+<b>D()</b> Docs - :ref:`publishes <rivt-publish>` a doc<br><p><strong>rivt markup</strong> assembles source materials that include text,
+images, functions, equations, data, scripts and external program results.
+It is designed to be:</p>
 <ul class="simple">
 <li><dl class="simple">
-<dt>lightweight <a class="reference internal" href="rvE02-terms.html#term-rivt-markup"><span class="xref std std-term">rivt markup</span></a> wraps and extends <a class="reference internal" href="rvE02-terms.html#term-restructuredtext"><span class="xref std std-term">reStructuredText</span></a></dt><dd><p>using fewer than three dozen tags and commands. <em>Tags</em> format lines and blocks
+<dt>lightweight</dt><dd><dl class="simple">
+<dt><a class="reference internal" href="rvE02-terms.html#term-rivt-markup"><span class="xref std std-term">rivt markup</span></a> wraps and extends <a class="reference internal" href="rvE02-terms.html#term-restructuredtext"><span class="xref std std-term">reStructuredText</span></a></dt><dd><p>using fewer than three dozen tags and commands. <em>Tags</em> format lines and blocks
 of text, <em>Commands</em> read and write files. <em>Assignments</em> process equations and
 functions.</p>
+</dd>
+</dl>
 </dd>
 </dl>
 </li>
@@ -449,11 +453,11 @@ existing projects.</p>
 </li>
 </ul>
 </section>
-<hr class="docutils" />
 <section id="api">
 <span id="rivt-api"></span><h2><strong>[2]</strong> API<a class="headerlink" href="#api" title="Link to this heading">#</a></h2>
-<p>The API methods are listed in the table below, where (rS) is a triple quoted
-<a class="reference internal" href="rvE02-terms.html#term-rivt-string"><span class="xref std std-term">rivt string</span></a> argument.</p>
+<hr><p>The API calls are listed in the table below, where <strong>rv</strong> is the imported
+rivtlib library instance and (rS) is a triple quoted <a class="reference internal" href="rvE02-terms.html#term-rivt-string"><span class="xref std std-term">rivt string</span></a>
+argument.</p>
 <div class="pst-scrollable-table-container"><table class="table">
 <thead>
 <tr class="row-odd"><th class="head"><p>API Function</p></th>
@@ -497,10 +501,9 @@ folding. See <a class="reference internal" href="#rivt-header"><span class="std 
 interactive IDEs are used <strong>rv.S</strong> and <strong>rv.X</strong> can be used for debugging.</p>
 <p>The <em>rivt API</em> also provides scope for <a class="reference internal" href="rvB02-markup.html#rivt-markup"><span class="std std-ref">rivt markup</span></a></p>
 </section>
-<hr class="docutils" />
 <section id="file-structure">
 <span id="rivt-settings"></span><h2><strong>[3]</strong> File Structure<a class="headerlink" href="#file-structure" title="Link to this heading">#</a></h2>
-<p>A rivt file begins with importing the rivt API followed by optional process
+<hr><p>A rivt file begins with importing the rivt API followed by optional process
 settings. API method calls are processed sequentially and may be included in
 any number and order.</p>
 <p>Process settings apply to the entire rivt file. They are specified as
@@ -528,7 +531,7 @@ See <a class="reference internal" href="rvB02-markup.html#rivt-markup"><span cla
 <hr class="docutils" />
 <section id="header-string">
 <span id="rivt-header"></span><h2><strong>[4]</strong> Header String<a class="headerlink" href="#header-string" title="Link to this heading">#</a></h2>
-<p>Each <em>API method</em> defines a doc section and takes a raw, triple quoted
+<hr><p>Each <em>API method</em> defines a doc section and takes a raw, triple quoted
 <a class="reference internal" href="rvE02-terms.html#term-rivt-string"><span class="xref std std-term">rivt string</span></a> argument. The rivt string is composed of a
 <a class="reference internal" href="rvE02-terms.html#term-header-substring"><span class="xref std std-term">header substring</span></a> on the first line, followed by a multi-line
 <a class="reference internal" href="rvE02-terms.html#term-content-substring"><span class="xref std std-term">content substring</span></a>. The <em>header line</em> defines section
@@ -596,7 +599,7 @@ setting from whichever default is currently in effect.</p>
 <hr class="docutils" />
 <section id="content-string">
 <span id="rivt-content"></span><h2><strong>[5]</strong> Content String<a class="headerlink" href="#content-string" title="Link to this heading">#</a></h2>
-<p>The <a class="reference internal" href="rvE02-terms.html#term-content-substring"><span class="xref std std-term">content substring</span></a> is indented four spaces for legibility and
+<hr><p>The <a class="reference internal" href="rvE02-terms.html#term-content-substring"><span class="xref std std-term">content substring</span></a> is indented four spaces for legibility and
 code folding. It includes <a class="reference internal" href="rvB03-linetags.html#line-summary"><span class="std std-ref">line tags</span></a>,
 <a class="reference internal" href="rvB04-blocktags.html"><span class="doc">block tags</span></a> and  <a class="reference internal" href="rvB06-commands.html#command-summary"><span class="std std-ref">commands</span></a>
 along with  text.</p>

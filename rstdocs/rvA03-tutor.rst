@@ -3,7 +3,7 @@
 
 .. _rivt-tutor:
 
-**[1]** tutorial - Example 1
+**[1]** Tutorial - Example 1
 -----------------------------------------------
 
 .. raw:: html
