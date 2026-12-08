@@ -161,7 +161,7 @@ rvd                 API Docs
 | va                 value command
 | vs                 value table command
 _ce                 center bold line of text
-_ma                 utf-8 text math
+_ma                 utf-8 ASCII math
 _la                 LaTeX math
 _ta                 number table
 _ur                 URL link

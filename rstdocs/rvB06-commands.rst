@@ -4,27 +4,31 @@
 .. _command-summary:
 
 **[1]** Command Summary
--------------------------------------
+-------------------------------------------------------------------------------- 
+
+.. raw:: html
+
+    <hr>
+
 
 **Command Syntax**
 
 ========== =============================================================== ========================
 API Scope           Command                                                        Description
 ========== =============================================================== ========================
-rv.R        **| SCRIPT |** file name | args, output file                     :ref:`Script file`
-rv.R        **| ARGS |** file name | namespace                               :ref:`Args file`
-rv.R        **| TEXT |** file name | type                                    :ref:`Text file`
-rv.R        **| ABSTEXT |** file name | type                                 :ref:`Text file`
-rv.R        **| ABSIMAGE |** file name | caption, scale, num;non, time;not   :ref:`Image file`
-rv.I, V     **| IMAGE |** file name | caption, scale, num;non, time;not      :ref:`Image file`
-rv.I, V     **| IMAGE2 |** file1, file2 | c1,c2,s1,s2,n1,n2                  :ref:`Adjacent images`
-rv.I, V     **| TABLE |** file name | title,width,head;nohead,num;non        :ref:`Table file`    
-rv.V        **| VALTABLE |** file name | title, width, num;non               :ref:`Valtable file`
-rv.V        **| VALSTOR |** file name | title, width, num;non                :ref:`Valstor file`
+rv.R        **| SCRIPT |** file name | type, arg name, output file           :ref:`Script file`
+rv.R        **| ARGS |** file name | dict name                               :ref:`Args file`
+rv.I, V     **| IMAGE |** file name | caption, scale, *num;non*, date        :ref:`Image file`
+rv.I, V     **| IMAGE2 |** file1, file2 | c1,c2,s1,s2, *num;non*, date       :ref:`Adjacent images`
+rv.I, V     **| TABLE |** file name | title,width, *head;noh*, *num;non*     :ref:`Table file`    
+rv.V        **| VALTABLE |** file name | title, width, *num;non*             :ref:`Valtable file`
+rv.V        **| VALSTOR |** file name | title, width, *num;non*              :ref:`Valstor file`
 rv.V        **| PYTHON |** file name | args, var, type, label                :ref:`Function value`  
 rv.V        **| FUNCTION |** function name | args, var, type, label          :ref:`Function value`  
 rv.T        **| COPY |** abs src path | abs dest path | file pattern         :ref:`Copy file`
 rv.T        **| SHELL |** abs file path | os, wait                           :ref:`Shell file`
+rv.T        **| ABSTEXT |** file name | type                                 :ref:`Text file`
+rv.T        **| ABSIMAGE |** file name | caption, scale, num;non, time;not   :ref:`Image file`
 rv.D        **| PUBLISH |** doc title | type                                 :ref:`Publish doc` 
 rv.D        **| ATTACHPDF |** file name | front;back, title                  :ref:`Attach PDF`   
 ========== =============================================================== ========================
@@ -34,13 +38,13 @@ rv.D        **| ATTACHPDF |** file name | front;back, title                  :re
 ================ ===================================== ======
    Command           Default Path [1]_                  R/W
 ================ ===================================== ======
-\| SCRIPT |         **rvreport-.../scripts** [2]_       R/W
+\| SCRIPT |         **rv_stor-.../**  [2]_              R/W
 \| ARGS |           **rvreport-.../data**                R
 \| TEXT |           **rvreport-.../data**                R 
 \| IMAGE |          **rvreport-.../image**               R
 \| IMAGE2 |         **rvreport-.../image**               R
 \| TABLE |          **rvreport-.../data**                R
-\| VALTABLE |       **rvreport-.../data**                R
+\| VALTABLE |       **rvreport-.../vals**                R
 \| VALSTOR |        **rv_stor/vals**                     R
 \| ATTACHPDF |      **rvreport-.../data**                R
 \| PUBLISH |        **rvreport-.../_published/** [3]_    W
@@ -49,7 +53,7 @@ rv.D        **| ATTACHPDF |** file name | front;back, title                  :re
 ================ ===================================== ======
 
 .. [1] Path overrides are relative to the **rvreport-...** folder and include an initial slash
-.. [2] Output is written to **rvreport-.../data**   
+.. [2] Output is written to **/data or /image**   
 .. [3] *docs* are written to subdirectories of **rvreport-../_published** for each type
 
 See :ref:`here <report-folders>` for the folder layout. 
@@ -58,7 +62,12 @@ See :ref:`here <report-folders>` for the folder layout.
 .. _Script file:
 
 **[2]** Script
-------------------------------------------
+-------------------------------------------------------------------------------- 
+
+.. raw:: html
+
+    <hr>
+
 
 The SCRIPT block executes code and returns a file object (text, list, image
 etc.) that is written to *rvreport-.../scripts*. The language parameter specifies
@@ -92,7 +101,12 @@ Doc Types     text, PDF, HTML
 .. _Args file:
 
 **[3]** Args
-------------------------------------------
+-------------------------------------------------------------------------------- 
+
+.. raw:: html
+
+    <hr>
+
 
 The ARGS command reads a Python file with arguments defined as dictionaries. The
 dictionary names are used as inputs to functions and scripts.

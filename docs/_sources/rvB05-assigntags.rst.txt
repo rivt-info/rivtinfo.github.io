@@ -4,8 +4,13 @@
 
 .. _assign-summary:
 
-**[1]** Summary
--------------------------------------
+**[1]** Assign Summary
+-------------------------------------------------------------------------------- 
+
+.. raw:: html
+
+    <hr>
+
 
 Assignments are tags that are evaluated in the *Values API*. They trigger
 evaluations of expressions and functions.
@@ -25,7 +30,7 @@ To omit evaluation of a second unit insert a dash (-) in its place.
 
 .. _Define value:
 
-**[2]** Define values | **==:**
+**[2]** Define Values | **==:**
 -------------------------------------------
 
 Defines a value and writes it to the file *vdocnum-s.csv* where *num* is the 
@@ -52,7 +57,7 @@ Doc Types     text, PDF, HTML
 
 .. _Assign value:
 
-**[3]** Assign expression values | **<=:**
+**[3]** Expression Values | **<=:**
 -------------------------------------------
 
 Assigns a value to an equation and writes the values to a file *vdocnum-s.csv*
@@ -82,8 +87,12 @@ Doc Types     text, PDF, HTML
 
 .. _Assign function:
 
-**[4]** Assign function values | **:=:**
--------------------------------------------
+**[4]** Function Values | **:=:**
+-------------------------------------------------------------------------------- 
+
+.. raw:: html
+
+    <hr>
 
 Assigns a value to an equation and writes the values to a file *vdocnum-s.csv*
 where *num* is the *doc number* and *s* is the section number. The file is
@@ -113,8 +122,13 @@ Doc Types     text, PDF, HTML
 
 .. _Compare value:
 
-**[5]** Compare values | **<=**
------------------------------------------
+**[5]** Compare Values | **<=**
+-------------------------------------------------------------------------------- 
+
+.. raw:: html
+
+    <hr>
+
 
 Format to text1 if comparison is true and text2 if false. 
 

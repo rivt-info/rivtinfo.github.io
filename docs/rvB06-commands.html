@@ -404,7 +404,7 @@
 <h1><strong>B.5 |</strong> Commands<a class="headerlink" href="#b-5-commands" title="Link to this heading">#</a></h1>
 <section id="command-summary">
 <span id="id1"></span><h2><strong>[1]</strong> Command Summary<a class="headerlink" href="#command-summary" title="Link to this heading">#</a></h2>
-<p><strong>Command Syntax</strong></p>
+<hr><p><strong>Command Syntax</strong></p>
 <div class="pst-scrollable-table-container"><table class="table">
 <thead>
 <tr class="row-odd"><th class="head"><p>API Scope</p></th>
@@ -414,66 +414,62 @@
 </thead>
 <tbody>
 <tr class="row-even"><td><p>rv.R</p></td>
-<td><p><strong>| SCRIPT |</strong> file name | args, output file</p></td>
+<td><p><strong>| SCRIPT |</strong> file name | type, arg name, output file</p></td>
 <td><p><a class="reference internal" href="#script-file"><span class="std std-ref">[2] Script</span></a></p></td>
 </tr>
 <tr class="row-odd"><td><p>rv.R</p></td>
-<td><p><strong>| ARGS |</strong> file name | namespace</p></td>
+<td><p><strong>| ARGS |</strong> file name | dict name</p></td>
 <td><p><a class="reference internal" href="#args-file"><span class="std std-ref">[3] Args</span></a></p></td>
 </tr>
-<tr class="row-even"><td><p>rv.R</p></td>
-<td><p><strong>| TEXT |</strong> file name | type</p></td>
-<td><p><a class="reference internal" href="#text-file"><span class="std std-ref">[4] Text</span></a></p></td>
-</tr>
-<tr class="row-odd"><td><p>rv.R</p></td>
-<td><p><strong>| ABSTEXT |</strong> file name | type</p></td>
-<td><p><a class="reference internal" href="#text-file"><span class="std std-ref">[4] Text</span></a></p></td>
-</tr>
-<tr class="row-even"><td><p>rv.R</p></td>
-<td><p><strong>| ABSIMAGE |</strong> file name | caption, scale, num;non, time;not</p></td>
+<tr class="row-even"><td><p>rv.I, V</p></td>
+<td><p><strong>| IMAGE |</strong> file name | caption, scale, <em>num;non</em>, date</p></td>
 <td><p><a class="reference internal" href="#image-file"><span class="std std-ref">[5] Image</span></a></p></td>
 </tr>
 <tr class="row-odd"><td><p>rv.I, V</p></td>
-<td><p><strong>| IMAGE |</strong> file name | caption, scale, num;non, time;not</p></td>
-<td><p><a class="reference internal" href="#image-file"><span class="std std-ref">[5] Image</span></a></p></td>
-</tr>
-<tr class="row-even"><td><p>rv.I, V</p></td>
-<td><p><strong>| IMAGE2 |</strong> file1, file2 | c1,c2,s1,s2,n1,n2</p></td>
+<td><p><strong>| IMAGE2 |</strong> file1, file2 | c1,c2,s1,s2, <em>num;non</em>, date</p></td>
 <td><p><a class="reference internal" href="#adjacent-images"><span class="std std-ref">[6] Adjacent images</span></a></p></td>
 </tr>
-<tr class="row-odd"><td><p>rv.I, V</p></td>
-<td><p><strong>| TABLE |</strong> file name | title,width,head;nohead,num;non</p></td>
+<tr class="row-even"><td><p>rv.I, V</p></td>
+<td><p><strong>| TABLE |</strong> file name | title,width, <em>head;noh</em>, <em>num;non</em></p></td>
 <td><p><a class="reference internal" href="#table-file"><span class="std std-ref">[7] Table</span></a></p></td>
 </tr>
-<tr class="row-even"><td><p>rv.V</p></td>
-<td><p><strong>| VALTABLE |</strong> file name | title, width, num;non</p></td>
+<tr class="row-odd"><td><p>rv.V</p></td>
+<td><p><strong>| VALTABLE |</strong> file name | title, width, <em>num;non</em></p></td>
 <td><p><a class="reference internal" href="#valtable-file"><span class="std std-ref">[8]  Valtable</span></a></p></td>
 </tr>
-<tr class="row-odd"><td><p>rv.V</p></td>
-<td><p><strong>| VALSTOR |</strong> file name | title, width, num;non</p></td>
+<tr class="row-even"><td><p>rv.V</p></td>
+<td><p><strong>| VALSTOR |</strong> file name | title, width, <em>num;non</em></p></td>
 <td><p><a class="reference internal" href="#valstor-file"><span class="std std-ref">[9]  Valstor</span></a></p></td>
 </tr>
-<tr class="row-even"><td><p>rv.V</p></td>
+<tr class="row-odd"><td><p>rv.V</p></td>
 <td><p><strong>| PYTHON |</strong> file name | args, var, type, label</p></td>
 <td><p><a class="reference internal" href="#function-value"><span class="std std-ref">[11] Function</span></a></p></td>
 </tr>
-<tr class="row-odd"><td><p>rv.V</p></td>
+<tr class="row-even"><td><p>rv.V</p></td>
 <td><p><strong>| FUNCTION |</strong> function name | args, var, type, label</p></td>
 <td><p><a class="reference internal" href="#function-value"><span class="std std-ref">[11] Function</span></a></p></td>
 </tr>
-<tr class="row-even"><td><p>rv.T</p></td>
+<tr class="row-odd"><td><p>rv.T</p></td>
 <td><p><strong>| COPY |</strong> abs src path | abs dest path | file pattern</p></td>
 <td><p><a class="reference internal" href="#copy-file"><span class="std std-ref">[12] Copy Files</span></a></p></td>
 </tr>
-<tr class="row-odd"><td><p>rv.T</p></td>
+<tr class="row-even"><td><p>rv.T</p></td>
 <td><p><strong>| SHELL |</strong> abs file path | os, wait</p></td>
 <td><p><a class="reference internal" href="#shell-file"><span class="std std-ref">[13] Shell file</span></a></p></td>
 </tr>
-<tr class="row-even"><td><p>rv.D</p></td>
+<tr class="row-odd"><td><p>rv.T</p></td>
+<td><p><strong>| ABSTEXT |</strong> file name | type</p></td>
+<td><p><a class="reference internal" href="#text-file"><span class="std std-ref">[4] Text</span></a></p></td>
+</tr>
+<tr class="row-even"><td><p>rv.T</p></td>
+<td><p><strong>| ABSIMAGE |</strong> file name | caption, scale, num;non, time;not</p></td>
+<td><p><a class="reference internal" href="#image-file"><span class="std std-ref">[5] Image</span></a></p></td>
+</tr>
+<tr class="row-odd"><td><p>rv.D</p></td>
 <td><p><strong>| PUBLISH |</strong> doc title | type</p></td>
 <td><p><a class="reference internal" href="#publish-doc"><span class="std std-ref">[14] Publish doc</span></a></p></td>
 </tr>
-<tr class="row-odd"><td><p>rv.D</p></td>
+<tr class="row-even"><td><p>rv.D</p></td>
 <td><p><strong>| ATTACHPDF |</strong> file name | front;back, title</p></td>
 <td><p><a class="reference internal" href="#attach-pdf"><span class="std std-ref">[15] Attach PDF</span></a></p></td>
 </tr>
@@ -490,7 +486,7 @@
 </thead>
 <tbody>
 <tr class="row-even"><td><p>| SCRIPT |</p></td>
-<td><p><strong>rvreport-…/scripts</strong> <a class="footnote-reference brackets" href="#id6" id="id3" role="doc-noteref"><span class="fn-bracket">[</span>2<span class="fn-bracket">]</span></a></p></td>
+<td><p><strong>rv_stor-…/</strong>  <a class="footnote-reference brackets" href="#id6" id="id3" role="doc-noteref"><span class="fn-bracket">[</span>2<span class="fn-bracket">]</span></a></p></td>
 <td><p>R/W</p></td>
 </tr>
 <tr class="row-odd"><td><p>| ARGS |</p></td>
@@ -514,7 +510,7 @@
 <td><p>R</p></td>
 </tr>
 <tr class="row-even"><td><p>| VALTABLE |</p></td>
-<td><p><strong>rvreport-…/data</strong></p></td>
+<td><p><strong>rvreport-…/vals</strong></p></td>
 <td><p>R</p></td>
 </tr>
 <tr class="row-odd"><td><p>| VALSTOR |</p></td>
@@ -547,7 +543,7 @@
 </aside>
 <aside class="footnote brackets" id="id6" role="doc-footnote">
 <span class="label"><span class="fn-bracket">[</span><a role="doc-backlink" href="#id3">2</a><span class="fn-bracket">]</span></span>
-<p>Output is written to <strong>rvreport-…/data</strong></p>
+<p>Output is written to <strong>/data or /image</strong></p>
 </aside>
 <aside class="footnote brackets" id="id7" role="doc-footnote">
 <span class="label"><span class="fn-bracket">[</span><a role="doc-backlink" href="#id4">3</a><span class="fn-bracket">]</span></span>
@@ -558,7 +554,7 @@
 </section>
 <section id="script">
 <span id="script-file"></span><h2><strong>[2]</strong> Script<a class="headerlink" href="#script" title="Link to this heading">#</a></h2>
-<p>The SCRIPT block executes code and returns a file object (text, list, image
+<hr><p>The SCRIPT block executes code and returns a file object (text, list, image
 etc.) that is written to <em>rvreport-…/scripts</em>. The language parameter specifies
 the processing and requires a compatible compiler installation.</p>
 <p>Language types include:</p>
@@ -596,7 +592,7 @@ Example:
 </section>
 <section id="args">
 <span id="args-file"></span><h2><strong>[3]</strong> Args<a class="headerlink" href="#args" title="Link to this heading">#</a></h2>
-<p>The ARGS command reads a Python file with arguments defined as dictionaries. The
+<hr><p>The ARGS command reads a Python file with arguments defined as dictionaries. The
 dictionary names are used as inputs to functions and scripts.</p>
 <p>The namespace name <em>rivt</em> imports the values into the main <em>rivt file</em> namespace.</p>
 <aside class="topic">

@@ -4,52 +4,78 @@
 .. _block summary:
 
 **[1]** Block Tag Summary
--------------------------------------
+-------------------------------------------------------------------------------- 
+
+.. raw:: html
+
+    <hr>
 
 **Format or run blocks of text or scripts**
 
-========== ========================================= ===============================
-API Scope         Block Tag                                Description 
-========== ========================================= ===============================
-rv.R        **_[[SCRIPT]]** type                      :ref:`Script block`
-rv.R        **_[[ARGS]]** arg-dict-name               :ref:`Arg block`
-rv.R        **_[[TEXT]]** type                        :ref:`Text block`
-rv.R        **_[[WRITE]]** var name                   :ref:`Write block`
-rv.I,V      **_[[TABLE]]** label                      :ref:`Table block`
-rv.I,V      **_[[ENDNOTES]]**                         :ref:`Endnotes block`
-rv.T        **_[[SHELL]]** os, *wait;nowait*          :ref:`Shell script`
-rv.D        **_[[METADATA]]** label                   :ref:`Meta block` 
-all         **_[[END]]**                              :ref:`End block`
-========== ========================================= ===============================
+========== =============================================== ===============================
+API Scope         Block Tag                                   Description 
+========== =============================================== ===============================
+rv.R        **_[[SCRIPT]]** type, arg name, output file     :ref:`Script block`
+rv.R        **_[[ARGS]]** arg-dict-name                     :ref:`Arg block`
+rv.R        **_[[WRITE]]** var name                         :ref:`Write block`
+rv.I,V      **_[[TABLE]]** label                            :ref:`Table block`
+rv.I,V      **_[[ENDNOTES]]**                               :ref:`Endnotes block`
+rv.T        **_[[SHELL]]** os, *wait;nowait*                :ref:`Shell script`
+rv.D        **_[[METADATA]]** label                         :ref:`Meta block` 
+all         **_[[END]]**                                    :ref:`End block`
+========== =============================================== ===============================
 
 .. _Script block:
 
 **[2]** Script
-------------------------------------------
+-------------------------------------------------------------------------------- 
+
+.. raw:: html
+
+    <hr>
 
 The SCRIPT block executes code and returns a file object (text, list, image
-etc.) that is written to *rvreport-.../scripts*. The language parameter specifies
-the processing and requires a compatible compiler installation.
+etc.) that is written to **rvreport-.../_rvstor/data** or **_rvstor/image**.
+
+
+**type** - The type parameter specifies the processing and requires a compatible
+compiler installation.
+
+**output_file** - Optional output_file parameter specifies the file name. It
+can be "-" and may be specified in the script using templates and aliases. If
+"insert" is used, the processed content will be inserted into the doc.
+
+**arg_dict_name** - Optional argument dictionary name that can be used to pass
+arguments to the script.  It may be "-".
 
 Language types include:
 
-    #. **python**
-    #. **ruby**
-    #. **mermaid** 
-    #. **latex** 
+    #. **PYTHON** - Python script
+    #. **RUBY** - Ruby script
+    #. **MERMAID** - Mermaid diagram (requires mermaid installation)
+    #. **LATEX** - LaTeX (requires LaTeX installation)
+    #. **SPHINX** - Sphinx reStructuredText 
+    #. **RST** - reStructuredText
+    #. **HTML** - HTML markup 
+    #. **TEXT** - literal text
+    #. **BOLD** - bold text
+    #. **ITALIC** - italic text
+    #. **INDENT4** - indent text by 4 spaces
+    #. **python** - format Python code
+    #. **ruby** - format Ruby code
 
 .. topic:: _[[SCRIPT]]
 
     .. code-block:: text
 
             Syntax:
-                _[[SCRIPT]] type, output_file
+                _[[SCRIPT]] type, output_file, arg dict
                 script code
                 ...
                 _[[END]]  
         
             Example:
-                _[[SCRIPT]] python, myfile.txt
+                _[[SCRIPT]] python, myfile.txt, -
                 print("Hello, World!")
                 _[[END]]
 
@@ -60,73 +86,51 @@ Doc Types     text, PDF, HTML
 =========== =====================================
 
 
-.. _Args block:
+.. _Arg block:
 
 **[3]** Args
-------------------------------------------
+-------------------------------------------------------------------------------- 
 
-The ARGS command reads a Python file with arguments defined as dictionaries. The
-dictionary names are used as inputs to functions and scripts.
+.. raw:: html
 
-The namespace name *rivt* imports the values into the main *rivt file* namespace.
-
-.. topic:: | ARGS |
-
-    .. code-block:: text
-
-        Syntax:
-            | ARGS | relative path | namespace
-        Example:
-            | ARGS | bm1args.py | rivt
-
-=========== =====================================
-API Scope     rv.R
-File Types    see above 
-Doc Types     text, PDF, HTML
-=========== =====================================
-
-
-.. _Text block:
-
-**[4]** Text
-------------------------------------------
-
-The TEXT command reads and formats text and code files. It inserts
-text after framing and formatting, without actually running it. 
-
-Language types include:
-
-    #. **text** - literal text
-    #. **bold**
-    #. **italic**
-    #. **indent4**
-    #. **python** - Python code
-    #. **ruby** - Ruby code
-    #. **sphinx** - Sphinx reStructuredText 
-    #. **rst** - reStructuredText
-    #. **html** - HTML markup
-
-
-.. topic:: | TEXT |
+    <hr>
+        
+.. topic:: _[[ARG]] arg_name
+        
+    Organizes function arguments into a dictionary that may be passed
+    to the FUNCTION command.
 
     .. code-block:: text
+            
+        Syntax:    
+            _[[ARGS]] arg_dictionary_name | list of units
+            arg1 = A # label
+            arg2 = B # label
+            ...
+            _[[END]]
 
-        Syntax:
-            | TEXT | relative path | type
-        Example:
-            | TEXT | quote.txt | literal
+        Example:    
+            _[[ARGS]] beam1 | units: inch, pounds
+            ln_1 = 10*12 # beam length
+            P_1 = 1.1*1000 # beam load
+            ...
+            _[[END]]
 
-=========== =====================================
-API Scope     rv.R
-File Types    see above 
+=========== ==========================
+API Scope     Values
 Doc Types     text, PDF, HTML
-=========== =====================================
+=========== ==========================
+
 
 
 .. _Table block:
 
-**[5]** Table Block
-------------------------------------------------
+**[4]** Table Block
+-------------------------------------------------------------------------------- 
+
+.. raw:: html
+
+    <hr>
 
 
 .. topic:: _[[TABLE]] 
@@ -156,46 +160,19 @@ API Scope     Insert, Values
 Doc Types     text, PDF, HTML
 =========== ==========================
 
------------------------
-
-.. _Arg block:
-
-**[6]** Argument block
----------------------------------------
-
-.. topic:: _[[ARG]] arg_name
-        
-    Organizes function arguments into a dictionary that may be passed
-    to the FUNCTION command.
-
-    .. code-block:: text
-            
-        Syntax:    
-            _[[ARGS]] arg_dictionary_name | list of units
-            arg1 = A # label
-            arg2 = B # label
-            ...
-            _[[END]]
-
-        Example:    
-            _[[ARGS]] beam1 | units: inch, pounds
-            ln_1 = 10*12 # beam length
-            P_1 = 1.1*1000 # beam load
-            ...
-            _[[END]]
-
-=========== ==========================
-API Scope     Values
-Doc Types     text, PDF, HTML
-=========== ==========================
-
------------------------
-
 
 .. _Write block:
 
-**[7]** Write 
-------------------------------------------------
+**[5]** Write 
+-------------------------------------------------------------------------------- 
+
+.. raw:: html
+
+    <hr>
+
+.. raw:: html
+
+    <hr>
 
 .. topic:: _[[WRITE]] rel file path
 
@@ -220,13 +197,16 @@ API Scope     Run
 Doc Types     text, PDF, HTML
 =========== ==========================
 
------------------------
-
 
 .. _Shell script:
 
-**[8]** Shell script
-------------------------------------
+**[6]** Shell script
+-------------------------------------------------------------------------------- 
+
+.. raw:: html
+
+    <hr>
+    
 Runs shell scripts that run external programs. The shell parameters include
 specifying the operating system, process control and terminal window control.
 The os parameter specifies the terminal type. The wait parameter specifies
@@ -256,14 +236,16 @@ API Scope     Run
 Doc Types     text, PDF, HTML
 =========== ==========================
 
------------------------
-
 
 .. _Endnotes block:
 
 
-**[9]** Endnotes Block
-------------------------------------------------
+**[7]** Endnotes Block
+-------------------------------------------------------------------------------- 
+
+.. raw:: html
+
+    <hr>
 
 .. topic:: _[[ENDNOTES]] 
 
@@ -301,8 +283,12 @@ Doc Types     text, PDF, HTML
 
 .. _Meta block:
 
-**[10]** Metadata
--------------------
+**[8]** Metadata
+-------------------------------------------------------------------------------- 
+
+.. raw:: html
+
+    <hr>
 
  
 .. topic:: _[[METADATA]]
@@ -400,13 +386,15 @@ API Scope     Docs
 Doc Types     text, PDF, HTML
 =========== ==========================
 
------------------------
-
 
 .. _End block:
 
-**[11]** End block
-------------------------------------------------
+**[9]** End block
+-------------------------------------------------------------------------------- 
+
+.. raw:: html
+
+    <hr>
 
  
 

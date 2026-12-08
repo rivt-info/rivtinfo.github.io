@@ -34,9 +34,13 @@ files through any cloud storage service. Examples are available at
 `openmodels.info <https://www.openmodels.info>` and on 
 :ref:`GitHub <search-interface>`.
 
-This :ref:`tutorial <rivt-tutor>` provides examples of a 
-:ref:`rivt file <example-file>` and its :ref:`text <text-doc>`, 
-:ref:`PDF <pdf-doc>`, and :ref:`HTML <html-doc>` *docs*. 
+.. note::
+
+   *rivt*, consistent with Python, uses spaces instead of tabs for indentation.
+
+The tutorial :ref:`here <rivt-tutor>` provides examples of a 
+:ref:`rivt file <example-file>` and its associated :ref:`text <text-doc>`, 
+:ref:`PDF <pdf-doc>`, and :ref:`HTML <html-doc>` docs. 
 
 
 .. [1] *rivt* includes provisions for selectively exporting *rivt file*

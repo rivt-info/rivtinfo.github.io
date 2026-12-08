@@ -402,9 +402,9 @@
                   
   <section id="b-6-assignment-tags">
 <h1><strong>B.6 |</strong> Assignment Tags<a class="headerlink" href="#b-6-assignment-tags" title="Link to this heading">#</a></h1>
-<section id="summary">
-<span id="assign-summary"></span><h2><strong>[1]</strong> Summary<a class="headerlink" href="#summary" title="Link to this heading">#</a></h2>
-<p>Assignments are tags that are evaluated in the <em>Values API</em>. They trigger
+<section id="assign-summary">
+<span id="id1"></span><h2><strong>[1]</strong> Assign Summary<a class="headerlink" href="#assign-summary" title="Link to this heading">#</a></h2>
+<hr><p>Assignments are tags that are evaluated in the <em>Values API</em>. They trigger
 evaluations of expressions and functions.</p>
 <p><strong>Assign values to expressions</strong></p>
 <div class="pst-scrollable-table-container"><table class="table">
@@ -417,19 +417,19 @@ evaluations of expressions and functions.</p>
 <tbody>
 <tr class="row-even"><td><p>rv.V</p></td>
 <td><p>a <strong>==:</strong> 1*IN  | unit1, unit2, decimal | label</p></td>
-<td><p><a class="reference internal" href="#define-value"><span class="std std-ref">[2] Define values | ==:</span></a></p></td>
+<td><p><a class="reference internal" href="#define-value"><span class="std std-ref">[2] Define Values | ==:</span></a></p></td>
 </tr>
 <tr class="row-odd"><td><p>rv.V</p></td>
 <td><p>c <strong>&lt;=:</strong> expression | unit1, unit2, decimal | label</p></td>
-<td><p><a class="reference internal" href="#assign-value"><span class="std std-ref">[3] Assign expression values | &lt;=:</span></a></p></td>
+<td><p><a class="reference internal" href="#assign-value"><span class="std std-ref">[3] Expression Values | &lt;=:</span></a></p></td>
 </tr>
 <tr class="row-even"><td><p>rv.V</p></td>
 <td><p>c <strong>:=:</strong> func(x,y) | unit1, unit2, decimal | label</p></td>
-<td><p><a class="reference internal" href="#assign-function"><span class="std std-ref">[4] Assign function values | :=:</span></a></p></td>
+<td><p><a class="reference internal" href="#assign-function"><span class="std std-ref">[4] Function Values | :=:</span></a></p></td>
 </tr>
 <tr class="row-odd"><td><p>rv.V</p></td>
 <td><p>a <strong>&lt;=</strong> c | unit, decimal, text1, text2 | label</p></td>
-<td><p><a class="reference internal" href="#compare-value"><span class="std std-ref">[5] Compare values | &lt;=</span></a></p></td>
+<td><p><a class="reference internal" href="#compare-value"><span class="std std-ref">[5] Compare Values | &lt;=</span></a></p></td>
 </tr>
 </tbody>
 </table>
@@ -437,7 +437,7 @@ evaluations of expressions and functions.</p>
 <p>To omit evaluation of a second unit insert a dash (-) in its place.</p>
 </section>
 <section id="define-values">
-<span id="define-value"></span><h2><strong>[2]</strong> Define values | <strong>==:</strong><a class="headerlink" href="#define-values" title="Link to this heading">#</a></h2>
+<span id="define-value"></span><h2><strong>[2]</strong> Define Values | <strong>==:</strong><a class="headerlink" href="#define-values" title="Link to this heading">#</a></h2>
 <p>Defines a value and writes it to the file <em>vdocnum-s.csv</em> where <em>num</em> is the
 <em>docnumber</em> and <em>s</em> is the section number. The file is written to the folder
 <em>stored/vals</em> unless <em>singledocB</em> is set to <em>True</em> in the comment variable.</p>
@@ -465,8 +465,8 @@ Example:
 </table>
 </div>
 </section>
-<section id="assign-expression-values">
-<span id="assign-value"></span><h2><strong>[3]</strong> Assign expression values | <strong>&lt;=:</strong><a class="headerlink" href="#assign-expression-values" title="Link to this heading">#</a></h2>
+<section id="expression-values">
+<span id="assign-value"></span><h2><strong>[3]</strong> Expression Values | <strong>&lt;=:</strong><a class="headerlink" href="#expression-values" title="Link to this heading">#</a></h2>
 <p>Assigns a value to an equation and writes the values to a file <em>vdocnum-s.csv</em>
 where <em>num</em> is the <em>doc number</em> and <em>s</em> is the section number. The file is
 written to the folder <em>stored/vals</em> unless <em>rv single doc</em> is set to <em>True</em>
@@ -496,9 +496,9 @@ Example:
 </table>
 </div>
 </section>
-<section id="assign-function-values">
-<span id="assign-function"></span><h2><strong>[4]</strong> Assign function values | <strong>:=:</strong><a class="headerlink" href="#assign-function-values" title="Link to this heading">#</a></h2>
-<p>Assigns a value to an equation and writes the values to a file <em>vdocnum-s.csv</em>
+<section id="function-values">
+<span id="assign-function"></span><h2><strong>[4]</strong> Function Values | <strong>:=:</strong><a class="headerlink" href="#function-values" title="Link to this heading">#</a></h2>
+<hr><p>Assigns a value to an equation and writes the values to a file <em>vdocnum-s.csv</em>
 where <em>num</em> is the <em>doc number</em> and <em>s</em> is the section number. The file is
 written to the folder <em>stored/vals</em> unless <em>rv single doc</em> is set to <em>True</em>
 in which case values are stored in the rivt file folder (root).</p>
@@ -529,8 +529,8 @@ Example:
 </div>
 </section>
 <section id="compare-values">
-<span id="compare-value"></span><h2><strong>[5]</strong> Compare values | <strong>&lt;=</strong><a class="headerlink" href="#compare-values" title="Link to this heading">#</a></h2>
-<p>Format to text1 if comparison is true and text2 if false.</p>
+<span id="compare-value"></span><h2><strong>[5]</strong> Compare Values | <strong>&lt;=</strong><a class="headerlink" href="#compare-values" title="Link to this heading">#</a></h2>
+<hr><p>Format to text1 if comparison is true and text2 if false.</p>
 <p>Comparison operators:</p>
 <div class="highlight-text notranslate"><div class="highlight"><pre><span></span>==    Equal x == y
 !=    Not equal     x != y
@@ -611,11 +611,11 @@ Example:
   </div>
   <nav id="pst-page-toc-nav" class="page-toc" aria-labelledby="pst-page-navigation-heading-2">
     <ul class="pst-show_toc_level nav section-nav flex-column">
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#summary"><strong>[1]</strong> Summary</a></li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#define-values"><strong>[2]</strong> Define values | <strong>==:</strong></a></li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#assign-expression-values"><strong>[3]</strong> Assign expression values | <strong>&lt;=:</strong></a></li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#assign-function-values"><strong>[4]</strong> Assign function values | <strong>:=:</strong></a></li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#compare-values"><strong>[5]</strong> Compare values | <strong>&lt;=</strong></a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#assign-summary"><strong>[1]</strong> Assign Summary</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#define-values"><strong>[2]</strong> Define Values | <strong>==:</strong></a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#expression-values"><strong>[3]</strong> Expression Values | <strong>&lt;=:</strong></a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#function-values"><strong>[4]</strong> Function Values | <strong>:=:</strong></a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#compare-values"><strong>[5]</strong> Compare Values | <strong>&lt;=</strong></a></li>
 </ul>
   </nav></div>
 

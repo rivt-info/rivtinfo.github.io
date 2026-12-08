@@ -3,7 +3,7 @@
 
 .. _rivt-markup:
 
-**[1]** Tags and Commands
+**[1]** Markup Scope
 -------------------------------------------------------------------------------- 
 
 .. raw:: html
@@ -25,28 +25,22 @@ scoped to the API methods. They are summarized in the following sections.
 
 :ref:`Assignment Tags <assign-summary>`
 
-    The exceptions are the definition (**==:**), assignment (**<=:**), 
-    function (**:=:**) and compare (**<>**) commands that are used to 
-    define, assign and compare values.
-
+    Assignments are limited to the **Values API** and include definition (**==:**), 
+    assignment (**<=:**), function (**:=:**) and compare (**<>**).
 
 :ref:`Commands <command-summary>`
 
-    rivt commands read and write external files. They typically start in the
-    first column with a vertical bar ( | ) followed by the command name, file
-    path, and parameters.
+    Commands read, write and manipulate files. They start in the first column
+    with a vertical bar ( | ) followed by the command name, file path, and
+    parameters.
 
     .. code-block:: bash  
         
         | COMMAND | relative path | parameters
 
-    File paths are specified relative to the *rivt root folder*. The *rivt
-    report* folder structure is described :ref:`here<rivt-folders>`.
-
-    If the path is ommitted the default path for each command is applied. If
-    the *singledoc* parameter is set, the *resource files* and *docs* are
-    stored in the *rivt root folder*.
-
+    File paths are specified relative to the *rivt root folder*. Path aliases
+    simplify the file path specification. The *rivt report* folder structure 
+    is described :ref:`here <rivt-folders>`.
 
 
 .. _markup-R:
@@ -58,15 +52,35 @@ scoped to the API methods. They are summarized in the following sections.
 
     <hr>
 
-The *Run API*  executes scripts commands. 
+The *Run API* processes text and scripts. It does not use markup. The
+header substring takes an additional parameter that specifies the type of
+text or script. The header substring has the form:
 
-========================================= =====================
-   Command                                    Description
-========================================= =====================
-**_[[SHELL]]** process parameters          :ref:`Shell script`
-**_[[END]]**                               :ref:`End block`
-**| SHELL |** relative path | os, wait     :ref:`Shell File`
-========================================= =====================
+=============================================================== ============================
+      Tags - Commands                                               Description 
+=============================================================== ============================
+**_[[SCRIPT]]** type, arg dict, output file                      :ref:`Script block`
+**_[[ARGS]]** arg-dict-name                                      :ref:`Arg block`
+**_[[WRITE]]** var name                                          :ref:`Write block`
+**_[[END]]**                                                     :ref:`End block`
+**| SCRIPT |** file name | type, arg name, output file           :ref:`Script file`
+**| ARGS |** file name | namespace                               :ref:`Args file`
+=============================================================== ============================
+
+
+=========================== ====================================================
+       Script type                            Description 
+=========================== ====================================================
+   PYTHON                       run Python code   
+   python                       Format Python code
+   text                         literal text
+   rst                          reStructuredText
+   html                         HTML markup
+   mermaid                      Mermaid diagram (requires mermaid installation)
+   latex                        LaTeX (requires LaTeX installation)
+=========================== ====================================================
+
+
 
 .. _markup-I:
 
@@ -80,24 +94,31 @@ The *Run API*  executes scripts commands.
 The *Insert API* inserts and formats static sources into the *doc*,
 including images, tables, links and formatted text.
 
-==================================================================== =========================
-       Tags / Commands                                                   Description
-==================================================================== =========================
-text **_[C]**                                                          :ref:`Bold center text`  
-text **_[#]** text                                                     :ref:`Endnote number` 
-text **_[G] text, term |** text                                        :ref:`Term link`
-text **_[S] text, section link |** text                                :ref:`Section link`
-text **_[U] text, label |** text                                       :ref:`URL link`   
-text **_[V] var_name |** text                                          :ref:`Substitute value`
-math text **_[M]** description                                         :ref:`Text math` 
-LaTeX math **_[L]** description                                        :ref:`LaTeX math` 
-text title **_[T]**                                                    :ref:`Number table`
-**_[[ENDNOTES]]**                                                      :ref:`Endnotes block`
-**_[[END]]**                                                           :ref:`End block`
-**| IMAGE |** file | scale, caption, num, time                         :ref:`Image file`
-**| IMAGE2 |** file | s1, s2, c1, c2, fig1, fig2, num1, num2,          :ref:`Adjacent images`
-**| TABLE |** file | title, width, rows, align, head                   :ref:`Table file`     
-==================================================================== =========================
+==================================================================== ===========================
+Tags - Commands                                                       Description
+==================================================================== ===========================
+text \*word word\* text                                                 italicize words  
+text \*\*word word\*\* text                                             bold words   
+**##** text                                                             nonprinting comment
+text **_[#]** text                                                      :ref:`Endnote number`    
+text **_[D] label, filename |** text                                    :ref:`Download link`
+text **_[G] glossary term |** text                                      :ref:`Term link`
+text **_[S] label, section |** text                                     :ref:`Section link`
+text **_[U] label, url |** text                                         :ref:`URL link`
+text **_[R]**                                                           :ref:`Right justify` 
+text **_[B]**                                                           :ref:`Bold text` 
+text **_[C]**                                                           :ref:`Bold center text` 
+text **_[V] var_name |** text                                           :ref:`Substitute value`
+**title _[T]**                                                          :ref:`Number table`
+**ASCII math _[M]** description                                         :ref:`ASCII math` 
+**LaTeX math _[L]** description                                         :ref:`LaTeX math` 
+**_[[TABLE]]** label                                                    :ref:`Table block`
+**_[[ENDNOTES]]**                                                       :ref:`Endnotes block`
+**_[[END]]**                                                            :ref:`End Block`
+| **TABLE** | file | title,width,rows,align,head,                       :ref:`Table file`     
+| **IMAGE** | file |  scale, caption, figure                            :ref:`Image file`
+| **IMAGE2** | file1, file2 | c1, c2, s1, s2, f1, f2                    :ref:`Adjacent images`
+==================================================================== ===========================
 
 
 .. _markup-V:
@@ -111,21 +132,27 @@ text title **_[T]**                                                    :ref:`Num
 
 The *Values API* defines values and evaluates equations and functions.
 
-================================================================= ========================
-        Tags / Commands / Assignment                                      Description
-================================================================= ========================
-**_[[ENDNOTES]]**                                                  :ref:`Endnotes block`
-**_[[END]]**                                                       :ref:`End Block`
-| **TABLE** | file | title,width,rows,align,head,num               :ref:`Table file`     
-| **IMAGE** | file |  scale, caption, figure                       :ref:`Image file`
-| **IMAGE2** | file1, file2 | c1, c2, s1, s2, f1, f2               :ref:`Adjacent images`
-| **VALTABLE** | file | title, width, rows                         :ref:`Valtable file`
-| **VALSTOR** | file name | title, width, num;non                  :ref:`Valstor file`     
-a **==:** 1*IN  | unit1, unit2, decimal, num | label               :ref:`Define value`
-c **<=:** expression | unit1, unit2, decimal, num | label          :ref:`Assign value`
-c **:=:** expression | unit1, unit2, decimal | label, number       :ref:`Function value`
-a **<** c  | decimal | text1,text2,align, num                      :ref:`Compare value`
-================================================================= ========================
+======================================================================= ===========================
+Tags - Commands - Assignments                                             Description
+======================================================================= ===========================
+**##** text                                                              nonprinting comment
+text **_[#]** text                                                       :ref:`Endnote number`    
+text **_[V] var_name |** text                                            :ref:`Substitute value`
+**ASCII math _[M]** description                                          :ref:`ASCII math` 
+**LaTeX math _[L]** description                                          :ref:`LaTeX math` 
+Title **_[T]**                                                           :ref:`Number table`
+**_[[ENDNOTES]]**                                                        :ref:`Endnotes block`
+**_[[END]]**                                                             :ref:`End Block`
+| **TABLE** | file | title,width,rows,align,head, *num;non*              :ref:`Table file`     
+| **IMAGE** | file |  scale, caption, *num;non*                          :ref:`Image file`
+| **IMAGE2** | file1, file2 | c1, c2, s1, s2, *num;non*, *num;non*       :ref:`Adjacent images`
+| **VALTABLE** | file | title, width, rows, *num;non*                    :ref:`Valtable file`
+| **VALSTOR** | file name | title, width, *num;non*                      :ref:`Valstor file`     
+a **==:** 1*IN  | unit1, unit2, decimal| label, *num;non*                :ref:`Define value`
+c **<=:** expression | unit1, unit2, decimal, num | label, *num;non*     :ref:`Assign value`
+c **:=:** function | unit1, unit2, decimal | label; *docstr*, *num;non*  :ref:`Function value`
+a **>** c  | decimal | text1,text2,align, num                            :ref:`Compare value`
+======================================================================= ===========================
 
 
 
@@ -134,25 +161,19 @@ a **<** c  | decimal | text1,text2,align, num                      :ref:`Compare
 **[5]** rv.T()
 ------------------------------------------------ 
 
-The *Text API* processes text and scripts. It does not use markup. The
-header substring takes an additional parameter that specifies the type of
-text or script. The header substring has the form:
+The *Tasks API* runs operating system commands that run external programs
+and copies their results to rivt folders.
 
-.. code-block:: python
-
-    rv.(T"""Section title | script_type, file: filename""")
-
-=========================== ====================================================
-       script type                            Description 
-=========================== ====================================================
-   PYTHON                       run Python code   
-   python                       Python code
-   text                         literal text
-   rst                          reStructuredText
-   html                         HTML markup
-   mermaid                      Mermaid diagram (requires mermaid installation)
-   latex                        LaTeX (requires LaTeX installation)
-=========================== ====================================================
+=================================================================== =====================
+  Tags - Commands                                                       Description
+=================================================================== =====================
+**_[[SHELL]]** process parameters                                    :ref:`Shell script`
+**_[[END]]**                                                         :ref:`End block`
+**| ABSTEXT |** file name | type                                     :ref:`Text file`
+**| ABSIMAGE |** file name | caption, scale, *num;non*, *time;not*   :ref:`Image file`
+**| COPY |** absolute path | folder                                  :ref:`Shell File`
+**| SHELL |** relative path | os, wait                               :ref:`Shell File`
+=================================================================== =====================
 
 
 .. _markup-D:
@@ -164,27 +185,30 @@ text or script. The header substring has the form:
 
     <hr>
 
-The *Doc API* publishes formatted *docs* from the rivt API strings.
+The **Doc API** publishes formatted docs as text, PDF or HTML files. Reports
+are assembled from docs using the **reportscript.py** file.
 
 ========================================================= ==================== 
-   Tags / Commands / Assignment                              Description
+   Tags - Commands                                            Description
 ========================================================= ==================== 
  **_[[METADATA]]** label                                    :ref:`Meta block` 
  **_[[END]]**                                               :ref:`End block`
-**| PDFATTACH |** relative path | place, cover              :ref:`Attach PDF`   
+**| PDFATTACH |** relative path | *front;back*, cover       :ref:`Attach PDF`   
 **| PUBLISH |** doc title | type                            :ref:`Publish Doc`
 ========================================================= ==================== 
 
 
-
 .. _markup-debug:
 
-**[7]** Debugging
+**[7]** Debug
 -------------------------------------------------------------------------------- 
 
 .. raw:: html
 
     <hr>
+
+API methods can be quickly isolated or the program terminated using the **Skip**
+and **Exit** APIs.
 
 **rv.S()**
 

@@ -87,8 +87,6 @@ The default parameters, when ommitted, are as follows:
 - section not merged
 - private section
 - continuous pages 
-  
--------------------------------------
 
 .. _Line Tags Summary:
 
@@ -112,13 +110,12 @@ rv.I,V                 text **_[R]**                              :ref:`Right ju
 rv.I,V                 text **_[B]**                              :ref:`Bold text` 
 rv.I,V                 text **_[C]**                              :ref:`Bold center text` 
 rv.I,V                **title _[T]**                              :ref:`Number table`
-rv.I,V      **ASCII text math _[M]** description                  :ref:`Text math` 
+rv.I,V      **ASCII ASCII math _[M]** description                  :ref:`ASCII math` 
 rv.I,V           **LaTeX math _[L]** description                  :ref:`LaTeX math` 
 rv.I,V                 text **_[V] var_name |** text              :ref:`Substitute value`
 all                     **##** text                               nonprinting comment
 ========== ==================================================== =============================
 
-----------------------------------
 
 .. _Block Tags Summary:
 
@@ -140,7 +137,6 @@ all         **_[[END]]**                              :ref:`End block`
 ========== ========================================= ===============================
 
 
-----------------------------------
 
 .. _Commands-list:
 
