@@ -5,33 +5,26 @@
 Home
 =================
 
-.. raw:: html
-
-   </div>
-
 
 .. figure::  _static/img/rivt-finalb.png
    :class: dark-light
    :scale: 20%
    :align: center
    :alt: rivt logo
-   
 
-.. raw:: html
-
-   <hr>
 
 .. |spaces| unicode:: U+00A0 U+00A0 U+00A0
-.. |space2| unicode:: U+00A0 U+00A0 U+00A0 U+00A0 U+00A0
-.. |space4| unicode:: U+00A0 U+00A0 U+00A0 U+00A0 U+00A0 U+00A0 U+00A0 U+00A0
-.. |space8| unicode:: U+00A0 U+00A0 U+00A0 U+00A0 U+00A0 U+00A0 U+00A0 U+00A0 U+00A0 U+00A0 U+00A0 U+00A0
 
 .. |rivt_logo| image:: _static/img/rivt-finalb.png
    :width: 60px
    :align: middle
    :target: https://pypi.org/project/rivtlib      
 
-   
+.. |rivtdev_logo| image:: _static/img/rvpython.jpg
+   :width: 60px
+   :align: middle
+   :target: https://github.com/rivt-info/rivtStudio/releases/latest
+
 .. |conda_logo| image:: _static/img/conda.png
    :width: 60px
    :align: middle
@@ -42,16 +35,11 @@ Home
    :align: middle
    :target: <https://vscodium.com/>
 
-.. |rivtdev_logo| image:: _static/img/rvpython.jpg
-   :width: 60px
-   :align: middle
-   :target: https://github.com/rivt-info/rivtStudio/releases/latest
-
 .. |git_logo| image:: _static/img/githubsrch.png
    :width: 60px
    :align: middle
    :target: :ref:`GitHub search <search-interface>`
-   
+
 .. |open_logo| image:: _static/img/openmod2.png
    :width: 60px
    :align: middle
@@ -71,42 +59,73 @@ Home
 .. _MathCad: https://www.mathcad.com/
 .. _openModels: https://openmodels.engineering
 
+----------------------------------
 
-*rivt* is an open source program, similar to `Matlab`_ or `MathCad`_ , designed
-for writing and sharing engineering documents with their sources. It is a 
-standalone desktop tool that may be used in conjunction with :ref:`GenAI <rivt-ai>`. 
-*rivt* documents are formatted as text, PDF or HTML files. This user manual is 
-an example of an HTML *rivt doc*. Other examples of *rivt files* and *docs* are 
-:ref:`here <rivt-tutor>`.
+**rivt Program**
 
-The program is developed using several open source components and
-distributed as a single, portable `zip file`_ that is updated weekly.
+---------------------------------
 
-**rivt Components**
+
+**rivt** is a a standalone desktop program for writing and sharing engineering
+documents and their sources. It processes and formats text, images, equations,
+and functions, similar to `Matlab`_ and `MathCad`_.
+
+**rivt** is distributed as an open source, cross-platform, portable zip file.
+It outputs formatted text, PDF or HTML documents (**docs**). This
+user manual is an example of an HTML **doc**. Additional examples of **rivt
+files** and **docs** are :ref:`here <rivt-tutor>`.
+
 
 .. table:: 
    :class: v-align-middle
-      
-   +----------------------------------------------------------------------------------------------------------+   
-   | |rivtdev_logo| |spaces| `rivtlib.py`_ is the Python library, similar in function to the Matlab runtime.  |
-   +----------------------------------------------------------------------------------------------------------+
-   | |conda_logo| |spaces| `Miniconda`_ and libraries is the Python distribution.                             |
-   +----------------------------------------------------------------------------------------------------------+
-   | |codium_logo| |spaces| `VSCodium`_ and extensions is the user interface                                  | 
-   +----------------------------------------------------------------------------------------------------------+
 
-See the :ref:`FAQ <Licenses>` for details on the open source licenses.
+   +----------------+--------------------------------------------------------+---------------------------+
+   |  icon          |                    program file                        |         description       |                               
+   +----------------+--------------------------------------------------------+---------------------------+
+   | |rivt_logo|    | `rivt-win64-vv-rr-bb.exe <https://rivtlib.dev>`_       |     Win64 distribution    |   
+   +----------------+--------------------------------------------------------+---------------------------+
+   | |rivt_logo|    | `rivt-macos-vv-rr-bb.tar.gz <https://rivtlib.dev>`_    |     macOS distribution    |
+   +----------------+--------------------------------------------------------+---------------------------+
+   | |rivt_logo|    | `rivt-linux-vv-rr-bb.tar.gz <https://rivtlib.dev>`_    |     Linux distribution    |
+   +----------------+--------------------------------------------------------+---------------------------+
 
-**Sharing a Project**
+------------------------------------
+
+**Distributions**
+
+------------------------------------
+
+**rivt** incorporates three open source distributions.
+
+.. table:: 
+   :class: v-align-middle
+
+   +----------------+------------------+---------------------------------------------------------+
+   |  icon          | distribution        |               description                            |
+   +----------------+------------------+---------------------------------------------------------+
+   | |rivtdev_logo| | `rivtlib.py`_    |    Python library, similar to Matlab runtime.           |
+   +----------------+------------------+---------------------------------------------------------+
+   | |conda_logo|   | `Miniconda`_     |    Python distribution with libraries                   |
+   +----------------+------------------+---------------------------------------------------------+
+   | |codium_logo|  | `VSCodium`_      |    IDE with profile and extensions                      |
+   +----------------+------------------+---------------------------------------------------------+
+
+
+See the :ref:`FAQ <Licenses>` for details on open source licenses.
+
+
+------------------------------------------------
+
+**Sharing rivt Projects**
 
 -----------------------------------------------
 
-A **rivt project** is a group of text, PDF and image files organized in a
-**rivt project folder**. By limiting the file types, a high level of security
-is ensured when sharing. Using **rivt markup** designated sections of 
-**rivt files** may be exported for sharing. Projects and files may be distributed
+A **rivt project** is a group of **source files** organized in a 
+**project folder**. The source files are limited to text, image and PDF files,
+which improves security. **rivt markup** can designate sections of a 
+**rivt project** for export and sharing. Projects and files are distributed 
 through cloud databases like **Google Drive**, or through account-registered
-repositories with version control like **GitHub**.
+repositories like **GitHub** if version control is needed.
 
 .. table:: 
    :class: v-align-middle
@@ -132,7 +151,7 @@ repositories with version control like **GitHub**.
 ==================================== ===========================================
                      
 
-.. centered:: Folder Structure \n required prefix shown in brackets
+.. centered:: Project folder (required prefixes shown in brackets)
 
 .. code-block:: bash
 
@@ -163,8 +182,8 @@ Mulitple reports and handbooks may be included in a single project. See
 :ref:`here <complete-folders>` for the expanded folder structure.
 
 *rivt* was developed because there are :ref:`many benefits <rvmotivation>` to
-freely sharing live, editable engineering documents. For questions and 
-comments please send an email to questions.comments@openmodels.engineering
+freely sharing engineering documents with sources. For questions and comments
+please send an email to questions.comments@openmodels.engineering
 
 .. raw:: html
 
@@ -181,5 +200,5 @@ comments please send an email to questions.comments@openmodels.engineering
    rvA01-overview.rst
    rvB01-api.rst
    rvC01-publish.rst
-   rvD01-vscodium.rst
+   rvD01-components.rst
    rvE01-quickref.rst
