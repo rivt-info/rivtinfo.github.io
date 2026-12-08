@@ -56,7 +56,7 @@ Home
 .. _rivtlib source: https://pypi.org/project/rivtlib/
 .. _zip file: https://github.com/rivt-info/rivtStudio/releases/latest
 .. _Miniconda: https://www.anaconda.com/docs/getting-started/concepts/anaconda-or-miniconda#miniconda
-.. _VSCodium: <https://vscodium.com/>
+.. _VSCodium: https://vscodium.com/
 .. _openModels: https://openmodels.engineering
 .. _Matlab: https://www.mathworks.com/products/matlab.html
 .. _Matlab runtime: https://www.mathworks.com/products/compiler/matlab-runtime.html
