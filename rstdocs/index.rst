@@ -61,7 +61,6 @@ Home
 .. _Matlab: https://www.mathworks.com/products/matlab.html
 .. _Matlab runtime: https://www.mathworks.com/products/compiler/matlab-runtime.html
 .. _MathCad: https://www.mathcad.com/
-.. _openModels: https://openmodels.engineering
 
 ----------------------------------
 
@@ -108,7 +107,7 @@ This user manual is an example of an HTML **doc**. Additional examples of
    +----------------------------------------+----------------------------------------------------+
    |    distribution                        |               description                          |
    +----------------------------------------+----------------------------------------------------+
-   | |rivtdev_logo| |spaces| `rivtlib.py`_  |    Python library, similar to Matlab runtime.      |
+   | |rivtdev_logo| |spaces| `rivtlib.py`_  |    Python library, similar to `Matlab runtime`_    |
    +----------------------------------------+----------------------------------------------------+
    | |conda_logo| |spaces| `Miniconda`_     |    Python distribution with libraries              |
    +----------------------------------------+----------------------------------------------------+
