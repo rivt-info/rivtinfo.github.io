@@ -137,10 +137,13 @@ repositories like **GitHub** if version control is needed.
 
 -----------------------------------------------
 
-Project folder (required prefix and generated names in brackets)
+**Project Folder** 
 
------------------------------------------------
+----------------------------------------------- 
 
+Required prefixes and names are in brackets. Underscore folders are generated
+by **rivt**. Multiple reports and handbooks may be included in a single
+project. See :ref:`here <complete-folders>` for the expanded folder structure.
 
 .. code-block:: bash
 
@@ -167,8 +170,7 @@ Project folder (required prefix and generated names in brackets)
                ├── [bk2-]chapter name/       chapter folder 
                └── [bk3-]chapter name/       chapter folder
 
-Mulitple reports and handbooks may be included in a single project. See
-:ref:`here <complete-folders>` for the expanded folder structure.
+
 
 *rivt* was developed because there are :ref:`many benefits <rvmotivation>` to
 freely sharing engineering documents with sources. For questions and comments
