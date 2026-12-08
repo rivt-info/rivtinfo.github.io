@@ -5,7 +5,10 @@
 Home
 =================
 
+.. raw:: html
+
    </div>
+
 
 .. figure::  _static/img/rivt-finalb.png
    :class: dark-light
