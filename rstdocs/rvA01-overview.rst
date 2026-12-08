@@ -3,8 +3,19 @@
 
 .. _rivt-overview:
 
+.. raw:: html
+
+    <hr>
+
+
 **[1]** Overview
 -------------------------------------------------------------------------------- 
+
+.. raw:: html
+
+    <hr>
+
+
 
 rivt is an open source project for writing and sharing engineering
 calculation documents [1]_. It runs on the Windows, Linux and macOS platforms.
@@ -37,12 +48,19 @@ This :ref:`tutorial <rivt-tutor>` provides examples of a :ref:`rivt file
 .. [1] *rivt* includes provisions for selectively exporting *rivt file*
     sections to a *public rivt folder* intended for open-source distribution.
 
-------------------------------------------------------
+
+.. raw:: html
+
+    <hr>
 
 .. _rvmotivation:
  
 **[2]** Motivation
 -------------------------------------------------------------------------------- 
+
+.. raw:: html
+
+    <hr>
 
 Freely sharing engineering document sources has been a challenge because
 commercial software does not support editing without the original software and
