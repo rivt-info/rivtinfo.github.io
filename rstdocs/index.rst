@@ -71,8 +71,8 @@ Home
 
 
 **rivt** is a a standalone desktop program for writing and sharing engineering
-documents and their sources. It processes and formats text, images, equations,
-and functions, similar to `Matlab`_ and `MathCad`_.
+documents and their sources. It processes text, images, equations, and
+functions - similar to `Matlab`_ and `MathCad`_.
 
 **rivt** is distributed as an open source, cross-platform, portable zip file.
 It outputs formatted text, PDF or HTML documents (**docs**). This
@@ -83,15 +83,15 @@ files** and **docs** are :ref:`here <rivt-tutor>`.
 .. table:: 
    :class: v-align-middle
 
-   +----------------+--------------------------------------------------------+---------------------------+
-   |  icon          |                    program file                        |         description       |                               
-   +----------------+--------------------------------------------------------+---------------------------+
-   | |rivt_logo|    | `rivt-win64-vv-rr-bb.exe <https://rivtlib.dev>`_       |     Win64 distribution    |   
-   +----------------+--------------------------------------------------------+---------------------------+
-   | |rivt_logo|    | `rivt-macos-vv-rr-bb.tar.gz <https://rivtlib.dev>`_    |     macOS distribution    |
-   +----------------+--------------------------------------------------------+---------------------------+
-   | |rivt_logo|    | `rivt-linux-vv-rr-bb.tar.gz <https://rivtlib.dev>`_    |     Linux distribution    |
-   +----------------+--------------------------------------------------------+---------------------------+
+   +--------------------------------------------------------+---------------------------+
+   |                    program file                        |         description       |                               
+   +--------------------------------------------------------+---------------------------+
+   | `rivt-win64-vv-rr-bb.exe <https://rivtlib.dev>`_       |     Win64 distribution    |   
+   +--------------------------------------------------------+---------------------------+
+   | `rivt-macos-vv-rr-bb.tar.gz <https://rivtlib.dev>`_    |     macOS distribution    |
+   +--------------------------------------------------------+---------------------------+
+   | `rivt-linux-vv-rr-bb.tar.gz <https://rivtlib.dev>`_    |     Linux distribution    |
+   +--------------------------------------------------------+---------------------------+
 
 ------------------------------------
 
