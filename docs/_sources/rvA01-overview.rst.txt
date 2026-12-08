@@ -12,7 +12,7 @@
     <hr>
 
 rivt is an open source project for writing and sharing engineering
-calculation documents [1]_. It runs on the Windows, Linux and macOS platforms.
+calculation documents. It runs on the Windows, Linux and macOS platforms.
 
 The basic componnent of rivt is a rivt file - a Python file (.py) that
 incorporates **rivt markup**. A rivt file (.py) uses rivt markup to organize
