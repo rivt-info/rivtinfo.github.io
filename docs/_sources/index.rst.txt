@@ -73,7 +73,7 @@ Home
 **rivt** is a a standalone desktop program for writing and sharing engineering
 documents and their sources. It processes text, images, equations, and
 functions - similar to `Matlab`_ and `MathCad`_ - and outputs formatted text,
-PDF or HTML documents (**docs**)
+PDF or HTML documents (**docs**).
 
 **rivt** is distributed as an open source, cross-platform, portable zip file.
 This user manual is an example of an HTML **doc**. Additional examples of
@@ -86,11 +86,11 @@ This user manual is an example of an HTML **doc**. Additional examples of
    +--------------------------------------------------------+---------------------------+
    |                    program file                        |         description       |                               
    +--------------------------------------------------------+---------------------------+
-   | `rivt-win64-vv-rr-bb.exe <https://rivtlib.dev>`_       |     Win64 distribution    |   
+   | `rivt-win64-vv-rr-bb.exe <https://rivtzip.dev>`_       |     Win64 distribution    |   
    +--------------------------------------------------------+---------------------------+
-   | `rivt-macos-vv-rr-bb.tar.gz <https://rivtlib.dev>`_    |     macOS distribution    |
+   | `rivt-macos-vv-rr-bb.tar.gz <https://rivtzip.dev>`_    |     macOS distribution    |
    +--------------------------------------------------------+---------------------------+
-   | `rivt-linux-vv-rr-bb.tar.gz <https://rivtlib.dev>`_    |     Linux distribution    |
+   | `rivt-linux-vv-rr-bb.tar.gz <https://rivtzip.dev>`_    |     Linux distribution    |
    +--------------------------------------------------------+---------------------------+
 
 ------------------------------------
@@ -105,15 +105,15 @@ This user manual is an example of an HTML **doc**. Additional examples of
 .. table:: 
    :class: v-align-middle
 
-   +----------------+------------------+---------------------------------------------------------+
-   |  icon          |  distribution    |               description                               |
-   +----------------+------------------+---------------------------------------------------------+
-   | |rivtdev_logo| | `rivtlib.py`_    |    Python library, similar to Matlab runtime.           |
-   +----------------+------------------+---------------------------------------------------------+
-   | |conda_logo|   | `Miniconda`_     |    Python distribution with libraries                   |
-   +----------------+------------------+---------------------------------------------------------+
-   | |codium_logo|  | `VSCodium`_      |    IDE with profile and extensions                      |
-   +----------------+------------------+---------------------------------------------------------+
+   +----------------------------------------+----------------------------------------------------+
+   |    distribution                        |               description                          |
+   +----------------------------------------+----------------------------------------------------+
+   | |rivtdev_logo| |spaces| `rivtlib.py`_  |    Python library, similar to Matlab runtime.      |
+   +----------------------------------------+----------------------------------------------------+
+   | |conda_logo| |spaces| `Miniconda`_     |    Python distribution with libraries              |
+   +----------------------------------------+----------------------------------------------------+
+   | |codium_logo| |spaces| `VSCodium`_     |    IDE with profile and extensions                 |
+   +----------------------------------------+----------------------------------------------------+
 
 ------------------------------------------------
 
