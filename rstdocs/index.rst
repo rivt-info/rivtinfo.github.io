@@ -171,7 +171,7 @@ project. See :ref:`here <complete-folders>` for the expanded folder structure.
 
 
 **rivt** was developed to :ref:`improve <rvmotivation>` the process of writing
-and sharing engineering documents. For questions and comments please send an
+and sharing engineering documents. For questions and comments please send
 email to questions.comments@openmodels.engineering
 
 .. raw:: html

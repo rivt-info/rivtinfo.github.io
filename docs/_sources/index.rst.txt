@@ -117,13 +117,13 @@ are :ref:`here <rivt-tutor>`.
 
 -----------------------------------------------
 
-A **rivt project** is a group of **rivt source files** organized in a 
-**project folder**. Source files are limited to text, image and PDF files
-which provides for secure distribution. **rivt markup** can designate specific 
-sections of a **rivt project** for export and sharing. Projects and files are 
-distributed through cloud databases like **Google Drive**, or through 
-registered repositories like **GitHub** where version control and file 
-processing is needed.
+A **rivt project** is a group of **rivt source files** organized in a **project
+folder** to produce a report. Source files are limited to text, image and PDF
+files which provides for secure distribution. **rivt markup** can designate
+specific sections of a **rivt project** for export and sharing. Projects and
+files are distributed through cloud databases like **Google Drive**, or through
+registered repositories like **GitHub** when version and distribution
+control is needed.
 
 .. table:: 
    :class: v-align-middle
@@ -131,7 +131,7 @@ processing is needed.
    +-------------------------------------------------------------------------------------------------------------------------+
    | |open_logo| |spaces| `openModels`_ - online Google Drive database of shared models and files ( including **rivt** )     |
    +-------------------------------------------------------------------------------------------------------------------------+
-   | |git_logo| |spaces| :ref:`GitHub search <search-interface>` - interface for finding public **rivt** files on GitHub     |
+   | |git_logo| |spaces| :ref:`GitHub search <search-interface>` - interface for finding public **rivt projects** on GitHub  |
    +-------------------------------------------------------------------------------------------------------------------------+
 
 -----------------------------------------------
@@ -171,7 +171,7 @@ project. See :ref:`here <complete-folders>` for the expanded folder structure.
 
 
 **rivt** was developed to :ref:`improve <rvmotivation>` the process of writing
-and sharing engineering documents. For questions and comments please send an
+and sharing engineering documents. For questions and comments please send
 email to questions.comments@openmodels.engineering
 
 .. raw:: html
