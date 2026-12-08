@@ -4,7 +4,11 @@
 .. _rivt-markup:
 
 **[1]** Tags and Commands
-----------------------------
+-------------------------------------------------------------------------------- 
+
+.. raw:: html
+
+    <hr>
 
 In addition to a subset of *restructuredText* markup, *rivt* provides its own
 set of *tags* and *commands* scoped to the API methods. They are summarized in
@@ -43,13 +47,16 @@ the following sections.
     the *singledoc* parameter is set, the *resource files* and *docs* are
     stored in the *rivt root folder*.
 
-------------------------------------
 
 
 .. _markup-R:
 
 **[2]** rv.R Markup
-------------------------------------
+-------------------------------------------------------------------------------- 
+
+.. raw:: html
+
+    <hr>
 
 The *Run API*  executes scripts commands. 
 
@@ -60,8 +67,6 @@ The *Run API*  executes scripts commands.
 **_[[END]]**                               :ref:`End block`
 **| SHELL |** relative path | os, wait     :ref:`Shell File`
 ========================================= =====================
-
-------------------------------------------
 
 .. _markup-I:
 
@@ -90,12 +95,15 @@ text title **_[T]**                                                    :ref:`Num
 **| TABLE |** file | title, width, rows, align, head                   :ref:`Table file`     
 ==================================================================== =========================
 
--------------------------------------------------
 
 .. _markup-V:
  
 **[4]** rv.V Markup
----------------------------------------------
+-------------------------------------------------------------------------------- 
+
+.. raw:: html
+
+    <hr>
 
 The *Values API* defines values and evaluates equations and functions.
 
@@ -115,7 +123,7 @@ c **:=:** expression | unit1, unit2, decimal | label, number       :ref:`Functio
 a **<** c  | decimal | text1,text2,align, num                      :ref:`Compare value`
 ================================================================= ========================
 
----------------------------------------
+
 
 .. _markup-T:
 
@@ -142,12 +150,15 @@ text or script. The header substring has the form:
    latex                        LaTeX (requires LaTeX installation)
 =========================== ====================================================
 
----------------------------------------
 
 .. _markup-D:
 
 **[6]** rv.D Markup
---------------------------------
+-------------------------------------------------------------------------------- 
+
+.. raw:: html
+
+    <hr>
 
 The *Doc API* publishes formatted *docs* from the rivt API strings.
 

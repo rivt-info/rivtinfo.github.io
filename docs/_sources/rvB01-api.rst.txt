@@ -11,21 +11,17 @@
     <hr>
 
 
-There are five primary API methods that utilize rivt markup and generate rivt
-docs.
+There are five primary **API methods** that utilize rivt markup and generate
+rivt docs.
 
 .. raw:: html
 
     <p style="border-width:2px; border-style:solid; border-color:#49b2c3;padding: 1em;">
 
     <b>R():</b> Run - run scripts on internal values <br>
-
     <b>I():</b> Insert - insert static sources e.g. images, text, and PDF files <br>
-
     <b>V():</b> Values - calculate values from equations and functions <br>
-
     <b>T(): </b> Tasks - run external programs and capture output<br>
-
     <b>D()</b> Docs - :ref:`publishes <rivt-publish>` a doc<br>
 
 **rivt markup** assembles source materials that include text, 
@@ -60,7 +56,7 @@ It is designed to be:
 .. _rivt-api:
 
 **[2]** API
---------------------------------------------------------- 
+--------------------------------------------------------------------------------
 
 .. raw:: html
 
@@ -92,11 +88,10 @@ The *rivt API* also provides scope for :ref:`rivt markup <rivt-markup>`
 
 
 
-
 .. _rivt-settings:
 
 **[3]** File Structure
--------------------------------------------------
+--------------------------------------------------------------------------------
 
 .. raw:: html
 
@@ -132,13 +127,12 @@ See :ref:`rivt markup <rivt-markup>` for further details.
         
         """)
 
-----------------------------------------
 
 
 .. _rivt-header:
 
 **[4]** Header String 
--------------------------------------------------
+--------------------------------------------------------------------------------
 
 
 .. raw:: html
@@ -219,12 +213,11 @@ The default parameters, when ommitted, are as follows:
 Note: that section breaks at the *doc* level are specified in the 
 :ref:`METADATA block <publish-settings>`. 
 
-------------------------------------------------
 
 .. _rivt-content:
 
 **[5]** Content String
----------------------------------
+--------------------------------------------------------------------------------
 
 .. raw:: html
 
