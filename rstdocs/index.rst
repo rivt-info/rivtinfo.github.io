@@ -70,11 +70,11 @@ Home
 
 
 **rivt** is a a standalone desktop program for writing and sharing engineering
-documents and their sources. It processes **rivt files** (.py) with text, images,
-equations, and functions - similar to `Matlab`_ and `MathCad`_ - and outputs
-formatted text, PDF or HTML documents (**docs**). This user manual is an
-example of an HTML **doc**. Additional examples of **rivt files** and **docs**
-are :ref:`here <rivt-tutor>`.
+documents and their sources. It processes **rivt files** (.py) that include
+text, images, tables, equations and function sources - similar to `Matlab`_ and
+`MathCad`_. It outputs text, PDF or HTML formatted documents (**docs**). This
+user manual is an example of an HTML **doc**. Examples of **rivt
+files** and **docs** are :ref:`here <rivt-tutor>`.
 
 **rivt** is distributed as an open source, cross-platform, portable zip file.
 
@@ -118,12 +118,17 @@ are :ref:`here <rivt-tutor>`.
 -----------------------------------------------
 
 A **rivt project** is a group of **rivt source files** organized in a **project
-folder** to produce a report. Source files are limited to text, image and PDF
+folder**. Source files are limited to text, image and PDF
 files which provides for secure distribution. **rivt markup** can designate
 specific sections of a **rivt project** for export and sharing. Projects and
 files are distributed through cloud databases like **Google Drive**, or through
 registered repositories like **GitHub** when version and distribution
-control is needed.
+control is needed. 
+
+A **rivt project** may contain **report** and **handbook folders**. A report
+folder produces a a text, PDF or HTMLreport from one or more **rivt files**. A
+**hanbook folder** topically organizes rivt files for straightforward addition
+to **report folders**.
 
 .. table:: 
    :class: v-align-middle
