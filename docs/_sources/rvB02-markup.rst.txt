@@ -10,9 +10,8 @@
 
     <hr>
 
-In addition to a subset of *restructuredText* markup, *rivt* provides its own
-set of *tags* and *commands* scoped to the API methods. They are summarized in
-the following sections.
+**rivt markup** provides a set of **tags**, **assignments** and **commands**
+scoped to the API methods. They are summarized in the following sections.
 
 :ref:`Line Tags <line summary>`
 
@@ -30,9 +29,10 @@ the following sections.
     function (**:=:**) and compare (**<>**) commands that are used to 
     define, assign and compare values.
 
+
 :ref:`Commands <command-summary>`
 
-    *rivt commands* read and write external files. They typically start in the
+    rivt commands read and write external files. They typically start in the
     first column with a vertical bar ( | ) followed by the command name, file
     path, and parameters.
 
@@ -51,7 +51,7 @@ the following sections.
 
 .. _markup-R:
 
-**[2]** rv.R Markup
+**[2]** rv.R()
 -------------------------------------------------------------------------------- 
 
 .. raw:: html
@@ -70,9 +70,13 @@ The *Run API*  executes scripts commands.
 
 .. _markup-I:
 
-**[3]** rv.I Markup
--------------------------------------------------------------------------------
- 
+**[3]** rv.I()
+-------------------------------------------------------------------------------- 
+
+.. raw:: html
+
+    <hr>
+
 The *Insert API* inserts and formats static sources into the *doc*,
 including images, tables, links and formatted text.
 
@@ -98,7 +102,7 @@ text title **_[T]**                                                    :ref:`Num
 
 .. _markup-V:
  
-**[4]** rv.V Markup
+**[4]** rv.V()
 -------------------------------------------------------------------------------- 
 
 .. raw:: html
@@ -127,7 +131,7 @@ a **<** c  | decimal | text1,text2,align, num                      :ref:`Compare
 
 .. _markup-T:
 
-**[5]** rv.T Text
+**[5]** rv.T()
 ------------------------------------------------ 
 
 The *Text API* processes text and scripts. It does not use markup. The
@@ -153,7 +157,7 @@ text or script. The header substring has the form:
 
 .. _markup-D:
 
-**[6]** rv.D Markup
+**[6]** rv.D()
 -------------------------------------------------------------------------------- 
 
 .. raw:: html
@@ -170,3 +174,22 @@ The *Doc API* publishes formatted *docs* from the rivt API strings.
 **| PDFATTACH |** relative path | place, cover              :ref:`Attach PDF`   
 **| PUBLISH |** doc title | type                            :ref:`Publish Doc`
 ========================================================= ==================== 
+
+
+
+.. _markup-debug:
+
+**[7]** Debugging
+-------------------------------------------------------------------------------- 
+
+.. raw:: html
+
+    <hr>
+
+**rv.S()**
+
+The *Skip API* skips the section. It can be used for debugging or annotation.
+
+**rv.X()**
+
+The *Exit API* terminates the program. It can be used for debugging.

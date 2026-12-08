@@ -404,9 +404,8 @@
 <h1><strong>B.2 |</strong> Markup<a class="headerlink" href="#b-2-markup" title="Link to this heading">#</a></h1>
 <section id="tags-and-commands">
 <span id="rivt-markup"></span><h2><strong>[1]</strong> Tags and Commands<a class="headerlink" href="#tags-and-commands" title="Link to this heading">#</a></h2>
-<hr><p>In addition to a subset of <em>restructuredText</em> markup, <em>rivt</em> provides its own
-set of <em>tags</em> and <em>commands</em> scoped to the API methods. They are summarized in
-the following sections.</p>
+<hr><p><strong>rivt markup</strong> provides a set of <strong>tags</strong>, <strong>assignments</strong> and <strong>commands</strong>
+scoped to the API methods. They are summarized in the following sections.</p>
 <p><a class="reference internal" href="rvB03-linetags.html#line-summary"><span class="std std-ref">Line Tags</span></a></p>
 <blockquote>
 <div><p>A <a class="reference internal" href="rvE02-terms.html#term-line-tag"><span class="xref std std-term">line tag</span></a> formats a line of text and is denoted with a single
@@ -425,7 +424,7 @@ define, assign and compare values.</p>
 </div></blockquote>
 <p><a class="reference internal" href="rvB06-commands.html#command-summary"><span class="std std-ref">Commands</span></a></p>
 <blockquote>
-<div><p><em>rivt commands</em> read and write external files. They typically start in the
+<div><p>rivt commands read and write external files. They typically start in the
 first column with a vertical bar ( | ) followed by the command name, file
 path, and parameters.</p>
 <div class="highlight-bash notranslate"><div class="highlight"><pre><span></span><span class="p">|</span><span class="w"> </span>COMMAND<span class="w"> </span><span class="p">|</span><span class="w"> </span>relative<span class="w"> </span>path<span class="w"> </span><span class="p">|</span><span class="w"> </span>parameters
@@ -438,8 +437,8 @@ the <em>singledoc</em> parameter is set, the <em>resource files</em> and <em>doc
 stored in the <em>rivt root folder</em>.</p>
 </div></blockquote>
 </section>
-<section id="rv-r-markup">
-<span id="markup-r"></span><h2><strong>[2]</strong> rv.R Markup<a class="headerlink" href="#rv-r-markup" title="Link to this heading">#</a></h2>
+<section id="rv-r">
+<span id="markup-r"></span><h2><strong>[2]</strong> rv.R()<a class="headerlink" href="#rv-r" title="Link to this heading">#</a></h2>
 <hr><p>The <em>Run API</em>  executes scripts commands.</p>
 <div class="pst-scrollable-table-container"><table class="table">
 <thead>
@@ -461,9 +460,9 @@ stored in the <em>rivt root folder</em>.</p>
 </table>
 </div>
 </section>
-<section id="rv-i-markup">
-<span id="markup-i"></span><h2><strong>[3]</strong> rv.I Markup<a class="headerlink" href="#rv-i-markup" title="Link to this heading">#</a></h2>
-<p>The <em>Insert API</em> inserts and formats static sources into the <em>doc</em>,
+<section id="rv-i">
+<span id="markup-i"></span><h2><strong>[3]</strong> rv.I()<a class="headerlink" href="#rv-i" title="Link to this heading">#</a></h2>
+<hr><p>The <em>Insert API</em> inserts and formats static sources into the <em>doc</em>,
 including images, tables, links and formatted text.</p>
 <div class="pst-scrollable-table-container"><table class="table">
 <thead>
@@ -518,8 +517,8 @@ including images, tables, links and formatted text.</p>
 </table>
 </div>
 </section>
-<section id="rv-v-markup">
-<span id="markup-v"></span><h2><strong>[4]</strong> rv.V Markup<a class="headerlink" href="#rv-v-markup" title="Link to this heading">#</a></h2>
+<section id="rv-v">
+<span id="markup-v"></span><h2><strong>[4]</strong> rv.V()<a class="headerlink" href="#rv-v" title="Link to this heading">#</a></h2>
 <hr><p>The <em>Values API</em> defines values and evaluates equations and functions.</p>
 <div class="pst-scrollable-table-container"><table class="table">
 <thead>
@@ -580,8 +579,8 @@ including images, tables, links and formatted text.</p>
 </table>
 </div>
 </section>
-<section id="rv-t-text">
-<span id="markup-t"></span><h2><strong>[5]</strong> rv.T Text<a class="headerlink" href="#rv-t-text" title="Link to this heading">#</a></h2>
+<section id="rv-t">
+<span id="markup-t"></span><h2><strong>[5]</strong> rv.T()<a class="headerlink" href="#rv-t" title="Link to this heading">#</a></h2>
 <p>The <em>Text API</em> processes text and scripts. It does not use markup. The
 header substring takes an additional parameter that specifies the type of
 text or script. The header substring has the form:</p>
@@ -620,8 +619,8 @@ text or script. The header substring has the form:</p>
 </table>
 </div>
 </section>
-<section id="rv-d-markup">
-<span id="markup-d"></span><h2><strong>[6]</strong> rv.D Markup<a class="headerlink" href="#rv-d-markup" title="Link to this heading">#</a></h2>
+<section id="rv-d">
+<span id="markup-d"></span><h2><strong>[6]</strong> rv.D()<a class="headerlink" href="#rv-d" title="Link to this heading">#</a></h2>
 <hr><p>The <em>Doc API</em> publishes formatted <em>docs</em> from the rivt API strings.</p>
 <div class="pst-scrollable-table-container"><table class="table">
 <thead>
@@ -645,6 +644,13 @@ text or script. The header substring has the form:</p>
 </tbody>
 </table>
 </div>
+</section>
+<section id="debugging">
+<span id="markup-debug"></span><h2><strong>[7]</strong> Debugging<a class="headerlink" href="#debugging" title="Link to this heading">#</a></h2>
+<hr><p><strong>rv.S()</strong></p>
+<p>The <em>Skip API</em> skips the section. It can be used for debugging or annotation.</p>
+<p><strong>rv.X()</strong></p>
+<p>The <em>Exit API</em> terminates the program. It can be used for debugging.</p>
 </section>
 </section>
 
@@ -696,11 +702,12 @@ text or script. The header substring has the form:</p>
   <nav id="pst-page-toc-nav" class="page-toc" aria-labelledby="pst-page-navigation-heading-2">
     <ul class="pst-show_toc_level nav section-nav flex-column">
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#tags-and-commands"><strong>[1]</strong> Tags and Commands</a></li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#rv-r-markup"><strong>[2]</strong> rv.R Markup</a></li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#rv-i-markup"><strong>[3]</strong> rv.I Markup</a></li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#rv-v-markup"><strong>[4]</strong> rv.V Markup</a></li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#rv-t-text"><strong>[5]</strong> rv.T Text</a></li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#rv-d-markup"><strong>[6]</strong> rv.D Markup</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#rv-r"><strong>[2]</strong> rv.R()</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#rv-i"><strong>[3]</strong> rv.I()</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#rv-v"><strong>[4]</strong> rv.V()</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#rv-t"><strong>[5]</strong> rv.T()</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#rv-d"><strong>[6]</strong> rv.D()</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#debugging"><strong>[7]</strong> Debugging</a></li>
 </ul>
   </nav></div>
 

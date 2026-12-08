@@ -24,9 +24,9 @@ rivt docs.
     <b>T(): </b> Tasks - run external programs and capture output<br>
     <b>D()</b> Docs - :ref:`publishes <rivt-publish>` a doc<br>
 
-**rivt markup** assembles source materials that include text, 
-images, functions, equations, data, scripts and external program results. 
-It is designed to be:
+**rivt markup** assembles source materials that include text, images,
+functions, equations, data, scripts and external program results. It is
+designed to be:
 
 - lightweight 
    :term:`rivt markup` wraps and extends :term:`reStructuredText`
@@ -77,14 +77,14 @@ API Function         Name             Purpose
 **rv.S; X** (rS)     Skip; Exit    Editing - Skip section or exit program 
 ================= =============== ========================================
 
-An API function starts in the first column and takes a triple quoted
-:term:`rivt string` argument containing a *header and content substring*. The
-first line of the *rivt string* is the header substring, followed by a
-:term:`content substring` indented 4 spaces for readability and section
-folding. See :ref:`here <rivt-header>` for *rivt string* details. Where
-interactive IDEs are used **rv.S** and **rv.X** can be used for debugging.
+The API provides scope for :ref:`rivt markup <rivt-markup>` An API method
+starts in the first column and takes a triple quoted :term:`rivt string`
+argument containing a *header and content substring*. The first line of the
+*rivt string* is the header substring, followed by a :term:`content substring`
+indented 4 spaces for readability and section folding. See :ref:`here
+<rivt-header>` for *rivt string* details. Where interactive IDEs are used
+**rv.S** and **rv.X** can be used for debugging.
 
-The *rivt API* also provides scope for :ref:`rivt markup <rivt-markup>` 
 
 
 
