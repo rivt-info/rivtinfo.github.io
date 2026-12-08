@@ -35,42 +35,8 @@ panel and in the text doc output. An example
 *rivt file*, *docs* and tutorial are :ref:`here <rivt-tutor>` and may be 
 downloaded for local use
 
-.. _download-rivt:
 
-**[2]** Download
---------------------------------------------------------------------------------
-
-.. raw:: html
-
-    <hr>
-
-*rivt* may be downloaded from `Github <https://rivtzip.dev/>`_. The *rivt* zip
-file naming convention uses semantic versioning. When an "a" is appended it
-indicates an alpha release.
-
-.. code-block:: text
-
-    rivt-<platform>-major#.minor#.patch#
-
-The zip file contents must be unzipped into a directory with read-write access
-which is typically the users home folder or a flash drive. After unzipping,
-click the *rivt* shortcut to open the interface.
-
-- Open the rivt project folder.
-- Accept the trust prompts as needed.
-- Navigate to the example report folder
-- Open the example rivt file (.py)
-
-Click on the triangle in the upper right of the editor to run the
-file and output text, pdf or html docs, depending on the | PUBLISH | setting.
-See the :ref:`publish settings <rivt-publish>` for details.
-
-*rivtStudio* includes preinstalled extensions designed to simplify editing 
-navigation and running *rivt files*. They are listed in 
-:ref:`rivtStudio settings <rivtStudio-settings>` and may be explored and 
-modified in the interface. 
-
-**[3]** rivt file Anatomy 
+**[2]** rivt file Anatomy 
 -----------------------------------------------
  
 The table below shows the basic rivt file structure and its relationship to
@@ -126,3 +92,39 @@ The four examples provide:
 
 The next :ref:`section <rivt-tutor>` provides a step by step tutorial for
 creating a rivt file and compiling it to a doc.
+
+
+.. _download-rivt:
+
+**[3]** Download
+--------------------------------------------------------------------------------
+
+.. raw:: html
+
+    <hr>
+
+*rivt* may be downloaded from `Github <https://rivtzip.dev/>`_. The *rivt* zip
+file naming convention uses semantic versioning. When an "a" is appended it
+indicates an alpha release.
+
+.. code-block:: text
+
+    rivt-<platform>-major#.minor#.patch#
+
+The zip file contents must be unzipped into a directory with read-write access
+which is typically the users home folder or a flash drive. After unzipping,
+click the *rivt* shortcut to open the interface.
+
+- Open the rivt project folder.
+- Accept the trust prompts as needed.
+- Navigate to the example report folder
+- Open the example rivt file (.py)
+
+Click on the triangle in the upper right of the editor to run the
+file and output text, pdf or html docs, depending on the | PUBLISH | setting.
+See the :ref:`publish settings <rivt-publish>` for details.
+
+*rivtStudio* includes preinstalled extensions designed to simplify editing 
+navigation and running *rivt files*. They are listed in 
+:ref:`rivtStudio settings <rivtStudio-settings>` and may be explored and 
+modified in the interface. 

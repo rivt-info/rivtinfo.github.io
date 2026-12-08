@@ -3,9 +3,12 @@
 
 .. _rivt-tutor:
 
-
 **[1]** tutorial - Example 1
 -----------------------------------------------
+
+.. raw:: html
+
+    <hr>
 
 *rivt files* can be created from scratch as a *.py* file or by making a copy
 and editing an existing rivt file. The rivt file contents for this example are
