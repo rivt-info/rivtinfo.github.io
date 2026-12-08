@@ -6,30 +6,49 @@
 **[1]** Summary
 -------------------------------------------------------------------------------- 
 
-Four primary API functions are provided for assembling a wide variety of source
-materials into a *doc*. Source material can include external programs, images, functions,
+Four primary API methods are provided for assembling source materials into a
+*doc*. Source material can include external programs, images, functions,
 equations, data files and Python scripts.
 
 .. raw:: html
 
     <p style="border-width:2px; border-style:solid; border-color:#49b2c3;padding: 1em;">
 
-    <b>R():</b> Runs scripts on internal values <br>
+    <b>R():</b> Run - run scripts on internal values <br>
 
-    <b>I():</b> Inserts static sources e.g. images, text, and PDF files <br>
+    <b>I():</b> Insert - insert static sources e.g. images, text, and PDF files <br>
 
-    <b>V():</b> Values - calculates values from equations and functions <br>
+    <b>V():</b> Values - calculate values from equations and functions <br>
 
-    <b>T(): </b> Tasks - runs external programs <br>
+    <b>T(): </b> Tasks - run external programs and capture output<br>
 
-A fifth API, **rv.D**  publishes the *doc* and is documented :ref:`here <rivt-publish>`. 
+A fifth API, **rv.D**, :ref:`publishes <rivt-publish>` a doc.
 
-Examples of a *rivt file* with text, PDF and HTML *docs* are provided below.
+The rivt API is designed to be incorporated into Python code as a markup
+language that is:
 
-- :ref:`a rivt file <example-file>` 
-- :ref:`a text doc <text-doc>`
-- :ref:`a PDF doc <pdf-doc>`
-- :ref:`a HTML doc <html-doc>`
+- lightweight :term:`rivt markup` wraps and extends :term:`reStructuredText`
+    using fewer than three dozen tags and commands. *Tags* format lines and blocks
+    of text, *Commands* read and write files. *Assignments* process equations and
+    functions.
+
+- extensible 
+    **rivtlib** is written in Python with direct access to the large 
+    library of Python packages and functions. Python scripts and external 
+    programs can be integrated into a rivt doc through the Run and Tasks APIs.
+
+- versatile 
+    A rivt file produces text, HTML or PDF docs from the same file. 
+    Multiple docs can be organized into reports. **Handbooks** provide a 
+    convenient way to organize files around a subject matter for selection and 
+    insertion into reports. rivt can be run within a variety of IDEs or no IDE 
+    at all.
+
+- efficient
+    The file and folder organization is intuitive, and produces clear, organized 
+    documents with default settings. Settings may be customized via *conf.py* 
+    and *yaml* files. Reports can be easily assembled by copy and paste from 
+    existing projects.
 
 ------------------------------------------------
 
@@ -38,31 +57,6 @@ Examples of a *rivt file* with text, PDF and HTML *docs* are provided below.
 
 **[2]** API
 --------------------------------------------------------- 
-
-The rivt API is designed to be:
-
-- lightweight
-    :term:`rivt markup` wraps :term:`reStructuredText` and uses fewer than
-    three dozen tags and commands. *rivt tags* format lines and blocks of text 
-    and *commands* read and write files.
-
-- extensible 
-    *rivtlib* is written in Python with direct access to the large 
-    library of Python packages and functions. Python scripts and external 
-    programs can be integrated into a *rivt doc* throught the Run and Tools APIs.
-
-- versatile 
-    A *rivt file* produces a text, HTML or PDF *doc* from the same file. 
-    Multiple *docs* can be organized into reports. *rivtbooks* provide a 
-    convenient way to organize files around a subject matter for insertion into
-    reports. *rivt* can be run within a variety of IDEs.
-
-- efficient
-    The file and folder organization is intuitive and produces clear, organized 
-    documents with default settings. Settings may be customized via *conf.py* 
-    and *yaml* files. A *rivt doc* can be generated from a 
-    single file or, adding more files using the same folder structure to geneate
-    a large organized report. 
 
 The API methods are listed in the table below, where (rS) is a triple quoted 
 :term:`rivt string` argument.
@@ -79,11 +73,11 @@ API Function         Name             Purpose
 ================= =============== ========================================
 
 An API function starts in the first column and takes a triple quoted
-:term:`rivt string` argument containing a *header and content substring*.
-The first line of the *rivt string* is the header substring, 
-followed by a :term:`content substring` indented 4 spaces 
-for readability and section folding. See :ref:`here <rivt-header>` for 
-*rivt string* details.
+:term:`rivt string` argument containing a *header and content substring*. The
+first line of the *rivt string* is the header substring, followed by a
+:term:`content substring` indented 4 spaces for readability and section
+folding. See :ref:`here <rivt-header>` for *rivt string* details. Where
+interactive IDEs are used **rv.S** and **rv.X** can be used for debugging.
 
 The *rivt API* also provides scope for :ref:`rivt markup <rivt-markup>` 
 
@@ -92,13 +86,17 @@ The *rivt API* also provides scope for :ref:`rivt markup <rivt-markup>`
 
 .. _rivt-settings:
 
-**[3]** File Settings
+**[3]** File Structure
 -------------------------------------------------
 
-There are several comment settings that apply to the entire rivt file. They
-are specified in the *comment settings* immediately following the import
-statement. Default settings are shown in parentheses and do not need to be 
-specified. See :ref:`rivt markup <rivt-markup>` for further details.
+A rivt file begins with importing the rivt API followed by optional process
+settings. API method calls are processed sequentially and may be included in
+any number and order.
+
+Process settings apply to the entire rivt file. They are specified as 
+**comment settings** immediately following the import statement. Default 
+settings are shown in parentheses and do not need to be specified. 
+See :ref:`rivt markup <rivt-markup>` for further details.
 
 
 .. code-block:: python
@@ -126,16 +124,17 @@ specified. See :ref:`rivt markup <rivt-markup>` for further details.
 
 .. _rivt-header:
 
-**[4]** String Header
+**[4]** Header String 
 -------------------------------------------------
 
-Individual *API methods* define sections.  Each API function 
-takes a raw, triple quoted :term:`rivt string` composed of a 
-:term:`header substring` on the first line followed by a multi-line 
-:term:`content substring`. The *header line* defines section processing 
-parameters. The *content substring* includes :term:`rivt markup` and is indented 
-four spaces for improved readability and navigation (e.g. section folding). 
-*rivt markup* commands and tags will vary depending on the API function.
+Each *API method* defines a doc section and takes a raw, triple quoted
+:term:`rivt string` argument. The rivt string is composed of a 
+:term:`header substring` on the first line, followed by a multi-line 
+:term:`content substring`. The *header line* defines section 
+processing parameters. The *content substring* includes 
+:term:`rivt markup` and is indented four spaces for improved readability and 
+navigation (e.g. section folding). *rivt markup* commands and tags will 
+vary depending on the API method.
 
 The :term:`header substring` starts with a *section label*, also used as the
 section title, followed by *section parameters* that override default behavior.
@@ -206,7 +205,7 @@ Note: that section breaks at the *doc* level are specified in the
 
 .. _rivt-content:
 
-**[5]** String Content
+**[5]** Content String
 ---------------------------------
 
 The :term:`content substring` is indented four spaces for legibility and 
@@ -233,16 +232,6 @@ surrounding words with * or ** will format a word as italic or bold.
 In addition block tags in the *Tools function* (rv.R) directly supports
 processing HTML, LaTeX and reStructuredText scripts.
 
-
-.. _rivt-tips:
-
-**[6]** Tips 
----------------------------------
-
-Where interactive IDEs are used **rv.S** and **rv.X** can be used for
-debugging. Cell notation can be used for the navigation panels generated
-rivtStudio. Note that Ctrl+Alt+C inserts a cell label (# %%) followed by the
-section title if the cursor is on the first line of the section.
 
 .. toctree::
     :maxdepth: 2

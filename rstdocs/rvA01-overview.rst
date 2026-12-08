@@ -6,31 +6,33 @@
 **[1]** Overview
 -------------------------------------------------------------------------------- 
 
-*rivt* is an open source project for writing and sharing engineering
+rivt is an open source project for writing and sharing engineering
 calculation documents [1]_. It runs on the Windows, Linux and macOS platforms.
-*rivt* files include:
 
-- *rivtlib* - a `Python package <https://pypi.org/project/rivtlib/>`_ that formats and compiles *rivt files* into *rivt docs*
-- *rivt files* - text documents written using *rivt markup*
-- *rivt docs* - formatted text, HTML and PDF *docs* output from *rivt files*
+The basic componnent of rivt is a rivt file - a Python file (.py) that
+incorporates **rivt markup**. A rivt file (.py) uses rivt markup to organize
+text, calculations, images, code and external programs and output a **rivt doc**. 
+A doc is a formatted text, HTML or PDF document output from the same rivt file.
 
-A *rivt* file (.py) uses *rivt markup* to organize text, calculations, images,
-code and external programs to publish *rivt doc*. A *doc* is a formatted
-text, HTML and PDF document. The *rivt* folder structure provides a replicable
-format for organizing a wide variety of file types. Groups of *docs* can be 
-assembled into a structured *rivt report*.
+rivt markup is embedded in triple quoted strings arguements to the the rivt
+API - a small collection of Python methods. By embedding *rivt markup* in Python
+code, all of the tools for processing Python become avaliable as part of the
+rivt workflow.
 
-This :ref:`tutorial <rivt-tutor>` provides examples of a 
-:ref:`rivt file <example-file>` and its :ref:`text <text-doc>`, 
-:ref:`PDF <pdf-doc>`, and :ref:`HTML <html-doc>` *docs*.  To get started 
-running examples see :ref:`install <rivt-overview>`. For *rivt
-with AI* see :ref:`here <rivt-ai>`.
+rivt files are organized in a *project folder* structure that may include one
+or more rivt files. The *rivt* folder structure provides a replicable format
+for organizing a wide variety of file types into reports or handbooks. The file
+and folder structure is designed to facilitate sharing [1]_.
 
 *rivt* projects, reports and handbooks may be shared and distributed as zip 
-files through any cloud storage service. Examples are available on 
-*Google Drive* and searchable at `openmodels.info <https://www.openmodels.info>`_. 
-A convenient interface for searching public *rivt* READMEs on GitHub 
-is :ref:`here <search-interface>`.
+files through any cloud storage service. Examples are available at 
+`openmodels.info <https://www.openmodels.info>` and on 
+:ref:`GitHub <search-interface>`.
+
+This :ref:`tutorial <rivt-tutor>` provides examples of a :ref:`rivt file
+<example-file>` and its :ref:`text <text-doc>`, :ref:`PDF <pdf-doc>`, and
+:ref:`HTML <html-doc>` *docs*. 
+
 
 .. [1] *rivt* includes provisions for selectively exporting *rivt file*
     sections to a *public rivt folder* intended for open-source distribution.
@@ -42,19 +44,18 @@ is :ref:`here <search-interface>`.
 **[2]** Motivation
 -------------------------------------------------------------------------------- 
 
-Freely sharing live engineering documents has been a challenge because
-commercial software does not align with this objective, and because the
-documents are complex. They may include text, images, tables, calculations,
-active models and computer code. They are also dynamic, and frequently updated
-and recalculated as project designs evolve and change.
+Freely sharing engineering document sources has been a challenge because
+commercial software does not support editing without the original software and
+because engioneering documents are complex. They may include text, images,
+tables, calculations, active models and computer code. 
 
-The need for reuse of engineering documents is a matter of reducing writing
-time and increasing time for independent creative thought and checking.
+The need for reuse of engineering documents arises from the need to reduce
+repetitive writing and checking of similar analysis and design calculations.
 Most engineering calculations are not fundamentally unique. The basic equations
-and methods are shared across many projects. However they are organized
-in unique ways for specific project requirements. The commercial market
-response to this has been to develop a number of siloed programs with
-barriers to sharing and reuse including:
+and methods are shared across many projects. However they are organized in
+unique ways for specific project requirements. The commercial market has
+developed a number of powerful but siloed programs with barriers to sharing and
+reuse, including:
 
 - incompatible documents across different programs
 - costly software updates that are backward incompatible
@@ -94,21 +95,19 @@ Quarto           yes          yes        no     no        no           no       
 .. [10] Text, PDF, and HTML documents from the same input file.
 
 
-*rivt* produces organized, formatted engineering documents from active
-calculation files that can be shared anywhere. The primary use cases for *rivt*
-include:
+The primary use cases for *rivt* include:
 
 A. producing reusable engineering documents that are easier to write, edit and 
-   maintain compared to LaTeX, Excel, or Word
+   maintain compared to other widely used programs like LaTeX, Excel, or Word
 
 B. producing documents that need to be separated into public
    and private parts prior to sharing
 
-C. using Python and AI tools to write engineering documents
+C. using Python and AI tools to write and check engineering documents
 
-D. functioning as a front and back end for external software
+D. functioning as a front and back end for other software
 
-Engineering document types include:
+The engineering document types that rivt can generateinclude:
 
 #. internal communications
 #. research documentation
@@ -121,8 +120,8 @@ Engineering document types include:
 *rivt* may not be the best fit for all use cases. `Quarto <https://quarto.org/>`_ 
 is likely a better fit for static documents with highly specific format requirements 
 including journal articles and books. For interactive calculation documents 
-that do not need organized report output or separation of private and public 
-sections `Jupyter Notebooks <https://jupyter.org/>`_ is likely a better tool.
+that do not need organized report output, or separation of private and public 
+sections, `Jupyter Notebooks <https://jupyter.org/>`_ may be a better tool.
 
 .. toctree::
     :maxdepth: 1

@@ -402,32 +402,30 @@
 <h1><strong>A.1 |</strong> Start<a class="headerlink" href="#a-1-start" title="Link to this heading">#</a></h1>
 <section id="overview">
 <span id="rivt-overview"></span><h2><strong>[1]</strong> Overview<a class="headerlink" href="#overview" title="Link to this heading">#</a></h2>
-<p><em>rivt</em> is an open source project for writing and sharing engineering
-calculation documents <a class="footnote-reference brackets" href="#id2" id="id1" role="doc-noteref"><span class="fn-bracket">[</span>1<span class="fn-bracket">]</span></a>. It runs on the Windows, Linux and macOS platforms.
-<em>rivt</em> files include:</p>
-<ul class="simple">
-<li><p><em>rivtlib</em> - a <a class="reference external" href="https://pypi.org/project/rivtlib/" rel="noreferrer" target="_blank">Python package</a> that formats and compiles <em>rivt files</em> into <em>rivt docs</em></p></li>
-<li><p><em>rivt files</em> - text documents written using <em>rivt markup</em></p></li>
-<li><p><em>rivt docs</em> - formatted text, HTML and PDF <em>docs</em> output from <em>rivt files</em></p></li>
-</ul>
-<p>A <em>rivt</em> file (.py) uses <em>rivt markup</em> to organize text, calculations, images,
-code and external programs to publish <em>rivt doc</em>. A <em>doc</em> is a formatted
-text, HTML and PDF document. The <em>rivt</em> folder structure provides a replicable
-format for organizing a wide variety of file types. Groups of <em>docs</em> can be
-assembled into a structured <em>rivt report</em>.</p>
-<p>This <a class="reference internal" href="rvA03-tutor.html#rivt-tutor"><span class="std std-ref">tutorial</span></a> provides examples of a
-<a class="reference internal" href="rvA04-exfile.html#example-file"><span class="std std-ref">rivt file</span></a> and its <a class="reference internal" href="rvA05-txtdoc.html#text-doc"><span class="std std-ref">text</span></a>,
-<a class="reference internal" href="rvA07-pdfdoc.html#pdf-doc"><span class="std std-ref">PDF</span></a>, and <a class="reference internal" href="rvA06-htmldoc.html#html-doc"><span class="std std-ref">HTML</span></a> <em>docs</em>.  To get started
-running examples see <a class="reference internal" href="#rivt-overview"><span class="std std-ref">install</span></a>. For <em>rivt
-with AI</em> see <a class="reference internal" href="rvD03-rivtai.html#rivt-ai"><span class="std std-ref">here</span></a>.</p>
+<p>rivt is an open source project for writing and sharing engineering
+calculation documents <a class="footnote-reference brackets" href="#id3" id="id1" role="doc-noteref"><span class="fn-bracket">[</span>1<span class="fn-bracket">]</span></a>. It runs on the Windows, Linux and macOS platforms.</p>
+<p>The basic componnent of rivt is a rivt file - a Python file (.py) that
+incorporates <strong>rivt markup</strong>. A rivt file (.py) uses rivt markup to organize
+text, calculations, images, code and external programs and output a <strong>rivt doc</strong>.
+A doc is a formatted text, HTML or PDF document output from the same rivt file.</p>
+<p>rivt markup is embedded in triple quoted strings arguements to the the rivt
+API - a small collection of Python methods. By embedding <em>rivt markup</em> in Python
+code, all of the tools for processing Python become avaliable as part of the
+rivt workflow.</p>
+<p>rivt files are organized in a <em>project folder</em> structure that may include one
+or more rivt files. The <em>rivt</em> folder structure provides a replicable format
+for organizing a wide variety of file types into reports or handbooks. The file
+and folder structure is designed to facilitate sharing <a class="footnote-reference brackets" href="#id3" id="id2" role="doc-noteref"><span class="fn-bracket">[</span>1<span class="fn-bracket">]</span></a>.</p>
 <p><em>rivt</em> projects, reports and handbooks may be shared and distributed as zip
-files through any cloud storage service. Examples are available on
-<em>Google Drive</em> and searchable at <a class="reference external" href="https://www.openmodels.info" rel="noreferrer" target="_blank">openmodels.info</a>.
-A convenient interface for searching public <em>rivt</em> READMEs on GitHub
-is <a class="reference internal" href="rvD04-collab.html#search-interface"><span class="std std-ref">here</span></a>.</p>
+files through any cloud storage service. Examples are available at
+<cite>openmodels.info &lt;https://www.openmodels.info&gt;</cite> and on
+<a class="reference internal" href="rvD04-collab.html#search-interface"><span class="std std-ref">GitHub</span></a>.</p>
+<p>This <a class="reference internal" href="rvA03-tutor.html#rivt-tutor"><span class="std std-ref">tutorial</span></a> provides examples of a <a class="reference internal" href="rvA04-exfile.html#example-file"><span class="std std-ref">rivt file</span></a> and its <a class="reference internal" href="rvA05-txtdoc.html#text-doc"><span class="std std-ref">text</span></a>, <a class="reference internal" href="rvA07-pdfdoc.html#pdf-doc"><span class="std std-ref">PDF</span></a>, and
+<a class="reference internal" href="rvA06-htmldoc.html#html-doc"><span class="std std-ref">HTML</span></a> <em>docs</em>.</p>
 <aside class="footnote-list brackets">
-<aside class="footnote brackets" id="id2" role="doc-footnote">
-<span class="label"><span class="fn-bracket">[</span><a role="doc-backlink" href="#id1">1</a><span class="fn-bracket">]</span></span>
+<aside class="footnote brackets" id="id3" role="doc-footnote">
+<span class="label"><span class="fn-bracket">[</span>1<span class="fn-bracket">]</span></span>
+<span class="backrefs">(<a role="doc-backlink" href="#id1">1</a>,<a role="doc-backlink" href="#id2">2</a>)</span>
 <p><em>rivt</em> includes provisions for selectively exporting <em>rivt file</em>
 sections to a <em>public rivt folder</em> intended for open-source distribution.</p>
 </aside>
@@ -436,18 +434,17 @@ sections to a <em>public rivt folder</em> intended for open-source distribution.
 <hr class="docutils" />
 <section id="motivation">
 <span id="rvmotivation"></span><h2><strong>[2]</strong> Motivation<a class="headerlink" href="#motivation" title="Link to this heading">#</a></h2>
-<p>Freely sharing live engineering documents has been a challenge because
-commercial software does not align with this objective, and because the
-documents are complex. They may include text, images, tables, calculations,
-active models and computer code. They are also dynamic, and frequently updated
-and recalculated as project designs evolve and change.</p>
-<p>The need for reuse of engineering documents is a matter of reducing writing
-time and increasing time for independent creative thought and checking.
+<p>Freely sharing engineering document sources has been a challenge because
+commercial software does not support editing without the original software and
+because engioneering documents are complex. They may include text, images,
+tables, calculations, active models and computer code.</p>
+<p>The need for reuse of engineering documents arises from the need to reduce
+repetitive writing and checking of similar analysis and design calculations.
 Most engineering calculations are not fundamentally unique. The basic equations
-and methods are shared across many projects. However they are organized
-in unique ways for specific project requirements. The commercial market
-response to this has been to develop a number of siloed programs with
-barriers to sharing and reuse including:</p>
+and methods are shared across many projects. However they are organized in
+unique ways for specific project requirements. The commercial market has
+developed a number of powerful but siloed programs with barriers to sharing and
+reuse, including:</p>
 <ul class="simple">
 <li><p>incompatible documents across different programs</p></li>
 <li><p>costly software updates that are backward incompatible</p></li>
@@ -462,15 +459,15 @@ programs that <em>rivt</em> is designed to complement or replace.</p>
 <div class="pst-scrollable-table-container"><table class="table">
 <thead>
 <tr class="row-odd"><th class="head"><p>Program</p></th>
-<th class="head"><p>Reprt <a class="footnote-reference brackets" href="#id12" id="id3" role="doc-noteref"><span class="fn-bracket">[</span>2<span class="fn-bracket">]</span></a></p></th>
-<th class="head"><p>Ver <a class="footnote-reference brackets" href="#id13" id="id4" role="doc-noteref"><span class="fn-bracket">[</span>3<span class="fn-bracket">]</span></a></p></th>
-<th class="head"><p>Txt <a class="footnote-reference brackets" href="#id14" id="id5" role="doc-noteref"><span class="fn-bracket">[</span>4<span class="fn-bracket">]</span></a></p></th>
-<th class="head"><p>Priv <a class="footnote-reference brackets" href="#id15" id="id6" role="doc-noteref"><span class="fn-bracket">[</span>5<span class="fn-bracket">]</span></a></p></th>
-<th class="head"><p>Unts <a class="footnote-reference brackets" href="#id16" id="id7" role="doc-noteref"><span class="fn-bracket">[</span>6<span class="fn-bracket">]</span></a></p></th>
-<th class="head"><p>Comp <a class="footnote-reference brackets" href="#id17" id="id8" role="doc-noteref"><span class="fn-bracket">[</span>7<span class="fn-bracket">]</span></a></p></th>
-<th class="head"><p>C-P <a class="footnote-reference brackets" href="#id18" id="id9" role="doc-noteref"><span class="fn-bracket">[</span>8<span class="fn-bracket">]</span></a></p></th>
-<th class="head"><p>Coll <a class="footnote-reference brackets" href="#id19" id="id10" role="doc-noteref"><span class="fn-bracket">[</span>9<span class="fn-bracket">]</span></a></p></th>
-<th class="head"><p>Pub <a class="footnote-reference brackets" href="#id20" id="id11" role="doc-noteref"><span class="fn-bracket">[</span>10<span class="fn-bracket">]</span></a></p></th>
+<th class="head"><p>Reprt <a class="footnote-reference brackets" href="#id13" id="id4" role="doc-noteref"><span class="fn-bracket">[</span>2<span class="fn-bracket">]</span></a></p></th>
+<th class="head"><p>Ver <a class="footnote-reference brackets" href="#id14" id="id5" role="doc-noteref"><span class="fn-bracket">[</span>3<span class="fn-bracket">]</span></a></p></th>
+<th class="head"><p>Txt <a class="footnote-reference brackets" href="#id15" id="id6" role="doc-noteref"><span class="fn-bracket">[</span>4<span class="fn-bracket">]</span></a></p></th>
+<th class="head"><p>Priv <a class="footnote-reference brackets" href="#id16" id="id7" role="doc-noteref"><span class="fn-bracket">[</span>5<span class="fn-bracket">]</span></a></p></th>
+<th class="head"><p>Unts <a class="footnote-reference brackets" href="#id17" id="id8" role="doc-noteref"><span class="fn-bracket">[</span>6<span class="fn-bracket">]</span></a></p></th>
+<th class="head"><p>Comp <a class="footnote-reference brackets" href="#id18" id="id9" role="doc-noteref"><span class="fn-bracket">[</span>7<span class="fn-bracket">]</span></a></p></th>
+<th class="head"><p>C-P <a class="footnote-reference brackets" href="#id19" id="id10" role="doc-noteref"><span class="fn-bracket">[</span>8<span class="fn-bracket">]</span></a></p></th>
+<th class="head"><p>Coll <a class="footnote-reference brackets" href="#id20" id="id11" role="doc-noteref"><span class="fn-bracket">[</span>9<span class="fn-bracket">]</span></a></p></th>
+<th class="head"><p>Pub <a class="footnote-reference brackets" href="#id21" id="id12" role="doc-noteref"><span class="fn-bracket">[</span>10<span class="fn-bracket">]</span></a></p></th>
 </tr>
 </thead>
 <tbody>
@@ -566,55 +563,53 @@ programs that <em>rivt</em> is designed to complement or replace.</p>
 </table>
 </div>
 <aside class="footnote-list brackets">
-<aside class="footnote brackets" id="id12" role="doc-footnote">
-<span class="label"><span class="fn-bracket">[</span><a role="doc-backlink" href="#id3">2</a><span class="fn-bracket">]</span></span>
+<aside class="footnote brackets" id="id13" role="doc-footnote">
+<span class="label"><span class="fn-bracket">[</span><a role="doc-backlink" href="#id4">2</a><span class="fn-bracket">]</span></span>
 <p>Report generation.</p>
 </aside>
-<aside class="footnote brackets" id="id13" role="doc-footnote">
-<span class="label"><span class="fn-bracket">[</span><a role="doc-backlink" href="#id4">3</a><span class="fn-bracket">]</span></span>
+<aside class="footnote brackets" id="id14" role="doc-footnote">
+<span class="label"><span class="fn-bracket">[</span><a role="doc-backlink" href="#id5">3</a><span class="fn-bracket">]</span></span>
 <p>Native Git version control.</p>
 </aside>
-<aside class="footnote brackets" id="id14" role="doc-footnote">
-<span class="label"><span class="fn-bracket">[</span><a role="doc-backlink" href="#id5">4</a><span class="fn-bracket">]</span></span>
+<aside class="footnote brackets" id="id15" role="doc-footnote">
+<span class="label"><span class="fn-bracket">[</span><a role="doc-backlink" href="#id6">4</a><span class="fn-bracket">]</span></span>
 <p>Plain text input and output files.</p>
 </aside>
-<aside class="footnote brackets" id="id15" role="doc-footnote">
-<span class="label"><span class="fn-bracket">[</span><a role="doc-backlink" href="#id6">5</a><span class="fn-bracket">]</span></span>
+<aside class="footnote brackets" id="id16" role="doc-footnote">
+<span class="label"><span class="fn-bracket">[</span><a role="doc-backlink" href="#id7">5</a><span class="fn-bracket">]</span></span>
 <p>Integrated syntax control of private/public files.</p>
 </aside>
-<aside class="footnote brackets" id="id16" role="doc-footnote">
-<span class="label"><span class="fn-bracket">[</span><a role="doc-backlink" href="#id7">6</a><span class="fn-bracket">]</span></span>
+<aside class="footnote brackets" id="id17" role="doc-footnote">
+<span class="label"><span class="fn-bracket">[</span><a role="doc-backlink" href="#id8">6</a><span class="fn-bracket">]</span></span>
 <p>Calculation with dual units.</p>
 </aside>
-<aside class="footnote brackets" id="id17" role="doc-footnote">
-<span class="label"><span class="fn-bracket">[</span><a role="doc-backlink" href="#id8">7</a><span class="fn-bracket">]</span></span>
+<aside class="footnote brackets" id="id18" role="doc-footnote">
+<span class="label"><span class="fn-bracket">[</span><a role="doc-backlink" href="#id9">7</a><span class="fn-bracket">]</span></span>
 <p>Forward and backward compatibility.</p>
 </aside>
-<aside class="footnote brackets" id="id18" role="doc-footnote">
-<span class="label"><span class="fn-bracket">[</span><a role="doc-backlink" href="#id9">8</a><span class="fn-bracket">]</span></span>
+<aside class="footnote brackets" id="id19" role="doc-footnote">
+<span class="label"><span class="fn-bracket">[</span><a role="doc-backlink" href="#id10">8</a><span class="fn-bracket">]</span></span>
 <p>Cross-platform support.</p>
 </aside>
-<aside class="footnote brackets" id="id19" role="doc-footnote">
-<span class="label"><span class="fn-bracket">[</span><a role="doc-backlink" href="#id10">9</a><span class="fn-bracket">]</span></span>
+<aside class="footnote brackets" id="id20" role="doc-footnote">
+<span class="label"><span class="fn-bracket">[</span><a role="doc-backlink" href="#id11">9</a><span class="fn-bracket">]</span></span>
 <p>Collaboration support.</p>
 </aside>
-<aside class="footnote brackets" id="id20" role="doc-footnote">
-<span class="label"><span class="fn-bracket">[</span><a role="doc-backlink" href="#id11">10</a><span class="fn-bracket">]</span></span>
+<aside class="footnote brackets" id="id21" role="doc-footnote">
+<span class="label"><span class="fn-bracket">[</span><a role="doc-backlink" href="#id12">10</a><span class="fn-bracket">]</span></span>
 <p>Text, PDF, and HTML documents from the same input file.</p>
 </aside>
 </aside>
-<p><em>rivt</em> produces organized, formatted engineering documents from active
-calculation files that can be shared anywhere. The primary use cases for <em>rivt</em>
-include:</p>
+<p>The primary use cases for <em>rivt</em> include:</p>
 <ol class="upperalpha simple">
 <li><p>producing reusable engineering documents that are easier to write, edit and
-maintain compared to LaTeX, Excel, or Word</p></li>
+maintain compared to other widely used programs like LaTeX, Excel, or Word</p></li>
 <li><p>producing documents that need to be separated into public
 and private parts prior to sharing</p></li>
-<li><p>using Python and AI tools to write engineering documents</p></li>
-<li><p>functioning as a front and back end for external software</p></li>
+<li><p>using Python and AI tools to write and check engineering documents</p></li>
+<li><p>functioning as a front and back end for other software</p></li>
 </ol>
-<p>Engineering document types include:</p>
+<p>The engineering document types that rivt can generateinclude:</p>
 <ol class="arabic simple">
 <li><p>internal communications</p></li>
 <li><p>research documentation</p></li>
@@ -627,8 +622,8 @@ and private parts prior to sharing</p></li>
 <p><em>rivt</em> may not be the best fit for all use cases. <a class="reference external" href="https://quarto.org/" rel="noreferrer" target="_blank">Quarto</a>
 is likely a better fit for static documents with highly specific format requirements
 including journal articles and books. For interactive calculation documents
-that do not need organized report output or separation of private and public
-sections <a class="reference external" href="https://jupyter.org/" rel="noreferrer" target="_blank">Jupyter Notebooks</a> is likely a better tool.</p>
+that do not need organized report output, or separation of private and public
+sections, <a class="reference external" href="https://jupyter.org/" rel="noreferrer" target="_blank">Jupyter Notebooks</a> may be a better tool.</p>
 <div class="toctree-wrapper compound">
 </div>
 </section>

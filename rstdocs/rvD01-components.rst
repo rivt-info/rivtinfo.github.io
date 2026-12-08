@@ -21,6 +21,11 @@ Editing                     `VSCode <https://code.visualstudio.com/>`_
 rivt Extensions             :ref:`rivtstudio-settings`
 ======================= =====================================================
 
+
+Cell notation can be used to create navigation panels. Note that
+Ctrl+Alt+C inserts a cell label (# %%) followed by the section title if the
+cursor is on the first line of the section.
+
 ---------------------------------
 
 
