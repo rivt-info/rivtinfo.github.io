@@ -402,8 +402,8 @@
 <li><p><a class="reference internal" href="#api-summary"><span class="std std-ref">API Summary</span></a></p></li>
 <li><p><a class="reference internal" href="#line-tags-summary"><span class="std std-ref">Line Tags</span></a></p></li>
 <li><p><a class="reference internal" href="#block-tags-summary"><span class="std std-ref">Block Tags</span></a></p></li>
-<li><p><a class="reference internal" href="#assignment-summary"><span class="std std-ref">Assignment Summary</span></a></p></li>
 <li><p><a class="reference internal" href="#commands-list"><span class="std std-ref">Commands</span></a></p></li>
+<li><p><a class="reference internal" href="#assignment-summary"><span class="std std-ref">Assignments</span></a></p></li>
 <li><p><a class="reference internal" href="#project-folders-summary"><span class="std std-ref">Folders</span></a></p></li>
 <li><p><a class="reference internal" href="#unit-definitions"><span class="std std-ref">Unit Definitions</span></a></p></li>
 </ul>
@@ -612,37 +612,6 @@ acceptable.</p>
 </div>
 </section>
 <hr class="docutils" />
-<section id="assignment-summary">
-<span id="id4"></span><h2><strong>[5]</strong> Assignment Summary<a class="headerlink" href="#assignment-summary" title="Link to this heading">#</a></h2>
-<p><strong>Assign values to expressions</strong></p>
-<div class="pst-scrollable-table-container"><table class="table">
-<thead>
-<tr class="row-odd"><th class="head"><p>API Scope</p></th>
-<th class="head"><p>Command</p></th>
-<th class="head"><p>Description</p></th>
-</tr>
-</thead>
-<tbody>
-<tr class="row-even"><td><p>rv.V</p></td>
-<td><p>a <strong>==:</strong> 1*IN  | unit1, unit2, decimal | label</p></td>
-<td><p><a class="reference internal" href="rvB05-assigntags.html#define-value"><span class="std std-ref">[2] Define values | ==:</span></a></p></td>
-</tr>
-<tr class="row-odd"><td><p>rv.V</p></td>
-<td><p>c <strong>&lt;=:</strong> expression | unit1, unit2, decimal | label</p></td>
-<td><p><a class="reference internal" href="rvB05-assigntags.html#assign-value"><span class="std std-ref">[3] Assign expression values | &lt;=:</span></a></p></td>
-</tr>
-<tr class="row-even"><td><p>rv.V</p></td>
-<td><p>c <strong>:=:</strong> func(x,y) | unit1, unit2, decimal | label</p></td>
-<td><p><a class="reference internal" href="rvB05-assigntags.html#assign-function"><span class="std std-ref">[4] Assign function values | :=:</span></a></p></td>
-</tr>
-<tr class="row-odd"><td><p>rv.V</p></td>
-<td><p>a <strong>&lt;=</strong> c | unit, decimal, text1, text2 | label</p></td>
-<td><p><a class="reference internal" href="rvB05-assigntags.html#compare-value"><span class="std std-ref">[5] Compare values | &lt;=</span></a></p></td>
-</tr>
-</tbody>
-</table>
-</div>
-</section>
 <section id="command-summary">
 <span id="commands-list"></span><h2><strong>[6]</strong> Command Summary<a class="headerlink" href="#command-summary" title="Link to this heading">#</a></h2>
 <p><strong>Read and format files</strong></p>
@@ -776,6 +745,38 @@ acceptable.</p>
 <p>[1] Path overrides are relative to the <strong>rvreport-…</strong> folder and include an initial /
 [2] Output is written to <strong>rvreport-…/data</strong>
 [3] <em>docs</em> are written to subdirectories of <strong>rvreport-../_published</strong> for each type</p>
+</section>
+<hr class="docutils" />
+<section id="assignment-summary">
+<span id="id4"></span><h2><strong>[5]</strong> Assignment Summary<a class="headerlink" href="#assignment-summary" title="Link to this heading">#</a></h2>
+<p><strong>Assign values to expressions</strong></p>
+<div class="pst-scrollable-table-container"><table class="table">
+<thead>
+<tr class="row-odd"><th class="head"><p>API Scope</p></th>
+<th class="head"><p>Command</p></th>
+<th class="head"><p>Description</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>rv.V</p></td>
+<td><p>a <strong>==:</strong> 1*IN  | unit1, unit2, decimal | label</p></td>
+<td><p><a class="reference internal" href="rvB05-assigntags.html#define-value"><span class="std std-ref">[2] Define values | ==:</span></a></p></td>
+</tr>
+<tr class="row-odd"><td><p>rv.V</p></td>
+<td><p>c <strong>&lt;=:</strong> expression | unit1, unit2, decimal | label</p></td>
+<td><p><a class="reference internal" href="rvB05-assigntags.html#assign-value"><span class="std std-ref">[3] Assign expression values | &lt;=:</span></a></p></td>
+</tr>
+<tr class="row-even"><td><p>rv.V</p></td>
+<td><p>c <strong>:=:</strong> func(x,y) | unit1, unit2, decimal | label</p></td>
+<td><p><a class="reference internal" href="rvB05-assigntags.html#assign-function"><span class="std std-ref">[4] Assign function values | :=:</span></a></p></td>
+</tr>
+<tr class="row-odd"><td><p>rv.V</p></td>
+<td><p>a <strong>&gt;</strong> c | unit, decimal, text1, text2 | label</p></td>
+<td><p><a class="reference internal" href="rvB05-assigntags.html#compare-value"><span class="std std-ref">[5] Compare values | &lt;=</span></a></p></td>
+</tr>
+</tbody>
+</table>
+</div>
 </section>
 <hr class="docutils" />
 <section id="project-folders">
@@ -915,6 +916,7 @@ acceptable.</p>
 </pre></div>
 </div>
 </section>
+<hr class="docutils" />
 <section id="unit-definitions">
 <span id="id5"></span><h2><strong>[8]</strong> Unit Definitions<a class="headerlink" href="#unit-definitions" title="Link to this heading">#</a></h2>
 <div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="c1"># standard SI units ==== DO NOT MODIFY BETWEEN DOUBLE LINES  ============</span>
@@ -1026,142 +1028,6 @@ acceptable.</p>
 <span class="n">ft_sec</span> <span class="o">=</span> <span class="n">new_unit</span><span class="p">(</span><span class="s2">"ft/sec"</span><span class="p">,</span> <span class="n">ft</span> <span class="o">/</span> <span class="n">sec</span><span class="p">,</span> <span class="s2">"feet per second"</span><span class="p">)</span>
 </pre></div>
 </div>
-</section>
-<hr class="docutils" />
-<section id="rivt-python-dependencies">
-<span id="rivt-depend"></span><h2><strong>[9]</strong> rivt Python Dependencies<a class="headerlink" href="#rivt-python-dependencies" title="Link to this heading">#</a></h2>
-<p>The minimum Python version is <em>3.14</em>. In addition to <em>rivtlib</em>, <em>rivt</em> packages
-include the following categories:</p>
-<div class="pst-scrollable-table-container"><table class="table">
-<thead>
-<tr class="row-odd"><th class="head"><p>IDE and REPL</p></th>
-<th class="head"><p>description</p></th>
-</tr>
-</thead>
-<tbody>
-<tr class="row-even"><td><p>“pyzo&gt;=4.20.0”</p></td>
-<td><p>a lightweight IDE</p></td>
-</tr>
-<tr class="row-odd"><td><p>“ipython&gt;=8.16.2”</p></td>
-<td><p>interactive Python shell</p></td>
-</tr>
-<tr class="row-even"><td><p>“ipykernel&gt;=6.28.1”</p></td>
-<td><p>Jupyter kernel for Python</p></td>
-</tr>
-</tbody>
-</table>
-</div>
-<div class="pst-scrollable-table-container"><table class="table">
-<thead>
-<tr class="row-odd"><th class="head"><p>Image and Compilation</p></th>
-<th class="head"><p>description</p></th>
-</tr>
-</thead>
-<tbody>
-<tr class="row-even"><td><p>“pyside6&gt;=6.10.1”</p></td>
-<td><p>QT bindings</p></td>
-</tr>
-<tr class="row-odd"><td><p>“fastcore&gt;=1.8.16”</p></td>
-<td><p>code simplification</p></td>
-</tr>
-<tr class="row-even"><td><p>“pillow&gt;=11.2.1”</p></td>
-<td><p>image processing</p></td>
-</tr>
-</tbody>
-</table>
-</div>
-<div class="pst-scrollable-table-container"><table class="table">
-<thead>
-<tr class="row-odd"><th class="head"><p>Symbolic, Numerical Processing</p></th>
-<th class="head"><p>description</p></th>
-</tr>
-</thead>
-<tbody>
-<tr class="row-even"><td><p>“matplotlib&gt;=3.10.1”</p></td>
-<td><p>data visualization</p></td>
-</tr>
-<tr class="row-odd"><td><p>“sympy&gt;=1.13.3”</p></td>
-<td><p>symbolic analysis</p></td>
-</tr>
-<tr class="row-even"><td><p>“numpy&gt;=2.2.5”</p></td>
-<td><p>numerical processing</p></td>
-</tr>
-<tr class="row-odd"><td><p>“scipy&gt;=1.16.3”</p></td>
-<td><p>numerical analysis</p></td>
-</tr>
-<tr class="row-even"><td><p>“pandas&gt;=2.2.3”</p></td>
-<td><p>data analysis</p></td>
-</tr>
-</tbody>
-</table>
-</div>
-<div class="pst-scrollable-table-container"><table class="table">
-<thead>
-<tr class="row-odd"><th class="head"><p>Formatting</p></th>
-<th class="head"><p>description</p></th>
-</tr>
-</thead>
-<tbody>
-<tr class="row-even"><td><p>“tabulate&gt;=0.9.0”</p></td>
-<td><p>format tables</p></td>
-</tr>
-<tr class="row-odd"><td><p>“docutils&gt;=0.21.2”</p></td>
-<td><p>reStructuredText processing</p></td>
-</tr>
-<tr class="row-even"><td><p>“reportlab&gt;=4.4.0”</p></td>
-<td><p>PDF document generation</p></td>
-</tr>
-<tr class="row-odd"><td><p>“rst2pdf&gt;=0.103.1”</p></td>
-<td><p>PDF document generation</p></td>
-</tr>
-<tr class="row-even"><td><p>“pypdf&gt;=1.0.3”</p></td>
-<td><p>PDF document manipulation</p></td>
-</tr>
-<tr class="row-odd"><td><p>“Sphinx&gt;=8.2.3”</p></td>
-<td><p>HTML/PDF doc  generation</p></td>
-</tr>
-<tr class="row-even"><td><p>“pydata-sphinx-theme&gt;=0.16.1”</p></td>
-<td><p>HTML document generation</p></td>
-</tr>
-<tr class="row-odd"><td><p>“sphinx-copybutton&gt;=0.5.2”</p></td>
-<td><p>HTML document generation</p></td>
-</tr>
-<tr class="row-even"><td><p>“sphinx_design&gt;=0.6.1”</p></td>
-<td><p>HTML document generation</p></td>
-</tr>
-<tr class="row-odd"><td><p>“sphinx-favicon&gt;=1.0.1”</p></td>
-<td><p>HTML document generation</p></td>
-</tr>
-<tr class="row-even"><td><p>“sphinx-togglebutton&gt;=0.3.2”</p></td>
-<td><p>HTML document generation</p></td>
-</tr>
-<tr class="row-odd"><td><p>“sphinxcontrib-applehelp&gt;=2.0.0”</p></td>
-<td><p>HTML document generation</p></td>
-</tr>
-<tr class="row-even"><td><p>“sphinxcontrib-devhelp&gt;=2.0.0”</p></td>
-<td><p>HTML document generation</p></td>
-</tr>
-<tr class="row-odd"><td><p>“sphinxcontrib-email&gt;=0.3.6”</p></td>
-<td><p>HTML document generation</p></td>
-</tr>
-<tr class="row-even"><td><p>“sphinxcontrib-htmlhelp&gt;=2.1.0”</p></td>
-<td><p>HTML document generation</p></td>
-</tr>
-<tr class="row-odd"><td><p>“sphinxcontrib-jquery&gt;=4.1”</p></td>
-<td><p>HTML document generation</p></td>
-</tr>
-<tr class="row-even"><td><p>“sphinxcontrib-jsmath&gt;=1.0.1”</p></td>
-<td><p>HTML document generation</p></td>
-</tr>
-<tr class="row-odd"><td><p>“sphinxcontrib-qthelp&gt;=2.0.0”</p></td>
-<td><p>HTML document generation</p></td>
-</tr>
-<tr class="row-even"><td><p>“sphinxcontrib-serializinghtml&gt;=2.0.0”</p></td>
-<td><p>HTML document generation</p></td>
-</tr>
-</tbody>
-</table>
-</div>
 <div class="toctree-wrapper compound">
 </div>
 </section>
@@ -1218,11 +1084,10 @@ include the following categories:</p>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#api-summary"><strong>[2]</strong> API Summary</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#line-tags-summary"><strong>[3]</strong> Line Tags Summary</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#block-tags-summary"><strong>[4]</strong> Block Tags Summary</a></li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#assignment-summary"><strong>[5]</strong> Assignment Summary</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#command-summary"><strong>[6]</strong> Command Summary</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#assignment-summary"><strong>[5]</strong> Assignment Summary</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#project-folders"><strong>[7]</strong> Project Folders</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#unit-definitions"><strong>[8]</strong> Unit Definitions</a></li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#rivt-python-dependencies"><strong>[9]</strong> rivt Python Dependencies</a></li>
 </ul>
   </nav></div>
 

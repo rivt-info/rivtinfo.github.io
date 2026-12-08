@@ -9,8 +9,8 @@
 - :ref:`API Summary <API Summary>` 
 - :ref:`Line Tags <Line Tags Summary>` 
 - :ref:`Block Tags <Block Tags Summary>` 
-- :ref:`Assignment Summary <Assignment Summary>` 
-- :ref:`Commands <commands list>` 
+- :ref:`Commands <Commands-list>` 
+- :ref:`Assignments <Assignment Summary>` 
 - :ref:`Folders <project-folders-summary>` 
 - :ref:`Unit Definitions <unit-definitions>`
 
@@ -142,24 +142,7 @@ all         **_[[END]]**                              :ref:`End block`
 
 ----------------------------------
 
-.. _Assignment Summary:
-
-**[5]** Assignment Summary
----------------------------------------------------------------------------
-
-**Assign values to expressions**
-
-========== =============================================================== ========================
-API Scope           Command                                                        Description
-========== =============================================================== ========================
-rv.V         a **==:** 1*IN  | unit1, unit2, decimal | label                 :ref:`Define value`
-rv.V         c **<=:** expression | unit1, unit2, decimal | label            :ref:`Assign value`
-rv.V         c **:=:** func(x,y) | unit1, unit2, decimal | label             :ref:`Assign function`
-rv.V         a **<=** c | unit, decimal, text1, text2 | label                :ref:`Compare value`
-========== =============================================================== ========================
-
-
-.. _commands list:
+.. _Commands-list:
 
 **[6]** Command Summary
 ---------------------------------------------------------------------------
@@ -209,6 +192,26 @@ rv.D        **| ATTACHPDF |** file name | front;back, title                  :re
 [3] *docs* are written to subdirectories of **rvreport-../_published** for each type
 
 ----------------------------------
+
+
+.. _Assignment Summary:
+
+**[5]** Assignment Summary
+---------------------------------------------------------------------------
+
+**Assign values to expressions**
+
+========== =============================================================== ========================
+API Scope           Command                                                        Description
+========== =============================================================== ========================
+rv.V         a **==:** 1*IN  | unit1, unit2, decimal | label                 :ref:`Define value`
+rv.V         c **<=:** expression | unit1, unit2, decimal | label            :ref:`Assign value`
+rv.V         c **:=:** func(x,y) | unit1, unit2, decimal | label             :ref:`Assign function`
+rv.V         a **>** c | unit, decimal, text1, text2 | label                :ref:`Compare value`
+========== =============================================================== ========================
+
+-----------------------------------
+
 
 .. _project-folders-summary:
 
@@ -349,6 +352,9 @@ rv.D        **| ATTACHPDF |** file name | front;back, title                  :re
             └── [bk3-]folder name                  handbook chapter folder
                     ...
 
+
+----------------------------------------
+
 .. _unit-definitions:
 
 **[8]** Unit Definitions
@@ -464,65 +470,6 @@ rv.D        **| ATTACHPDF |** file name | front;back, title                  :re
     miles_hr = new_unit("miles/hr", miles / hr, "miles per hour")
     ft_sec = new_unit("ft/sec", ft / sec, "feet per second")
 
-----------------------
-
-.. _rivt-depend:
-
-**[9]** rivt Python Dependencies
----------------------------------------------------------------------------
-
-The minimum Python version is *3.14*. In addition to *rivtlib*, *rivt* packages
-include the following categories:
-
-=============================================== ================================
-    IDE and REPL                                     description
-=============================================== ================================
-  "pyzo>=4.20.0"                                   a lightweight IDE
-  "ipython>=8.16.2"                                interactive Python shell
-  "ipykernel>=6.28.1"                              Jupyter kernel for Python
-=============================================== ================================
-
-=============================================== ================================
-    Image and Compilation                            description
-=============================================== ================================
-  "pyside6>=6.10.1"                                QT bindings
-  "fastcore>=1.8.16"                               code simplification                                
-  "pillow>=11.2.1"                                 image processing
-=============================================== ================================
-
-=============================================== ================================
-    Symbolic, Numerical Processing                   description
-=============================================== ================================
-  "matplotlib>=3.10.1"                             data visualization
-  "sympy>=1.13.3"                                  symbolic analysis
-  "numpy>=2.2.5"                                   numerical processing
-  "scipy>=1.16.3"                                  numerical analysis
-  "pandas>=2.2.3"                                  data analysis   
-=============================================== ================================
-
-=============================================== ================================
-    Formatting                                       description
-=============================================== ================================
-  "tabulate>=0.9.0"                                format tables  
-  "docutils>=0.21.2"                               reStructuredText processing  
-  "reportlab>=4.4.0"                               PDF document generation
-  "rst2pdf>=0.103.1"                               PDF document generation
-  "pypdf>=1.0.3"                                   PDF document manipulation
-  "Sphinx>=8.2.3"                                  HTML/PDF doc  generation  
-  "pydata-sphinx-theme>=0.16.1"                    HTML document generation  
-  "sphinx-copybutton>=0.5.2"                       HTML document generation  
-  "sphinx_design>=0.6.1"                           HTML document generation  
-  "sphinx-favicon>=1.0.1"                          HTML document generation  
-  "sphinx-togglebutton>=0.3.2"                     HTML document generation  
-  "sphinxcontrib-applehelp>=2.0.0"                 HTML document generation 
-  "sphinxcontrib-devhelp>=2.0.0"                   HTML document generation
-  "sphinxcontrib-email>=0.3.6"                     HTML document generation
-  "sphinxcontrib-htmlhelp>=2.1.0"                  HTML document generation
-  "sphinxcontrib-jquery>=4.1"                      HTML document generation
-  "sphinxcontrib-jsmath>=1.0.1"                    HTML document generation
-  "sphinxcontrib-qthelp>=2.0.0"                    HTML document generation
-  "sphinxcontrib-serializinghtml>=2.0.0"           HTML document generation
-=============================================== ================================        
 
 
 .. toctree::
