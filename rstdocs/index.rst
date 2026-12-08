@@ -95,8 +95,8 @@ PDF or HTML documents (**docs**). This user manual is an example of an HTML
 
 ------------------------------------
 
-**rivt** incorporates three open source distributions. See the :ref:`FAQ
-<Licenses>` for details on open source licenses.
+**rivt** incorporates three open source components. See the 
+:ref:`FAQ <Licenses>` for details on open source licenses.
 
 .. table:: 
    :class: v-align-middle
@@ -106,9 +106,9 @@ PDF or HTML documents (**docs**). This user manual is an example of an HTML
    +----------------------------------------+----------------------------------------------------+
    | |rivtdev_logo| |spaces| `rivtlib.py`_  |    Python library, similar to `Matlab runtime`_    |
    +----------------------------------------+----------------------------------------------------+
-   | |conda_logo| |spaces| `Miniconda`_     |    Python distribution with libraries              |
+   | |conda_logo| |spaces| `Miniconda`_     |    Python distribution with engineering libraries  |
    +----------------------------------------+----------------------------------------------------+
-   | |codium_logo| |spaces| `VSCodium`_     |    IDE with profile and extensions                 |
+   | |codium_logo| |spaces| `VSCodium`_     |    IDE with rivt profile and extensions            |
    +----------------------------------------+----------------------------------------------------+
 
 ------------------------------------------------
@@ -117,20 +117,21 @@ PDF or HTML documents (**docs**). This user manual is an example of an HTML
 
 -----------------------------------------------
 
-A **rivt project** is a group of **source files** organized in a 
-**project folder**. The source files are limited to text, image and PDF files,
-which improves security. **rivt markup** can designate sections of a 
-**rivt project** for export and sharing. Projects and files are distributed 
-through cloud databases like **Google Drive**, or through account-registered
-repositories like **GitHub** if version control is needed.
+A **rivt project** is a group of **rivt source files** organized in a 
+**project folder**. Source files are limited to text, image and PDF files
+which provides for secure distribution. **rivt markup** can designate specific 
+sections of a **rivt project** for export and sharing. Projects and files are 
+distributed through cloud databases like **Google Drive**, or through 
+registered repositories like **GitHub** where version control and file 
+processing is needed.
 
 .. table:: 
    :class: v-align-middle
       
    +-------------------------------------------------------------------------------------------------------------------------+
-   | |open_logo| |spaces| `openModels`_ - online Google Drive database of shared models and files ( including *rivt* )       |
+   | |open_logo| |spaces| `openModels`_ - online Google Drive database of shared models and files ( including **rivt** )     |
    +-------------------------------------------------------------------------------------------------------------------------+
-   | |git_logo| |spaces| :ref:`GitHub search <search-interface>` - interface for finding public *rivt* files on GitHub       |
+   | |git_logo| |spaces| :ref:`GitHub search <search-interface>` - interface for finding public **rivt** files on GitHub     |
    +-------------------------------------------------------------------------------------------------------------------------+
 
 -----------------------------------------------
@@ -169,10 +170,9 @@ project. See :ref:`here <complete-folders>` for the expanded folder structure.
                └── [bk3-]chapter name/       chapter folder
 
 
-
-*rivt* was developed because there are :ref:`many benefits <rvmotivation>` to
-freely sharing engineering documents with sources. For questions and comments
-please send an email to questions.comments@openmodels.engineering
+**rivt** was developed to :ref:`improve <rvmotivation>` the process of writing
+and sharing engineering documents. For questions and comments please send an
+email to questions.comments@openmodels.engineering
 
 .. raw:: html
 
