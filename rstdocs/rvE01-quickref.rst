@@ -37,37 +37,23 @@ is the :term:`header substring`.
 
     rv._("""Section Label 
 
-        Default header for Insert and Values sections.
+        Default header.
         Content text and rivt markup, indented four spaces.
         
         """)
 
-    rv._("""Section Label | shmpn 
+    rv._("""Section Label | hmpn 
 
         Header with modifications for Insert and Values sections.
-        Content text and rivt markup, indented four spaces.
+        Content text and rivt markup, indented four spaces. 
         
         """)
 
-**rv.D Header**
 
-.. code-block:: python
-
-    rv.D("""Section Label 
-
-        Content text and rivt markup - indented four spaces.
-         
-        """)
 
 The first parameter list in the *header substring* specifies handling of the
-*content substring*. The second and third parameters, where applicable, specify 
-a type and file that is processed by the API method before processing 
-any *content*.
-
-**Parameters**
-
-Section parameters may be specified in any order or ommitted if defaults are
-acceptable. 
+*content substring*. Section parameters may be specified in any order or
+ommitted if defaults are acceptable.
 
 .. code-block:: text
 
@@ -84,8 +70,7 @@ acceptable.
     pages are continuous 
 
 
-
-.. _Line Tags Summary:
+.. _Line-Tags:
 
 **[2]** Line Tags
 --------------------------------------------------------------------------------
