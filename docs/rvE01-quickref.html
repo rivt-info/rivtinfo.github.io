@@ -467,22 +467,19 @@ any <em>content</em>.</p>
 <p><strong>Parameters</strong></p>
 <p>Section parameters may be specified in any order or ommitted if defaults are
 acceptable.</p>
-<ul class="simple">
-<li><p>s | store - stores the section content in <em>_rvstored/sect</em> as a <em>.rvt file.</em></p></li>
-<li><p>h | hide - processes the section but suppresses the <em>doc</em> output.</p></li>
-<li><p>m | merge - merges the section with the previous section.</p></li>
-<li><p>p | public - toggles the default public/private status of the section (see <a class="reference internal" href="rvB01-api.html#rivt-settings"><span class="std std-ref">comments</span></a>)</p></li>
-<li><p>n | new page - Starts a new pdf page.</p></li>
-</ul>
-<p>The default parameters, when ommitted, are as follows:</p>
-<ul class="simple">
-<li><p>section is not stored</p></li>
-<li><p>section content is published</p></li>
-<li><p>section not merged</p></li>
-<li><p>private section</p></li>
-<li><p>continuous pages</p></li>
-</ul>
-<p>abcd</p>
+<div class="highlight-text notranslate"><div class="highlight"><pre><span></span>h | hide - processes the section but suppresses the *doc* output.
+m | merge - merges the section with the previous section.
+p | public - toggles the default public/private status of the section
+n | new page - starts a new pdf page
+
+The defaults when no parameters are specified are:
+
+section content is published
+section not merged
+section is private
+pages are continuous
+</pre></div>
+</div>
 <hr></section>
 <section id="line-tags">
 <span id="line-tags-summary"></span><h2><strong>[2]</strong> Line Tags<a class="headerlink" href="#line-tags" title="Link to this heading">#</a></h2>

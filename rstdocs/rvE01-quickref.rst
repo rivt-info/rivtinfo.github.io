@@ -9,7 +9,7 @@
 .. _API Summary:
 
 **[1]** API
---------------------------------------------------------------------- 
+-------------------------------------------------------------------------------- 
 
 .. raw:: html
 
@@ -69,21 +69,20 @@ any *content*.
 Section parameters may be specified in any order or ommitted if defaults are
 acceptable. 
 
-- s | store - stores the section content in *_rvstored/sect* as a *.rvt file.*
-- h | hide - processes the section but suppresses the *doc* output.
-- m | merge - merges the section with the previous section.
-- p | public - toggles the default public/private status of the section (see :ref:`comments <rivt-settings>`)
-- n | new page - Starts a new pdf page.
+.. code-block:: text
 
-The default parameters, when ommitted, are as follows:
+    h | hide - processes the section but suppresses the *doc* output.
+    m | merge - merges the section with the previous section.
+    p | public - toggles the default public/private status of the section 
+    n | new page - starts a new pdf page
 
-- section is not stored
-- section content is published
-- section not merged
-- private section
-- continuous pages 
+    The defaults when no parameters are specified are:
 
-abcd
+    section content is published
+    section not merged
+    section is private
+    pages are continuous 
+
 
 .. raw:: html
 
@@ -92,7 +91,7 @@ abcd
 .. _Line Tags Summary:
 
 **[2]** Line Tags
----------------------------------------------------------------------------
+--------------------------------------------------------------------------------
 
 .. raw:: html
 
@@ -127,7 +126,7 @@ all                     **##** text                               nonprinting co
 .. _Block Tags Summary:
 
 **[3]** Block Tags
----------------------------------------------------------------------------
+--------------------------------------------------------------------------------
 
 .. raw:: html
 
@@ -181,7 +180,7 @@ rv.V         a **>** c | unit, decimal, text1, text2 | label                :ref
 .. _Commands-list:
 
 **[5]** Commands
----------------------------------------------------------------------------
+--------------------------------------------------------------------------------
 
 .. raw:: html
 
@@ -239,7 +238,7 @@ rv.D        **| ATTACHPDF |** file name | front;back, title                  :re
 .. _project-folders-summary:
 
 **[6]** Project Folders
----------------------------------------------------------------------
+--------------------------------------------------------------------------------
 
 .. raw:: html
 
@@ -384,7 +383,7 @@ rv.D        **| ATTACHPDF |** file name | front;back, title                  :re
 .. _unit-definitions:
 
 **[7]** Unit Definitions
----------------------------------------------------------------------------
+--------------------------------------------------------------------------------
 
 .. code-block:: python
 

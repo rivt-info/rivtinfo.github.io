@@ -201,24 +201,26 @@ any *content*.
 Section parameters may be specified in any order or ommitted if defaults are
 acceptable. 
 
-- s | store - stores the section content in *_rvstored/sect* as a *.rvt file.*
-- h | hide - processes the section but suppresses the *doc* output.
-- m | merge - merges the section with the previous section.
-- n | new page - Starts a new pdf page.
-- p | public - toggles the default public/private status of the section 
+.. code-block:: text
+
+    h | hide - processes the section but suppresses the *doc* output.
+    m | merge - merges the section with the previous section.
+    n | new page - starts a new pdf page.
+    p | public - toggles the default public/private status of the section 
+
+    The defaults when no parameters are specified are:
+
+    section content is published
+    section not merged
+    section is private
+    pages are continuous 
 
 Note that the default publication status for a *doc* is private. The default
 setting can be switched to public using a 
 :ref:`comment setting <rivt-settings>`. The *p* parameter toggles the 
 setting from whichever default is currently in effect.
 
-The default parameters, when ommitted, are as follows:
 
-- section is not stored
-- section content is published
-- section not merged
-- section is private
-- pages are continuous 
 
 Note: that section breaks at the *doc* level are specified in the 
 :ref:`METADATA block <publish-settings>`. 
