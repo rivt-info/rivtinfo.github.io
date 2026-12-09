@@ -1,11 +1,12 @@
 **| A.1 |** Start
 ==============================================
 
+
+.. _rivt-overview:
+
 .. raw:: html
 
     <hr>
-
-.. _rivt-overview:
 
 **[1]** Overview
 -------------------------------------------------------------------------------- 
@@ -20,31 +21,31 @@ calculation documents. It runs on the Windows, Linux and macOS platforms.
 The basic componnent of rivt is a rivt file - a Python file (.py) that
 incorporates **rivt markup**. A rivt file (.py) uses rivt markup to organize
 text, calculations, images, code and external programs and output a **rivt doc**. 
-A doc is a formatted text, HTML or PDF document output from the same rivt file.
+A **doc** is a formatted text, HTML or PDF document output from the same
+rivt file.
 
-rivt markup is embedded in triple quoted strings arguements to the the rivt
-API - a small collection of Python methods. By embedding *rivt markup* in Python
-code, all of the tools for processing Python become avaliable as part of the
-rivt workflow.
+rivt markup is embedded in a triple quoted string argument to each rivt API.
+The API is a small collection of Python methods. By embedding **rivt markup** in
+Python code, all of the tools for processing Python become avaliable as part of
+the rivt workflow.
 
-rivt files are organized in a *project folder* structure that may include one
-or more rivt files. The *rivt* folder structure provides a replicable format
+rivt files are organized in a **project folder** structure that may include one
+or more rivt files. The rivt folder structure provides a replicable format
 for organizing a wide variety of file types into reports or handbooks. The file
 and folder structure is designed to facilitate sharing [1]_.
 
-*rivt* projects, reports and handbooks may be shared and distributed as zip 
+rivt projects, reports and handbooks may be shared and distributed as zip 
 files through any cloud storage service. Examples are available at 
 `openmodels.info <https://www.openmodels.info>` and on 
 :ref:`GitHub <search-interface>`.
-
-.. note::
-
-   *rivt*, consistent with Python, uses spaces instead of tabs for indentation.
 
 The tutorial :ref:`here <rivt-tutor>` provides examples of a 
 :ref:`rivt file <example-file>` and its associated :ref:`text <text-doc>`, 
 :ref:`PDF <pdf-doc>`, and :ref:`HTML <html-doc>` docs. 
 
+.. note::
+
+   rivt is consistent with Python and uses spaces, not tabs, for indentation.
 
 .. [1] *rivt* includes provisions for selectively exporting *rivt file*
     sections to a *public rivt folder* intended for open-source distribution.
@@ -52,7 +53,7 @@ The tutorial :ref:`here <rivt-tutor>` provides examples of a
 .. raw:: html
 
     <hr>
-    
+
 .. _rvmotivation:
  
 **[2]** Motivation

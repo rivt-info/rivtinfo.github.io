@@ -160,3 +160,8 @@ table.v-align-middle td,
 table.v-align-middle th {
     vertical-align: middle !important;
 }
+
+/* Remove bottom margin from raw <hr> tags only */
+hr:not(.docutils) {
+    margin-bottom: 0;
+}
