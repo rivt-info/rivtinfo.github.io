@@ -178,20 +178,21 @@ table.v-align-middle th {
     margin-bottom: 1.0rem !important;
 }
 
-/* 3. Remove the extra top margin on the heading right after a raw <hr> so the gap doesn't double */
+/* 3. Remove the extra top margin on the heading right after a raw <hr> (both inside and outside sections) */
 .bd-article hr:not(.docutils)+section> :first-child,
-.bd-article hr:not(.docutils)+*+section> :first-child {
+.bd-article hr:not(.docutils)+*+section> :first-child,
+.bd-article section:has(> hr:not(.docutils):last-child)+section> :first-child {
     margin-top: 0 !important;
 }
 
-/* 1. Zero out bottom margins on all inner code-block elements so nothing stacks */
+/* 4. Zero out bottom margins on all inner code-block elements so nothing stacks */
 .bd-article div[class*="highlight-"] .highlight,
 .bd-article div[class*="highlight-"] pre {
     margin-bottom: 0 !important;
     margin-block-end: 0 !important;
 }
 
-/* 2. Give only the outermost code-block container the exact same 1rem bottom margin as a normal paragraph */
+/* 5. Give only the outermost code-block container the exact same 1rem bottom margin as a normal paragraph */
 .bd-article div[class*="highlight-"] {
     margin-bottom: 1.5rem !important;
     margin-block-end: 1.0rem !important;
