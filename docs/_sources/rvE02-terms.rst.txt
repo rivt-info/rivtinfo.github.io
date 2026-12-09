@@ -1,12 +1,21 @@
-**F.2 |** Terms
+**E.2 | Terms**
 =====================
 
-**[1]** rivt Terms
+.. raw:: html
+
+    <hr>
+
+
+**E.2-1** rivt Terms
 -----------------------------
+
+.. raw:: html
+
+    <hr>
 
 .. glossary::
   :sorted: 
-    
+
   doc 
   docs 
     A formatted document file output using the rivtlib package. A doc file
@@ -148,10 +157,16 @@
     rivt alias name for the global rivt file namespace. Other user namespaces may be 
     specified
 
+.. raw:: html
 
+    <hr>
 
-**[2]** Python Terms
+**E.2-2** Python Terms
 -----------------------------
+
+.. raw:: html
+
+    <hr>
 
 .. glossary::
   :sorted: 
@@ -175,9 +190,17 @@
     Provides `scope <https://en.wikipedia.org/wiki/Namespace>`_ for functions 
     and variables. 
 
+.. raw:: html
 
-**[3]** rivtStudio Terms
+    <hr>
+
+**E.2-3** rivtStudio Terms
 -----------------------------------
+
+.. raw:: html
+
+    <hr>
+
 
 .. glossary::
   :sorted: 
@@ -192,9 +215,17 @@
     Other IDEs include PyCharm, Spyder, and JupyterLab.
 
 
+.. raw:: html
 
-**[4]** GitHub Terms
+    <hr>
+
+**E.2-4** GitHub Terms
 -----------------------------------
+
+.. raw:: html
+
+    <hr>
+
 
 .. glossary::
   :sorted: 

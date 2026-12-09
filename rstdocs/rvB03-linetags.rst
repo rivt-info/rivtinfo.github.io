@@ -1,4 +1,4 @@
-**B.3 |** Line Tags
+**B.3 | Line Tags**
 ========================
 
 .. raw:: html
@@ -7,7 +7,7 @@
 
 .. _line summary:
 
-**[1]** Line Tag Summary
+**B.3-1** Line Tag Summary
 -------------------------------------------------------------------------------- 
 
 .. raw:: html
@@ -42,7 +42,7 @@ all                     **##** text                               nonprinting co
 
 ..  _Bold center text:
 
-**[2]** Bold center text
+**B.3-2** Bold center text
 -------------------------------------------------------------------------------- 
 
 .. raw:: html
@@ -74,7 +74,7 @@ Doc Types     text, PDF, HTML
 ..  _Bold text:
 
 
-**[3]** Bold text
+**B.3-3** Bold text
 -------------------------------------------------------------------------------- 
 
 .. raw:: html
@@ -105,7 +105,7 @@ Doc Types     text, PDF, HTML
 
 ..  _Right justify:
 
-**[2]** Right justify text
+**B.3-4** Right justify text
 -------------------------------------------------------------------------------- 
 
 .. raw:: html
@@ -137,7 +137,7 @@ Doc Types     text, PDF, HTML
 ..  _Download link:
 
 
-**[3]** Download link
+**B.3-5** Download link
 -------------------------------------------------------------------------------- 
 
 .. raw:: html
@@ -169,7 +169,7 @@ Doc Types     text, PDF, HTML
 
 
 
-**[3]** ASCII math
+**B.3-6** ASCII math
 -------------------------------------------------------------------------------- 
 
 .. raw:: html
@@ -202,7 +202,7 @@ Doc Types     text, PDF, HTML
 .. _LaTeX math:
 
 
-**[5]** LaTeX math 
+**B.3-7** LaTeX math 
 -------------------------------------------------------------------------------- 
 
 .. raw:: html
@@ -234,7 +234,7 @@ Doc Types     PDF, HTML
 
 
 
-**[6]**  Endnote number
+**B.3-8**  Endnote number
 -------------------------------------------------------------------------------- 
 
 .. raw:: html
@@ -269,7 +269,7 @@ Doc Types     text, PDF, HTML
 
 
     
-**[7]** Glossary link
+**B.3-9** Glossary link
 -------------------------------------------------------------------------------- 
 
 .. raw:: html
@@ -302,7 +302,7 @@ Doc Types     PDF, HTML
 .. _Section link:
 
 
-**[8]** Section link
+**B.3-10** Section link
 -------------------------------------------------------------------------------- 
 
 .. raw:: html
@@ -336,7 +336,7 @@ Doc Types     PDF, HTML
 .. _URL link:
 
 
-**[9]** URL link
+**B.3-11** URL link
 -------------------------------------------------------------------------------- 
 
 .. raw:: html
@@ -370,7 +370,7 @@ Doc Types     PDF, HTML
 .. _Substitute value:
 
 
-**[10]** Substitute value
+**B.3-12** Substitute value
 -------------------------------------------------------------------------------- 
 
 .. raw:: html
@@ -403,7 +403,7 @@ Doc Types     text, PDF, HTML
 .. _Number table:
 
 
-**[11]** Table number
+**B.3-13** Table number
 -------------------------------------------------------------------------------- 
 
 .. raw:: html

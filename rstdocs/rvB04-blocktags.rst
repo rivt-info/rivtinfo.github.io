@@ -1,9 +1,9 @@
-**B.4 |** Block Tags
+**B.4 | Block Tags**
 ========================
 
 .. _block summary:
 
-**[1]** Block Tag Summary
+**B.4-1** Block Tag Summary
 -------------------------------------------------------------------------------- 
 
 .. raw:: html
@@ -27,7 +27,7 @@ all         **_[[END]]**                                    :ref:`End block`
 
 .. _Script block:
 
-**[2]** Script
+**B.4-2** Script
 -------------------------------------------------------------------------------- 
 
 .. raw:: html
@@ -88,7 +88,7 @@ Doc Types     text, PDF, HTML
 
 .. _Arg block:
 
-**[3]** Args
+**B.4-3** Args
 -------------------------------------------------------------------------------- 
 
 .. raw:: html
@@ -125,7 +125,7 @@ Doc Types     text, PDF, HTML
 
 .. _Table block:
 
-**[4]** Table Block
+**B.4-4** Table Block
 -------------------------------------------------------------------------------- 
 
 .. raw:: html
@@ -163,7 +163,7 @@ Doc Types     text, PDF, HTML
 
 .. _Write block:
 
-**[5]** Write 
+**B.4-5** Write 
 -------------------------------------------------------------------------------- 
 
 .. raw:: html
@@ -200,7 +200,7 @@ Doc Types     text, PDF, HTML
 
 .. _Shell script:
 
-**[6]** Shell script
+**B.4-6** Shell script
 -------------------------------------------------------------------------------- 
 
 .. raw:: html
@@ -240,7 +240,7 @@ Doc Types     text, PDF, HTML
 .. _Endnotes block:
 
 
-**[7]** Endnotes Block
+**B.4-7** Endnotes Block
 -------------------------------------------------------------------------------- 
 
 .. raw:: html
@@ -283,7 +283,7 @@ Doc Types     text, PDF, HTML
 
 .. _Meta block:
 
-**[8]** Metadata
+**B.4-8** Metadata
 -------------------------------------------------------------------------------- 
 
 .. raw:: html
@@ -389,7 +389,7 @@ Doc Types     text, PDF, HTML
 
 .. _End block:
 
-**[9]** End block
+**B.4-9** End block
 -------------------------------------------------------------------------------- 
 
 .. raw:: html

@@ -1,10 +1,21 @@
-**E.1 |** rivtRemote
+**D.2 | rivtRemote**
 =========================
+
+
+.. raw:: html
+
+    <hr>
 
 .. _rivtremote:
 
-**[1]** Overview
+**D.2-1** Overview
 --------------------
+
+
+.. raw:: html
+
+    <hr>
+
 
 There are several ways to collaborate on writing and improving *rivt docs*, and
 to contribute to improvements of *rivtlib* and *rivt frameworks*.
@@ -75,11 +86,22 @@ and
 
 `CodeSpaces <https://github.com/features/codespaces>`_
 
--------------------------------   
 
 
-**[2]** Public Google Drive files
+.. raw:: html
+
+    <hr>
+
+
+
+**D.2-2** Public Google Drive files
 -------------------------------------------------
+
+
+.. raw:: html
+
+    <hr>
+
 
 For each rivt file that is published a corresponding *public rivt file* is
 written to the *public* folder. The default contents of the file are the API
@@ -93,7 +115,7 @@ The web site `OpenModels.info <https://www.openmodels.info/>`__ is a
 *Google Drive* repository of open source engineernig model files, including
 *rivt files* and *reports*.
 
-**[3]** rivt Collaboration
+**D.2-3** rivt Collaboration
 -----------------------------------------------------------------------------
 
 Collaboration is facilitated by the `Visual Studio Live Share
@@ -118,11 +140,20 @@ The *Live Share* extension enables:
 - File Access Control: Hosts can use a .vsls.json file to control which files and
   folders are visible or editable by guests, ensuring security and focus
 
----------------------------
+
+.. raw:: html
+
+    <hr>
 
 
-**[4]** git
+**D.2-4** git
 ----------------------------------------------------------------------------
+
+
+.. raw:: html
+
+    <hr>
+
 
 Git is a free, open-source distributed version control system designed to track
 changes in source code during software development. It allows multiple

@@ -1,4 +1,4 @@
-**B.2 |** Markup
+**B.2 | Markup**
 ==========================
 
 .. _rivt-markup:
@@ -7,7 +7,7 @@
 
     <hr>
 
-**[1]** Markup Scope
+**B.2-1** Markup Scope
 -------------------------------------------------------------------------------- 
 
 .. raw:: html
@@ -73,7 +73,7 @@ is described :ref:`here <rivt-folders>`.
 .. _markup-R:
 
 
-**[2]** rv.R()
+**B.2-2** rv.R()
 -------------------------------------------------------------------------------- 
 
 .. raw:: html
@@ -114,7 +114,7 @@ text or script. The header substring has the form:
 
 .. _markup-I:
 
-**[3]** rv.I()
+**B.2-3** rv.I()
 -------------------------------------------------------------------------------- 
 
 .. raw:: html
@@ -156,7 +156,7 @@ text **_[V] var_name |** text                                           :ref:`Su
 
 .. _markup-V:
  
-**[4]** rv.V()
+**B.2-4** rv.V()
 -------------------------------------------------------------------------------- 
 
 .. raw:: html
@@ -195,7 +195,7 @@ a **>** c  | decimal | text1,text2,align, num                            :ref:`C
 .. _markup-T:
 
 
-**[5]** rv.T()
+**B.2-5** rv.T()
 ------------------------------------------------ 
 
 The *Tasks API* runs operating system commands that run external programs
@@ -219,7 +219,7 @@ and copies their results to rivt folders.
 
 .. _markup-D:
 
-**[6]** rv.D()
+**B.2-6** rv.D()
 -------------------------------------------------------------------------------- 
 
 .. raw:: html
@@ -245,7 +245,7 @@ are assembled from docs using the **reportscript.py** file.
 .. _markup-debug:
 
 
-**[7]** Debug
+**B.2-7** Debug
 -------------------------------------------------------------------------------- 
 
 .. raw:: html

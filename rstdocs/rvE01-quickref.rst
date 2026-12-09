@@ -1,4 +1,4 @@
-**[ F.1 | Quick Ref ]**
+**E.1 | Quick Ref**
 =========================== 
 
 .. raw:: html
@@ -7,7 +7,7 @@
 
 .. _API Summary:
 
-**[1]** API Summary
+**E.1-1** API Summary
 -------------------------------------------------------------------------------- 
 
 .. raw:: html
@@ -68,12 +68,20 @@ ommitted if defaults are acceptable.
     pages are continuous 
 
 
+.. raw:: html
+
+    <hr>
+
 .. _Line-Tags:
 
-**[2]** Line Tags
+**E.1-2** Line Tags
 --------------------------------------------------------------------------------
 
-  
+ 
+.. raw:: html
+
+    <hr>
+ 
 **Format a line of text**
 
 ========== ==================================================== =============================
@@ -102,7 +110,7 @@ all                     **##** text                               nonprinting co
 
 .. _Block Tags Summary:
 
-**[3]** Block Tags
+**E.1-3** Block Tags
 --------------------------------------------------------------------------------
 
 .. raw:: html
@@ -131,7 +139,7 @@ all         **_[[END]]**                              :ref:`End block`
 
 .. _Assignment Summary:
 
-**[4]** Assignments
+**E.1-4** Assignments
 ---------------------------------------------------------------------------
 
 .. raw:: html
@@ -156,7 +164,7 @@ rv.V         a **>** c | unit, decimal, text1, text2 | label                :ref
 
 .. _Commands-list:
 
-**[5]** Commands
+**E.1-5** Commands
 --------------------------------------------------------------------------------
 
 .. raw:: html
@@ -214,7 +222,7 @@ rv.D        **| ATTACHPDF |** file name | front;back, title                  :re
 
 .. _project-folders-summary:
 
-**[6]** Project Folders
+**E.1-6** Project Folders
 --------------------------------------------------------------------------------
 
 .. raw:: html
@@ -357,10 +365,18 @@ rv.D        **| ATTACHPDF |** file name | front;back, title                  :re
             └── [bk3-]folder name                  handbook chapter folder
                     ...
 
+.. raw:: html
+
+    <hr>
+
 .. _unit-definitions:
 
-**[7]** Unit Definitions
+**E.1-7** Unit Definitions
 --------------------------------------------------------------------------------
+
+.. raw:: html
+
+    <hr>
 
 .. code-block:: python
 

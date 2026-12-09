@@ -1,9 +1,13 @@
-**B.5 |** Commands
+**B.6 | Command Tags**
 ========================
 
+.. raw:: html
+
+    <hr>
+    
 .. _command-summary:
 
-**[1]** Command Summary
+**B.6-1** Command Summary
 -------------------------------------------------------------------------------- 
 
 .. raw:: html
@@ -59,9 +63,13 @@ rv.D        **| ATTACHPDF |** file name | front;back, title                  :re
 See :ref:`here <report-folders>` for the folder layout. 
 
 
+.. raw:: html
+
+    <hr>
+
 .. _Script file:
 
-**[2]** Script
+**B.6-2** Script
 -------------------------------------------------------------------------------- 
 
 .. raw:: html
@@ -97,10 +105,14 @@ File Types    see above
 Doc Types     text, PDF, HTML
 =========== =====================================
 
+.. raw:: html
+
+    <hr>
+
 
 .. _Args file:
 
-**[3]** Args
+**B.6-3** Args
 -------------------------------------------------------------------------------- 
 
 .. raw:: html
@@ -128,10 +140,14 @@ File Types    see above
 Doc Types     text, PDF, HTML
 =========== =====================================
 
+.. raw:: html
+
+    <hr>
+
 
 .. _Text file:
 
-**[4]** Text
+**B.6-4** Text
 ------------------------------------------
 
 The TEXT and ABSTEXT commands read and format text and code files. They insert
@@ -176,10 +192,14 @@ File Types    see above
 Doc Types     text, PDF, HTML
 =========== =====================================
 
+.. raw:: html
+
+    <hr>
+
 
 .. _Image file:
 
-**[5]** Image
+**B.6-5** Image
 -------------------------------------------
 
 The IMAGE and ABSIMAGE commands read a PNG or JPEG file and centers it in the
@@ -207,14 +227,18 @@ instead of the image.
 
 
 =========== ==========================
-API Scope     rv.V, rv.I or rv.R
+API Scope     rv.V, rv.I, rv.R
 File Types    PNG, JPG 
 Doc Types     PDF, HTML
 =========== ==========================
 
+.. raw:: html
+
+    <hr>
+
 .. _Adjacent images:
 
-**[6]** Adjacent images
+**B.6-6** Adjacent images
 --------------------------------------------------
 
  
@@ -240,9 +264,13 @@ File Types    PNG, JPG jenn
 Doc Types     PDF, HTML
 =========== ==========================
 
+.. raw:: html
+
+    <hr>
+
 .. _Table file:
 
-**[7]** Table
+**B.6-7** Table
 ------------------------------------------
 
 The TABLE command reads csv, xls, and rst files and outputs formatted tables.
@@ -269,10 +297,14 @@ File Types    csv, xls, rst
 Doc Types     text, PDF, HTML
 =========== ==========================
 
+.. raw:: html
+
+    <hr>
+
 
 .. _Valtable file:
 
-**[8]**  Valtable
+**B.6-8**  Valtable
 ------------------------------------------------
 
 The VALTABLE command imports and defines values from a *csv* or *xls* file. 
@@ -304,10 +336,13 @@ File Types    .csv, .xls,
 Doc Types     text, PDF, HTML
 =========== ==========================
 
+.. raw:: html
+
+    <hr>
 
 .. _Valstor file:
 
-**[9]**  Valstor
+**B.6-9**  Valstor
 ------------------------------------------------
 
 The VALSTOR command imports and defines values from a *csv* or *xls* file. 
@@ -338,10 +373,14 @@ File Types    .csv, .xls,
 Doc Types     text, PDF, HTML
 =========== ==========================
 
+.. raw:: html
+
+    <hr>
+
 
 .. _Python file:
 
-**[10]** Python file
+**B.6-10** Python file
 -------------------------------------------
 
 Executes Python code in the *rivt namespace* or user specified namespace. File
@@ -361,10 +400,13 @@ File Types    .csv
 Doc Types     text, PDF, HTML
 =========== ==========================
 
+.. raw:: html
+
+    <hr>
 
 .. _Function value:
 
-**[11]** Function
+**B.6-11** Function
 -------------------------------------------
 
 Executes Python functions imported by the PYTHON command. 
@@ -384,10 +426,14 @@ File Types    .py
 Doc Types     text, PDF, HTML
 =========== ==========================
 
+.. raw:: html
+
+    <hr>
+
 
 .. _Copy file:
 
-**[12]** Copy Files
+**B.6-12** Copy Files
 -------------------------------------------
 
 Copy files using absolute paths. -rvsrc- is an alias for the rvsrc folder.
@@ -405,10 +451,14 @@ API Scope     rv.T
 File Types    *.*
 Doc Types     text, PDF, HTML
 =========== ==========================
+
+.. raw:: html
+
+    <hr>
  
 .. _Shell file:
 
-**[13]** Shell file
+**B.6-13** Shell file
 -------------------------------------------
 
 The SHELL command runs shell scripts including .cmd, .bat and .sh files. The
@@ -435,10 +485,14 @@ File Types    .cmd, .bat, .sh, .bsh
 Doc Types     text, PDF, HTML
 =========== ==========================
 
+.. raw:: html
+
+    <hr>
+
 
 .. _Publish doc:
 
-**[14]** Publish doc
+**B.6-14** Publish doc
 -------------------------------------------
 
 Publishes a *doc*. 
@@ -457,9 +511,13 @@ File Types    tex, html, text, pdf
 Doc Types     text, PDF, HTML
 =========== ==========================
 
+.. raw:: html
+
+    <hr>
+
 .. _Attach PDF:
 
-**[15]** Attach PDF
+**B.6-15** Attach PDF
 -------------------------------------------
 
 Appends or prepends a PDF file to the *doc*. The title parameter generates an

@@ -419,7 +419,7 @@ The *conf.py* configuration file contains default configuration settings for
 
 The *rivtstyle.yaml* file contains default formats for PDF files.
 
- .. code-block:: yaml
+.. code-block:: yaml
 
     fontsAlias:
     fontSerif: DejaVuSans
@@ -798,6 +798,6 @@ The *rivtstyle.yaml* file contains default formats for PDF files.
 .. toctree::
     :maxdepth: 1
     :hidden:
-    
+
     rvC02-files.rst
     rvC03-folders.rst    

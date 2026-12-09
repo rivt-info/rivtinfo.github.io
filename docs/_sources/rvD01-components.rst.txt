@@ -1,10 +1,10 @@
-**[ D.1 | Components ]**
+**D.1 | Components**
 ========================
 
 
 .. _rivtstudio:
 
-**[2]** rivtstudio
+**D.1-2** rivtstudio
 ------------------------------------------------------------------------------
 
 *rivtstudio* includes *VSCode* `VSCode <https://code.visualstudio.com/>`
@@ -29,7 +29,7 @@ cursor is on the first line of the section.
 ---------------------------------
 
 
-**[2]** VSCode and rivtstudiospaces
+**D.1-3** VSCode and rivtstudiospaces
 -----------------------------------------------------------------------------
 
 *CodeSpaces* is a cloud based GitHub implementation of VSCode with a large
@@ -53,7 +53,7 @@ forked into a personal GitHub repository.
 
 .. _rivtstudio-settings:
 
-**[11]** VSCode Profile
+**D.1-11** VSCode Profile
 ---------------------------------------------------------------------------
 
 Workspace extension and other settings are stored in the *.vscode* folder and

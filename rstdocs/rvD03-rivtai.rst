@@ -1,5 +1,5 @@
-**E.1 |** AI Workflow
-=====================
+**D.3 | AI Workflow**
+========================
 
 .. raw:: html
 
@@ -18,8 +18,13 @@
 .. _rivt-ai:
 
 
-**[1]** *rivt* and AI
+**D.3-1** *rivt* and AI
 ------------------------------------------------------------------------ 
+
+.. raw:: html
+
+   <hr>
+
 
 *AI* can be used to generate *rivt* content including scripts and tables and
 assist in converting PDFs into text and ASCII math used by *rivt files*.
@@ -33,11 +38,19 @@ Agents that generate complete *rivt files* for specific project requirements
 baed on scripts is currently being explored. If successful, *rivt* AI agents
 will be offered as a software service in the latter part of 2026.  Services for 
 
-------------------------------------
+
+.. raw:: html
+
+   <hr>
 
 
-**[2]**  AI Use Cases
+**D.3-2**  AI Use Cases
 ----------------------------------------------------------------------- 
+
+.. raw:: html
+
+   <hr>
+
 
 The *VSCode IDE* has been used to develop *rivt* and *VSCode* is integrated
 with *Microsoft Copilot*, an AI coding assistant powered by *OpenAI* foundation
@@ -54,9 +67,18 @@ A function and data example is here.
 
 A model example is here.
 
+.. raw:: html
 
-**[3]** Example - Data Table
+   <hr>
+
+**D.3-3** Example - Data Table
 -----------------------------------------------------------------------
+
+.. raw:: html
+
+   <hr>
+
+
 
 .. topic:: Prompt -  "Generate a CSV table of lumber weight values per unit 
                      length of Douglas Fir 2x joists"
@@ -78,10 +100,19 @@ A model example is here.
       =========  ================  ================  ========== ==================
 
 
--------------------------
+.. raw:: html
 
-**[5]** Example - SAP2000 Model
+   <hr>
+
+
+**D.3-4** Example - SAP2000 Model
 ------------------------------------------------------------------------
+
+
+.. raw:: html
+
+   <hr>
+
 
 .. topic:: Copilot Prompt -  "write a Python SAP2000 version 14 script for 
            a SDOF mass-spring system as an s2k file that opens and 
@@ -223,10 +254,21 @@ A model example is here.
       if __name__ == '__main__':
          main()
 
---------------------------
 
-**[6]** Example - OpenSees Model
+.. raw:: html
+
+   <hr>
+
+
+**D.3-5** Example - OpenSees Model
 ------------------------------------------------------------------------
+
+
+.. raw:: html
+
+   <hr>
+
+
 
 .. topic:: Copilot Prompt -  "write an opensees Python model to analyze a SDOF 
            mass nonlinear-spring model with time series input and output 
@@ -452,10 +494,17 @@ A model example is here.
          main()
 
 
+.. raw:: html
+
+   <hr>
 
 
-**[2]** Example - Python Function 
+**D.3-6** Example - Python Function 
 ------------------------------------------------------------------------
+
+.. raw:: html
+
+   <hr>
 
 
 .. topic:: Copilot Prompt -  "write a Python function that checks a 

@@ -1,18 +1,32 @@
-**F.3 |** FAQ
+**E.3 | FAQ**
 =================
 
-**[1]** Contact
+.. raw:: html
+
+    <hr>
+
+**E.3-1** Contact
 ------------------------------------------------------------------------------
+
+.. raw:: html
+
+    <hr>
 
 `openmodels.info@gmail.com <mailto:openmodels.info@gmail.com>`_
 
---------------------------------
+
+.. raw:: html
+
+    <hr>
 
 .. _Licenses:
 
-**[2]** Licenses
+**E.3-2** Licenses
 ------------------------------------------------------------------------------
  
+.. raw:: html
+
+    <hr>
 
 .. dropdown:: What is the open source license for *rivtlib*?  
 
@@ -57,11 +71,17 @@
     Public License Version 2.0 (GPLv2).
 
 
----------------------------------
+.. raw:: html
+
+    <hr>
 
 
-**[2]** How do I
+**E.3-3** How do I
 -------------------------------------------------------------------------------
+
+.. raw:: html
+
+    <hr>
 
 .. dropdown:: What is the *rivt* release schedule?
 
@@ -91,11 +111,17 @@
     - `QCAD <https://qcad.org/en/>`__ for diagramming
     - `Git <https://git-scm.com/>`__ for document sharing and version control
 
----------------------------------
 
-**[3]** *rivt* development
+.. raw:: html
+
+    <hr>
+
+**E.3-4** *rivt* development
 -------------------------------------------------------------------------------
 
+.. raw:: html
+
+    <hr>
 .. dropdown:: What is the *rivt* release schedule?
 
     1.0.x bug releases are issued as needed.

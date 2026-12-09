@@ -1,4 +1,4 @@
-**[ B.1 | R-I-V-T ]**
+**B.1 | R-I-V-T**
 =================================  
 
 .. raw:: html
@@ -9,7 +9,7 @@
 .. _rivt-summary:
 
 
-**[1]** Summary
+**B.1-1** Summary
 -------------------------------------------------------------------------------- 
 
 .. raw:: html
@@ -64,7 +64,7 @@ functions, equations, data, scripts and external program results. It is:
 
 .. _rivt-api:
 
-**[2]** API Calls
+**B.1-2** API Calls
 --------------------------------------------------------------------------------
 
 .. raw:: html
@@ -101,7 +101,7 @@ indented 4 spaces for readability and section folding. See :ref:`here
 .. _rivt-settings:
 
 
-**[3]** File Structure
+**B.1-3** File Structure
 --------------------------------------------------------------------------------
 
 .. raw:: html
@@ -142,7 +142,7 @@ See :ref:`rivt markup <rivt-markup>` for further details.
 
 .. _rivt-header:
 
-**[4]** Header String 
+**B.1-4** Header String 
 --------------------------------------------------------------------------------
 
 
@@ -233,7 +233,7 @@ Note: that section breaks at the *doc* level are specified in the
 .. _rivt-content:
 
 
-**[5]** Content String
+**B.1-5** Content String
 --------------------------------------------------------------------------------
 
 .. raw:: html

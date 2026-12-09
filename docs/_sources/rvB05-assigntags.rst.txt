@@ -1,10 +1,10 @@
-**B.6 |** Assignment Tags
+**B.5 | Assignment Tags**
 ===========================
 
 
 .. _assign-summary:
 
-**[1]** Assign Summary
+**B.5-1** Assign Summary
 -------------------------------------------------------------------------------- 
 
 .. raw:: html
@@ -30,7 +30,7 @@ To omit evaluation of a second unit insert a dash (-) in its place.
 
 .. _Define value:
 
-**[2]** Define Values | **==:**
+**B.5-2** Define Values | **==:**
 -------------------------------------------
 
 Defines a value and writes it to the file *vdocnum-s.csv* where *num* is the 
@@ -57,7 +57,7 @@ Doc Types     text, PDF, HTML
 
 .. _Assign value:
 
-**[3]** Expression Values | **<=:**
+**B.5-3** Expression Values | **<=:**
 -------------------------------------------
 
 Assigns a value to an equation and writes the values to a file *vdocnum-s.csv*
@@ -87,7 +87,7 @@ Doc Types     text, PDF, HTML
 
 .. _Assign function:
 
-**[4]** Function Values | **:=:**
+**B.5-4** Function Values | **:=:**
 -------------------------------------------------------------------------------- 
 
 .. raw:: html
@@ -122,7 +122,7 @@ Doc Types     text, PDF, HTML
 
 .. _Compare value:
 
-**[5]** Compare Values | **<=**
+**B.5-5** Compare Values | **<=**
 -------------------------------------------------------------------------------- 
 
 .. raw:: html

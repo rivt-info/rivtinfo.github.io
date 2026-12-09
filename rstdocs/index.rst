@@ -52,7 +52,7 @@ Home
 
 
 .. _rivtlib: https://pypi.org/project/rivtlib
-.. _rivtlib source: https://github.com/rivtlib-dev/rivtlib/
+.. _rivtlibsrc: https://github.com/rivtlib-dev/rivtlib/
 .. _Miniconda: https://www.anaconda.com/docs/getting-started/concepts/anaconda-or-miniconda#miniconda
 .. _VSCodium: https://vscodium.com/
 .. _openModels: https://openmodels.engineering
@@ -104,6 +104,8 @@ details on open source licenses.
    |    distribution                        |               description                          |
    +----------------------------------------+----------------------------------------------------+
    | |rivtdev_logo| |spaces| `rivtlib`_     |    Python package, similar to `Matlab runtime`_    |
+   +----------------------------------------+----------------------------------------------------+
+   | |rivtdev_logo| |spaces| `rivtlibsrc`_  |    GitHub source code repository                   |
    +----------------------------------------+----------------------------------------------------+
    | |conda_logo| |spaces| `Miniconda`_     |    Python distribution with engineering libraries  |
    +----------------------------------------+----------------------------------------------------+
