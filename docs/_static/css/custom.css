@@ -178,14 +178,18 @@ table.v-align-middle th {
     margin-bottom: 1.0rem !important;
 }
 
-/* 3. Remove the extra top margin on the heading right after a raw <hr> (even with anchors/wrappers) */
-.bd-article hr:not(.docutils)+section> :first-child,
-.bd-article hr:not(.docutils)+*+section> :first-child,
-.bd-article hr:not(.docutils)+*+*+section> :first-child,
-.bd-article div:has(> hr:not(.docutils))+section> :first-child,
-.bd-article div:has(> hr:not(.docutils))+*+section> :first-child,
-.bd-article section:has(> hr:not(.docutils):last-child)+section> :first-child,
-.bd-article section:has(> div:last-child > hr:not(.docutils))+section> :first-child {
+/* 3. Remove the extra top margin on the heading right after a raw <hr> (even with anchors/footnotes) */
+.bd-article hr:not(.docutils)+section>h1,
+.bd-article hr:not(.docutils)+section>h2,
+.bd-article hr:not(.docutils)+section>h3,
+.bd-article hr:not(.docutils)+*+section>h1,
+.bd-article hr:not(.docutils)+*+section>h2,
+.bd-article hr:not(.docutils)+*+section>h3,
+.bd-article div:has(> hr:not(.docutils))+section>h2,
+.bd-article div:has(> hr:not(.docutils))+section>h3,
+.bd-article section:has(hr:not(.docutils):last-child)+section>h1,
+.bd-article section:has(hr:not(.docutils):last-child)+section>h2,
+.bd-article section:has(hr:not(.docutils):last-child)+section>h3 {
     margin-top: 0 !important;
     margin-block-start: 0 !important;
 }
