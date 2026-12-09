@@ -1,4 +1,4 @@
-**F.1 | Quick Ref**
+**[ F.1 | Quick Ref ]**
 =========================== 
 
 .. _Quick Reference:

@@ -21,7 +21,8 @@ rivt docs.
 
 .. raw:: html
 
-    <p style="border-width:2px; border-style:solid; border-color:#49b2c3;padding: 1em;">
+    <p style="border-width:2px; border-style:solid; 
+    border-color:#49b2c3;padding: 1em; font-family: monospace">
 
     <b>R():</b> Run - run scripts on internal values <br>
     <b>I():</b> Insert - insert static sources e.g. images, text, and PDF files <br>
