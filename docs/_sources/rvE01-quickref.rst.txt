@@ -84,18 +84,12 @@ acceptable.
     pages are continuous 
 
 
-.. raw:: html
-
-    <hr>
 
 .. _Line Tags Summary:
 
 **[2]** Line Tags
 --------------------------------------------------------------------------------
 
-.. raw:: html
-
-    <hr>
   
 **Format a line of text**
 

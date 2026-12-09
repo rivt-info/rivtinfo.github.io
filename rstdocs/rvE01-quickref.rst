@@ -84,18 +84,12 @@ acceptable.
     pages are continuous 
 
 
-.. raw:: html
-
-    <hr>
 
 .. _Line Tags Summary:
 
 **[2]** Line Tags
 --------------------------------------------------------------------------------
 
-.. raw:: html
-
-    <hr>
   
 **Format a line of text**
 
@@ -113,7 +107,7 @@ rv.I,V                 text **_[R]**                              :ref:`Right ju
 rv.I,V                 text **_[B]**                              :ref:`Bold text` 
 rv.I,V                 text **_[C]**                              :ref:`Bold center text` 
 rv.I,V                **title _[T]**                              :ref:`Number table`
-rv.I,V      **ASCII ASCII math _[M]** description                  :ref:`ASCII math` 
+rv.I,V      **ASCII ASCII math _[M]** description                 :ref:`ASCII math` 
 rv.I,V           **LaTeX math _[L]** description                  :ref:`LaTeX math` 
 rv.I,V                 text **_[V] var_name |** text              :ref:`Substitute value`
 all                     **##** text                               nonprinting comment
