@@ -165,3 +165,8 @@ table.v-align-middle th {
 hr:not(.docutils) {
     margin-bottom: 0;
 }
+
+/* 1. Target block-level raw <hr> inside PyData's main article container */
+.bd-article hr:not(.docutils) {
+    margin-bottom: 0 !important;
+}
