@@ -1,4 +1,4 @@
-**| C.1 |** Publish
+**[C.1]** Publish
 ======================
 
 .. _rivt-publish:
@@ -412,7 +412,7 @@ The *conf.py* configuration file contains default configuration settings for
 .. raw:: html
 
     <hr>
-    
+
 The *rivtstyle.yaml* file contains default formats for PDF files.
 
  .. code-block:: yaml
