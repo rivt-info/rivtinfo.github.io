@@ -184,11 +184,15 @@ table.v-align-middle th {
     margin-top: 0 !important;
 }
 
-/* Make code blocks end with the exact same 1rem space as a normal paragraph */
-.bd-article div[class^="highlight"] {
-    margin-bottom: 1rem !important;
+/* 1. Zero out bottom margins on all inner code-block elements so nothing stacks */
+.bd-article div[class*="highlight-"] .highlight,
+.bd-article div[class*="highlight-"] pre {
+    margin-bottom: 0 !important;
+    margin-block-end: 0 !important;
 }
 
-.bd-article div[class^="highlight"] pre {
-    margin-bottom: 0 !important;
+/* 2. Give only the outermost code-block container the exact same 1rem bottom margin as a normal paragraph */
+.bd-article div[class*="highlight-"] {
+    margin-bottom: 1.5rem !important;
+    margin-block-end: 1.0rem !important;
 }
