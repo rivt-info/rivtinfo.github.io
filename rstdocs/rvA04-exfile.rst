@@ -17,6 +17,7 @@
 
 
 .. code-block:: python
+    :linenos:
 
     #! python3
     """ This is a rivt doc example used in the tutorial at https://www.rivt.info. 
