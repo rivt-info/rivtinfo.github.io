@@ -239,6 +239,6 @@ html[data-theme="light"] {
 }
 
 html[data-theme="dark"] {
-    --pst-color-target: #1c4966;
+    --pst-color-target: #326651;
     /* Example: dark blue highlight */
 }
