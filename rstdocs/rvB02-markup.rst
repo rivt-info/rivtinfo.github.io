@@ -3,6 +3,10 @@
 
 .. _rivt-markup:
 
+.. raw:: html
+
+    <hr>
+
 **[1]** Markup Scope
 -------------------------------------------------------------------------------- 
 
@@ -43,7 +47,12 @@ scoped to the API methods. They are summarized in the following sections.
     is described :ref:`here <rivt-folders>`.
 
 
+.. raw:: html
+
+    <hr>
+    
 .. _markup-R:
+
 
 **[2]** rv.R()
 -------------------------------------------------------------------------------- 
@@ -80,7 +89,9 @@ text or script. The header substring has the form:
    latex                        LaTeX (requires LaTeX installation)
 =========================== ====================================================
 
+.. raw:: html
 
+    <hr>
 
 .. _markup-I:
 
@@ -120,6 +131,9 @@ text **_[V] var_name |** text                                           :ref:`Su
 | **IMAGE2** | file1, file2 | c1, c2, s1, s2, f1, f2                    :ref:`Adjacent images`
 ==================================================================== ===========================
 
+.. raw:: html
+
+    <hr>
 
 .. _markup-V:
  
@@ -155,8 +169,12 @@ a **>** c  | decimal | text1,text2,align, num                            :ref:`C
 ======================================================================= ===========================
 
 
+.. raw:: html
+
+    <hr>
 
 .. _markup-T:
+
 
 **[5]** rv.T()
 ------------------------------------------------ 
@@ -175,6 +193,10 @@ and copies their results to rivt folders.
 **| SHELL |** relative path | os, wait                               :ref:`Shell File`
 =================================================================== =====================
 
+
+.. raw:: html
+
+    <hr>
 
 .. _markup-D:
 
@@ -197,8 +219,12 @@ are assembled from docs using the **reportscript.py** file.
 **| PUBLISH |** doc title | type                            :ref:`Publish Doc`
 ========================================================= ==================== 
 
+.. raw:: html
+
+    <hr>
 
 .. _markup-debug:
+
 
 **[7]** Debug
 -------------------------------------------------------------------------------- 

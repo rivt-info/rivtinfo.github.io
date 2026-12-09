@@ -57,12 +57,11 @@ designed to be:
     and *yaml* files. Reports can be easily assembled by copy and paste from 
     existing projects.
 
-
-.. _rivt-api:
-
 .. raw:: html
 
     <hr>
+
+.. _rivt-api:
 
 **[2]** API
 --------------------------------------------------------------------------------
@@ -94,12 +93,12 @@ indented 4 spaces for readability and section folding. See :ref:`here
 <rivt-header>` for *rivt string* details. Where interactive IDEs are used
 **rv.S** and **rv.X** can be used for debugging.
 
-
-.. _rivt-settings:
-
 .. raw:: html
 
     <hr>
+
+.. _rivt-settings:
+
 
 **[3]** File Structure
 --------------------------------------------------------------------------------
@@ -136,12 +135,11 @@ See :ref:`rivt markup <rivt-markup>` for further details.
         """)
 
 
-
-.. _rivt-header:
-
 .. raw:: html
 
     <hr>
+
+.. _rivt-header:
 
 **[4]** Header String 
 --------------------------------------------------------------------------------
@@ -225,12 +223,12 @@ The default parameters, when ommitted, are as follows:
 Note: that section breaks at the *doc* level are specified in the 
 :ref:`METADATA block <publish-settings>`. 
 
-
-.. _rivt-content:
-
 .. raw:: html
 
     <hr>
+
+.. _rivt-content:
+
 
 **[5]** Content String
 --------------------------------------------------------------------------------
