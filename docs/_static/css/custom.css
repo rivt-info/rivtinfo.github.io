@@ -161,12 +161,16 @@ table.v-align-middle th {
     vertical-align: middle !important;
 }
 
-/* Remove bottom margin from raw <hr> tags only */
-hr:not(.docutils) {
-    margin-bottom: 0;
-}
-
-/* 1. Target block-level raw <hr> inside PyData's main article container */
+/* Remove bottom spacing on the raw <hr> itself */
 .bd-article hr:not(.docutils) {
     margin-bottom: 0 !important;
+    margin-block-end: 0 !important;
+}
+
+/* Remove bottom spacing on the wrapper div (if present) and top spacing on the block right below it */
+.bd-article hr:not(.docutils)+*,
+.bd-article div:has(> hr:not(.docutils)),
+.bd-article div:has(> hr:not(.docutils))+* {
+    margin-top: 0 !important;
+    margin-block-start: 0 !important;
 }
