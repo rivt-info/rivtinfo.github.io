@@ -175,7 +175,7 @@ table.v-align-middle th {
 /* 2. Set consistent spacing above and below your raw <hr> (leaves --- transitions untouched) */
 .bd-article hr:not(.docutils) {
     margin-top: 1.5rem !important;
-    margin-bottom: 0.5rem !important;
+    margin-bottom: 1.0rem !important;
 }
 
 /* 3. Remove the extra top margin on the heading right after a raw <hr> so the gap doesn't double */
