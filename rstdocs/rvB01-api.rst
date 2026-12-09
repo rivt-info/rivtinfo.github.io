@@ -64,7 +64,7 @@ functions, equations, data, scripts and external program results. It is:
 
 .. _rivt-api:
 
-**[2]** API
+**[2]** API Calls
 --------------------------------------------------------------------------------
 
 .. raw:: html
