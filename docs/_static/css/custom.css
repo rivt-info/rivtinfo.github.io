@@ -242,3 +242,8 @@ html[data-theme="dark"] {
     --pst-color-target: #326651;
     /* Example: dark blue highlight */
 }
+
+html {
+    /* Default is ~4rem; adding 6rem–10rem pushes the heading a few lines down */
+    scroll-padding-top: calc(var(--pst-header-height) + 8rem) !important;
+}
