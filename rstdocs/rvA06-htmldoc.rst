@@ -1,7 +1,18 @@
 **A.6 |** HTML doc
 =========================   
 
+.. raw:: html
+
+    <hr>
+
 .. _html-doc:
+
+
+**[1]** Example HTML doc
+--------------------------------------------------------------------------------
+
+.. raw:: html
+
 
 Click on HTML image to enlarge. 
 HTML doc :download:`download link <_downloads/rv001-example01-html.zip>`.

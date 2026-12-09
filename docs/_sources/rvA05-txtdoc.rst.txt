@@ -1,7 +1,18 @@
 **A.5 |** TEXT doc
 =========================
 
+.. raw:: html
+
+    <hr>
+
 .. _text-doc:
+
+
+**[1]** Example text doc
+--------------------------------------------------------------------------------
+
+.. raw:: html
+
 
 
 The text doc is stored in the _published/txtdocs folder.  The file may be  

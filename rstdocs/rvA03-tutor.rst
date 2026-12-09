@@ -1,6 +1,11 @@
 **A.3 |** Tutorial
 =========================
 
+
+.. raw:: html
+
+    <hr>
+
 .. _rivt-tutor:
 
 **[1]** Tutorial - Example 1

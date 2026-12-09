@@ -53,9 +53,9 @@ Assignments are limited to the **Values API** and include:
 
 :ref:`Commands <command-summary>`
 
-Commands read, write and manipulate files. They start in the first column
-with a vertical bar ( | ) followed by the command name, file path, and
-parameters.
+Commands read, write and copy files. They start in the first (indented) column
+with a vertical bar ( | ) followed by the command name, file path, and comma
+separated parameters
 
 .. code-block:: text  
     
