@@ -1,10 +1,19 @@
 **[ F.1 | Quick Ref ]**
 =========================== 
 
+
+.. raw:: html
+
+    <hr>
+
 .. _Quick Reference:
 
 **[1]** Reference Summary
 --------------------------------------------------------------------- 
+
+.. raw:: html
+
+    <hr>
 
 - :ref:`API Summary <API Summary>` 
 - :ref:`Line Tags <Line Tags Summary>` 
@@ -14,11 +23,18 @@
 - :ref:`Folders <project-folders-summary>` 
 - :ref:`Unit Definitions <unit-definitions>`
 
+.. raw:: html
+
+    <hr>
 
 .. _API Summary:
 
-**[2]** API Summary
+**[2]** API
 --------------------------------------------------------------------- 
+
+.. raw:: html
+
+    <hr>
 
 **API methods**
 
@@ -88,11 +104,17 @@ The default parameters, when ommitted, are as follows:
 - private section
 - continuous pages 
 
+.. raw:: html
+
+    <hr>
+
 .. _Line Tags Summary:
 
-**[3]** Line Tags Summary
+**[3]** Line Tags
 ---------------------------------------------------------------------------
+.. raw:: html
 
+    <hr>
   
 **Format a line of text**
 
@@ -116,11 +138,17 @@ rv.I,V                 text **_[V] var_name |** text              :ref:`Substitu
 all                     **##** text                               nonprinting comment
 ========== ==================================================== =============================
 
+.. raw:: html
+
+    <hr>
 
 .. _Block Tags Summary:
 
-**[4]** Block Tags Summary
+**[4]** Block Tags
 ---------------------------------------------------------------------------
+.. raw:: html
+
+    <hr>
 
 **Format or run blocks of text or scripts**
 
@@ -138,10 +166,43 @@ all         **_[[END]]**                              :ref:`End block`
 
 
 
+.. raw:: html
+
+    <hr>
+
+.. _Assignment Summary:
+
+**[5]** Assignments
+---------------------------------------------------------------------------
+
+.. raw:: html
+
+    <hr>
+
+
+**Assign values to expressions**
+
+========== =============================================================== ========================
+API Scope           Command                                                        Description
+========== =============================================================== ========================
+rv.V         a **==:** 1*IN  | unit1, unit2, decimal | label                 :ref:`Define value`
+rv.V         c **<=:** expression | unit1, unit2, decimal | label            :ref:`Assign value`
+rv.V         c **:=:** func(x,y) | unit1, unit2, decimal | label             :ref:`Assign function`
+rv.V         a **>** c | unit, decimal, text1, text2 | label                :ref:`Compare value`
+========== =============================================================== ========================
+
+.. raw:: html
+
+    <hr>
+
 .. _Commands-list:
 
-**[6]** Command Summary
+**[6]** Commands
 ---------------------------------------------------------------------------
+
+.. raw:: html
+
+    <hr>
 
 **Read and format files**
 
@@ -187,32 +248,21 @@ rv.D        **| ATTACHPDF |** file name | front;back, title                  :re
 [2] Output is written to **rvreport-.../data**   
 [3] *docs* are written to subdirectories of **rvreport-../_published** for each type
 
-----------------------------------
 
+.. raw:: html
 
-.. _Assignment Summary:
-
-**[5]** Assignment Summary
----------------------------------------------------------------------------
-
-**Assign values to expressions**
-
-========== =============================================================== ========================
-API Scope           Command                                                        Description
-========== =============================================================== ========================
-rv.V         a **==:** 1*IN  | unit1, unit2, decimal | label                 :ref:`Define value`
-rv.V         c **<=:** expression | unit1, unit2, decimal | label            :ref:`Assign value`
-rv.V         c **:=:** func(x,y) | unit1, unit2, decimal | label             :ref:`Assign function`
-rv.V         a **>** c | unit, decimal, text1, text2 | label                :ref:`Compare value`
-========== =============================================================== ========================
-
------------------------------------
-
+    <hr>
 
 .. _project-folders-summary:
 
 **[7]** Project Folders
 ---------------------------------------------------------------------
+
+.. raw:: html
+
+    <hr>
+
+
 .. code-block:: bash
 
     [rivt-]project-Label/             project folder       
@@ -347,9 +397,6 @@ rv.V         a **>** c | unit, decimal, text1, text2 | label                :ref
                     ...        
             └── [bk3-]folder name                  handbook chapter folder
                     ...
-
-
-----------------------------------------
 
 .. _unit-definitions:
 
