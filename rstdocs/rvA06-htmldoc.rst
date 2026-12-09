@@ -13,6 +13,7 @@
 
 .. raw:: html
 
+    <hr>
 
 Click on HTML image to enlarge. 
 HTML doc :download:`download link <_downloads/rv001-example01-html.zip>`.

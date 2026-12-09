@@ -13,11 +13,10 @@
 
 .. raw:: html
 
-
-.. _pdf-doc:
+    <hr>
 
 Click on PDF images to enlarge. 
-PDF doc :download:`download link <_downloads/rv001-example01.pdf>`.
+Download full PDF doc :download:`here <_downloads/rv001-example01.pdf>`.
 
 .. figure::  _static/img/pdf1-ex1.jpg
     :class: dark-light

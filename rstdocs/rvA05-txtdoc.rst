@@ -7,17 +7,17 @@
 
 .. _text-doc:
 
-
 **[1]** Example text doc
 --------------------------------------------------------------------------------
 
 .. raw:: html
 
+    <hr>
 
-
-The text doc is stored in the _published/txtdocs folder.  The file may be  
-:download:`downloaded <_downloads/rv001-example01.txt>`. Section separations are
-designed for code folding in text editors e.g. Noteppad++ and VSCode
+The text doc is stored in the _published/txtdocs folder. The file may be
+downloaded :download:`here <_downloads/rv001-example01.txt>`. Section
+separations and indents are designed for code folding in text editors e.g.
+Noteppad++ and VSCode.
 
 .. code-block:: text
 
