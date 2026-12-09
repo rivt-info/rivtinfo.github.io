@@ -19,38 +19,57 @@ scoped to the API methods. They are summarized in the following sections.
 
 :ref:`Line Tags <line summary>`
 
-    A :term:`line tag` formats a line of text and is denoted with a single
-    **_[LETTER]**, placed at or near the end of the line, depending on the tag.
+    A :term:`line tag` formats a line of text and is denoted with a single letter
+    in or at the end of the line, depending on the tag.
 
+    .. code-block:: bash  
+    
+        _[LETTER]
+    
+    
 :ref:`Block Tags <block summary>`
 
-    A :term:`block tag` formats a block of text and begins with
-    **_[[TAGNAME]]** and terminates with **_[[END]]**.
+A :term:`block tag` formats a block of text that begins with
+the tag name and terminates with an end tag.
+
+.. code-block:: bash  
+
+    _[[TAGNAME]] 
+    
+    block text
+    
+    _[[END]]
 
 :ref:`Assignment Tags <assign-summary>`
 
-    Assignments are limited to the **Values API** and include definition (**==:**), 
-    assignment (**<=:**), function (**:=:**) and compare (**<>**).
+Assignments are limited to the **Values API** and include: 
+
+.. code-block:: bash  
+
+    definitions ==: 
+    assignments <=: 
+    functions :=:*
+    compares <>
 
 :ref:`Commands <command-summary>`
 
-    Commands read, write and manipulate files. They start in the first column
-    with a vertical bar ( | ) followed by the command name, file path, and
-    parameters.
+Commands read, write and manipulate files. They start in the first column
+with a vertical bar ( | ) followed by the command name, file path, and
+parameters.
 
-    .. code-block:: bash  
-        
-        | COMMAND | relative path | parameters
+.. code-block:: bash  
+    
+    | COMMAND | relative path | parameters
 
-    File paths are specified relative to the *rivt root folder*. Path aliases
-    simplify the file path specification. The *rivt report* folder structure 
-    is described :ref:`here <rivt-folders>`.
+File paths are specified relative to the *rivt root folder*. Path aliases
+simplify the file path specification. The *rivt report* folder structure 
+is described :ref:`here <rivt-folders>`.
 
 
 .. raw:: html
 
     <hr>
-    
+
 .. _markup-R:
 
 
