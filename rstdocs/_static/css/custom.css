@@ -184,4 +184,11 @@ table.v-align-middle th {
     margin-top: 0 !important;
 }
 
+/* Make code blocks end with the exact same 1rem space as a normal paragraph */
+.bd-article div[class^="highlight"] {
+    margin-bottom: 1rem !important;
+}
+
+.bd-article div[class^="highlight"] pre {
+    margin-bottom: 0 !important;
 }
