@@ -28,11 +28,10 @@ rivt docs.
     <b>I():</b> Insert - insert static sources e.g. images, text, and PDF files <br>
     <b>V():</b> Values - calculate values from equations and functions <br>
     <b>T(): </b> Tasks - run external programs and capture output<br>
-    <b>D()</b> Docs - :ref:`publishes <rivt-publish>` a doc<br>
+    <b>D(): </b> Docs - publishes docs<br>
 
-**rivt markup** assembles source materials that include text, images,
-functions, equations, data, scripts and external program results. It is
-designed to be:
+**rivt markup** assembles source materials including text, images,
+functions, equations, data, scripts and external program results. It is:
 
 - lightweight 
    :term:`rivt markup` wraps and extends :term:`reStructuredText`
@@ -53,10 +52,10 @@ designed to be:
     at all.
 
 - efficient
-    The file and folder organization is intuitive, and produces clear, organized 
-    documents with default settings. Settings may be customized via *conf.py* 
-    and *yaml* files. Reports can be easily assembled by copy and paste from 
-    existing projects.
+    The file and folder organization is intuitive and flexible. It produces 
+    clear, organized documents using default settings. Settings may be 
+    customized via *conf.py* and *yaml* files. Reports can be easily assembled 
+    using copy and paste from existing projects.
 
 .. raw:: html
 
