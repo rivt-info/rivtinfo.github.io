@@ -1,7 +1,6 @@
 **[ F.1 | Quick Ref ]**
 =========================== 
 
-
 .. raw:: html
 
     <hr>
@@ -48,7 +47,6 @@ is the :term:`header substring`.
         Content text and rivt markup, indented four spaces. 
         
         """)
-
 
 
 The first parameter list in the *header substring* specifies handling of the

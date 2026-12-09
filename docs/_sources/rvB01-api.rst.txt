@@ -1,12 +1,13 @@
 **[ B.1 | R-I-V-T ]**
 =================================  
 
-
-.. _rivt-summary:
-
 .. raw:: html
 
     <hr>
+
+
+.. _rivt-summary:
+
 
 **[1]** Summary
 -------------------------------------------------------------------------------- 
@@ -179,7 +180,7 @@ need to be overriden. *The rv.D API* header does not have modification settings.
 
     rv._("""Section Label 
 
-        Default header for Insert and Values sections.
+        Default header.
         Content text and rivt markup, indented four spaces.
         
         """)
@@ -191,10 +192,10 @@ need to be overriden. *The rv.D API* header does not have modification settings.
         
         """)
 
+
 The first parameter list in the *header substring* specifies handling of the
-*content substring*. The second and third parameters, where applicable, specify 
-a type and file that is processed by the API method before processing 
-any *content*.
+*content substring*. Section parameters may be specified in any order or
+ommitted if defaults are acceptable.
 
 **Parameters**
 

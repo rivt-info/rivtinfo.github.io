@@ -400,7 +400,7 @@
   <section id="b-1-r-i-v-t">
 <h1><strong>[ B.1 | R-I-V-T ]</strong><a class="headerlink" href="#b-1-r-i-v-t" title="Link to this heading">#</a></h1>
 <hr><section id="summary">
-<h2><strong>[1]</strong> Summary<a class="headerlink" href="#summary" title="Link to this heading">#</a></h2>
+<span id="rivt-summary"></span><h2><strong>[1]</strong> Summary<a class="headerlink" href="#summary" title="Link to this heading">#</a></h2>
 <hr><p>There are five primary <strong>API methods</strong> that utilize rivt markup and generate
 rivt docs.</p>
 <p style="border-width:2px; border-style:solid;
@@ -547,7 +547,7 @@ need to be overriden. <em>The rv.D API</em> header does not have modification se
 <p><strong>Section Headers</strong></p>
 <div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">rv</span><span class="o">.</span><span class="n">_</span><span class="p">(</span><span class="s2">"""Section Label</span>
 
-<span class="s2">    Default header for Insert and Values sections.</span>
+<span class="s2">    Default header.</span>
 <span class="s2">    Content text and rivt markup, indented four spaces.</span>
 
 <span class="s2">    """</span><span class="p">)</span>
@@ -561,9 +561,8 @@ need to be overriden. <em>The rv.D API</em> header does not have modification se
 </pre></div>
 </div>
 <p>The first parameter list in the <em>header substring</em> specifies handling of the
-<em>content substring</em>. The second and third parameters, where applicable, specify
-a type and file that is processed by the API method before processing
-any <em>content</em>.</p>
+<em>content substring</em>. Section parameters may be specified in any order or
+ommitted if defaults are acceptable.</p>
 <p><strong>Parameters</strong></p>
 <p>Section parameters may be specified in any order or ommitted if defaults are
 acceptable.</p>
