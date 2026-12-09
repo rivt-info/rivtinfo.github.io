@@ -6,30 +6,9 @@
 
     <hr>
 
-.. _Quick Reference:
-
-**[1]** Reference
---------------------------------------------------------------------- 
-
-.. raw:: html
-
-    <hr>
-
-- :ref:`API Summary <API Summary>` 
-- :ref:`Line Tags <Line Tags Summary>` 
-- :ref:`Block Tags <Block Tags Summary>` 
-- :ref:`Commands <Commands-list>` 
-- :ref:`Assignments <Assignment Summary>` 
-- :ref:`Folders <project-folders-summary>` 
-- :ref:`Unit Definitions <unit-definitions>`
-
-.. raw:: html
-
-    <hr>
-
 .. _API Summary:
 
-**[2]** API
+**[1]** API
 --------------------------------------------------------------------- 
 
 .. raw:: html
@@ -110,7 +89,7 @@ The default parameters, when ommitted, are as follows:
 
 .. _Line Tags Summary:
 
-**[3]** Line Tags
+**[2]** Line Tags
 ---------------------------------------------------------------------------
 
 .. raw:: html
@@ -145,7 +124,7 @@ all                     **##** text                               nonprinting co
 
 .. _Block Tags Summary:
 
-**[4]** Block Tags
+**[3]** Block Tags
 ---------------------------------------------------------------------------
 
 .. raw:: html
@@ -174,7 +153,7 @@ all         **_[[END]]**                              :ref:`End block`
 
 .. _Assignment Summary:
 
-**[5]** Assignments
+**[4]** Assignments
 ---------------------------------------------------------------------------
 
 .. raw:: html
@@ -199,7 +178,7 @@ rv.V         a **>** c | unit, decimal, text1, text2 | label                :ref
 
 .. _Commands-list:
 
-**[6]** Commands
+**[5]** Commands
 ---------------------------------------------------------------------------
 
 .. raw:: html
@@ -257,7 +236,7 @@ rv.D        **| ATTACHPDF |** file name | front;back, title                  :re
 
 .. _project-folders-summary:
 
-**[7]** Project Folders
+**[6]** Project Folders
 ---------------------------------------------------------------------
 
 .. raw:: html
@@ -402,7 +381,7 @@ rv.D        **| ATTACHPDF |** file name | front;back, title                  :re
 
 .. _unit-definitions:
 
-**[8]** Unit Definitions
+**[7]** Unit Definitions
 ---------------------------------------------------------------------------
 
 .. code-block:: python
