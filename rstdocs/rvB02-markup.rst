@@ -46,10 +46,10 @@ Assignments are limited to the **Values API** and include:
 
 .. code-block:: bash  
 
-    definitions ==: 
-    assignments <=: 
-    functions :=:*
-    compares <>
+    define | ==: 
+    assign | <=: 
+    function | :=:
+    compare | <, <>, >, <=, >=, ==, !=
 
 :ref:`Commands <command-summary>`
 
