@@ -1,4 +1,4 @@
-**[C.2 | Files ]**
+**C.2 | Files**
 ============================
 
 .. raw:: html
@@ -8,7 +8,7 @@
 
 .. _file-types:
 
-**[C.2]-1** File Types 
+**C.2-1** File Types 
 --------------------------------------------------------------------- 
 
 .. raw:: html
@@ -162,7 +162,7 @@ file* with an added hyphen between "rv" and the docnumber e.g.
 
 .. _public-files:  
 
-**[C.2]-3** Public files
+**C.2-3** Public files
 ----------------------------------------
 
 .. raw:: html
@@ -203,9 +203,19 @@ The public folder may be uploaded to a GitHub repo for public sharing. When
 files are downloaded for reuse the extra hyphens may be removed with a batch
 remove command (e.g. in VSCode).
 
+.. raw:: html
+
+    <hr>
+
 .. rst-class:: center
 
-   **[C.2]-2** Contribute to rivt and rivtlib
+**C.2-4** Contribute to rivt and rivtlib
+----------------------------------------------------
+
+
+.. raw:: html
+
+    <hr>
 
 *rivtlib* can be improved by: 
 

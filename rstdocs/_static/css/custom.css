@@ -247,3 +247,10 @@ html {
     /* Default is ~4rem; adding 6rem–10rem pushes the heading a few lines down */
     scroll-padding-top: calc(var(--pst-header-height) + 8rem) !important;
 }
+
+/* Make all header navigation links bold */
+.bd-header .bd-navbar-elements .nav-link,
+.bd-header .bd-navbar-elements .dropdown-toggle {
+    font-weight: 700 !important;
+    /* Or use 'bold' */
+}

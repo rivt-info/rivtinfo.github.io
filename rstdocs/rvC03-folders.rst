@@ -1,4 +1,4 @@
-**[C.3 | Folders ]**
+**C.3 | Folders**
 ===============================================================================
 
 .. raw:: html
@@ -8,13 +8,12 @@
 
 .. _rivt-folders:
 
-**[C.3]-1**  rivt Folders
+**C.3-1**  rivt Folders
 ------------------------------------------------------------------------------
 
 .. raw:: html
 
     <hr>
-
 
 **Summary of rivt files and folders**
 
@@ -95,7 +94,7 @@ Reports are organized using the folllowing required folders and subfolders:
   
 .. _project-folders:
 
-**[C.3]-2** Project Folders
+**C.3-2** Project Folders
 -------------------------------------------------------------------------------
 
 .. raw:: html
@@ -138,7 +137,7 @@ file* names and prefixes are shown in brackets.
 
 .. _report-folders:
 
-**[C.3]-3**  Report Folders
+**C.3-3**  Report Folders
 -------------------------------------------------------
 
 .. raw:: html
@@ -168,7 +167,7 @@ similar folder. rivt-folder examples can be downloaded at
 
 .. _book-folder:
 
-**[C.3]-4** Handbook Folders
+**C.3-4** Handbook Folders
 ----------------------------------------------------------
 
 .. raw:: html
@@ -238,7 +237,7 @@ steps. To insert a *rivtbook subdivision* into a *rivt doc or report*:
 
 .. _complete-folders:
 
-**[C.3]-5** Complete Structure
+**C.3-5** Complete Structure
 ---------------------------------------------------------------------
 
 .. raw:: html

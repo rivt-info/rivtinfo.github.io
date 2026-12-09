@@ -1,4 +1,4 @@
-**[ C.1 | Publish ]**
+**C.1 | Publish**
 ======================
 
 
@@ -9,7 +9,7 @@
 
 .. _rivt-publish:
 
-**[C.1]-1** Docs
+**C.1-1** Docs
 -------------------------------------------------------------------------------
 
 .. raw:: html
@@ -105,7 +105,7 @@ METADA block in the *rv.D()* API. An example is shown below.
 .. _rivt-report:
 
 
-**[C.1]-2** Report
+**C.1-2** Report
 -------------------------------------------------------------------------------
 
 .. raw:: html
@@ -146,11 +146,11 @@ the corresponding *doc numbers* in a report would be:
 .. raw:: html
 
     <hr>
-    
+
 .. _report-script:
 
 
-**[C.1]-3** rivt-report.py
+**C.1-3** rivt-report.py
 ----------------------------------------------------------
 
 .. raw:: html
@@ -244,7 +244,7 @@ An example rivt-report.py script is shown below.
 
     <hr>
 
-**[C.1]-4** HTML and PDF Config (.py)
+**C.1-4** HTML - PDF Config
 --------------------------------------------------------------------- 
 
 .. raw:: html
@@ -410,7 +410,7 @@ The *conf.py* configuration file contains default configuration settings for
     <hr>
 
 
-**[C.1]-5** PDF Style File (.yaml)
+**C.1-5** PDF Style File (.yaml)
 --------------------------------------------------------------------- 
 
 .. raw:: html
