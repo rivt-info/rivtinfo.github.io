@@ -22,7 +22,7 @@ scoped to the API methods. They are summarized in the following sections.
     A :term:`line tag` formats a line of text and is denoted with a single letter
     in or at the end of the line, depending on the tag.
 
-    .. code-block:: bash  
+    .. code-block:: text  
     
         _[LETTER]
     
@@ -32,7 +32,7 @@ scoped to the API methods. They are summarized in the following sections.
 A :term:`block tag` formats a block of text that begins with
 the tag name and terminates with an end tag.
 
-.. code-block:: bash  
+.. code-block:: text  
 
     _[[TAGNAME]] 
     
@@ -44,7 +44,7 @@ the tag name and terminates with an end tag.
 
 Assignments are limited to the **Values API** and include: 
 
-.. code-block:: bash  
+.. code-block:: text 
 
     define | ==: 
     assign | <=: 
@@ -57,7 +57,7 @@ Commands read, write and manipulate files. They start in the first column
 with a vertical bar ( | ) followed by the command name, file path, and
 parameters.
 
-.. code-block:: bash  
+.. code-block:: text  
     
     | COMMAND | relative path | parameters
 

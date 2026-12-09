@@ -410,33 +410,33 @@ scoped to the API methods. They are summarized in the following sections.</p>
 <blockquote>
 <div><p>A <a class="reference internal" href="rvE02-terms.html#term-line-tag"><span class="xref std std-term">line tag</span></a> formats a line of text and is denoted with a single letter
 in or at the end of the line, depending on the tag.</p>
-<div class="highlight-bash notranslate"><div class="highlight"><pre><span></span>_<span class="o">[</span>LETTER<span class="o">]</span>
+<div class="highlight-text notranslate"><div class="highlight"><pre><span></span>_[LETTER]
 </pre></div>
 </div>
 </div></blockquote>
 <p><a class="reference internal" href="rvB04-blocktags.html#block-summary"><span class="std std-ref">Block Tags</span></a></p>
 <p>A <a class="reference internal" href="rvE02-terms.html#term-block-tag"><span class="xref std std-term">block tag</span></a> formats a block of text that begins with
 the tag name and terminates with an end tag.</p>
-<div class="highlight-bash notranslate"><div class="highlight"><pre><span></span>_<span class="o">[[</span>TAGNAME<span class="o">]]</span>
+<div class="highlight-text notranslate"><div class="highlight"><pre><span></span>_[[TAGNAME]]
 
-block<span class="w"> </span>text
+block text
 
-_<span class="o">[[</span>END<span class="o">]]</span>
+_[[END]]
 </pre></div>
 </div>
 <p><a class="reference internal" href="rvB05-assigntags.html#assign-summary"><span class="std std-ref">Assignment Tags</span></a></p>
 <p>Assignments are limited to the <strong>Values API</strong> and include:</p>
-<div class="highlight-bash notranslate"><div class="highlight"><pre><span></span>define<span class="w"> </span><span class="p">|</span><span class="w"> </span><span class="o">==</span>:
-assign<span class="w"> </span><span class="p">|</span><span class="w"> </span>&lt;<span class="o">=</span>:
-<span class="k">function</span><span class="w"> </span><span class="p">|</span><span class="w"> </span>:<span class="o">=</span>:
-compare<span class="w"> </span><span class="p">|</span><span class="w"> </span>&lt;,<span class="w"> </span>&lt;&gt;,<span class="w"> </span>&gt;,<span class="w"> </span>&lt;<span class="o">=</span>,<span class="w"> </span>&gt;<span class="o">=</span>,<span class="w"> </span><span class="o">==</span>,<span class="w"> </span>!<span class="o">=</span>
+<div class="highlight-text notranslate"><div class="highlight"><pre><span></span>define | ==:
+assign | &lt;=:
+function | :=:
+compare | &lt;, &lt;&gt;, &gt;, &lt;=, &gt;=, ==, !=
 </pre></div>
 </div>
 <p><a class="reference internal" href="rvB06-commands.html#command-summary"><span class="std std-ref">Commands</span></a></p>
 <p>Commands read, write and manipulate files. They start in the first column
 with a vertical bar ( | ) followed by the command name, file path, and
 parameters.</p>
-<div class="highlight-bash notranslate"><div class="highlight"><pre><span></span><span class="p">|</span><span class="w"> </span>COMMAND<span class="w"> </span><span class="p">|</span><span class="w"> </span>relative<span class="w"> </span>path<span class="w"> </span><span class="p">|</span><span class="w"> </span>parameters
+<div class="highlight-text notranslate"><div class="highlight"><pre><span></span>| COMMAND | relative path | parameters
 </pre></div>
 </div>
 <p>File paths are specified relative to the <em>rivt root folder</em>. Path aliases
