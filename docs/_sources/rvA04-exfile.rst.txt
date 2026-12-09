@@ -1,5 +1,5 @@
-**A.4 |** rivt Example File
-=============================
+**[ A.4 | rivt Example File ]**
+=================================
 
 
 .. raw:: html
@@ -8,7 +8,7 @@
 
 .. _example-file:
 
-**[1]** Example File
+**[A.4]-1** Example File
 --------------------------------------------------------------------------------
 
 .. raw:: html
@@ -22,26 +22,21 @@
     #! python3
     """ This is a rivt doc example used in the tutorial at https://www.rivt.info. 
 
-    This example illustrates: 
+    This example illustrates:
 
-        rivtlib markup
-
-        - multiple API sections
-        - footnotes
-        - inline comments
+        - API sections
+        - Footnotes
+        - Inline comments
         - Url links
+        - Formatting tags
         - Variable definitions
         - Table blocks and commands
         - Value table command
-        - Metadata and layout block
-        - Python function assignment
+        - Function assignment
         - Image command
+        - Metadata and layout block
         - Publish command
-
-        VSCode / Python features
-        - cell labels
-        - docstrings
-        - extension modules    
+        - Section cell labels 
 
     """
 

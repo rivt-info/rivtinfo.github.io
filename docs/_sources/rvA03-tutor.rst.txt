@@ -1,4 +1,4 @@
-**A.3 |** Tutorial
+**[ A.3 | Tutorial ]**
 =========================
 
 
@@ -8,7 +8,7 @@
 
 .. _rivt-tutor:
 
-**[1]** Tutorial - Example 1
+**[A.3]-1** Tutorial - Example 1
 -----------------------------------------------
 
 .. raw:: html

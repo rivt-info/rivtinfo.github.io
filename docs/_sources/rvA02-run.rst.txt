@@ -1,4 +1,4 @@
-**A.2 |** Run rivt
+**[ A.2 | Run rivt ]**
 =========================
 
 
@@ -8,7 +8,7 @@
 
 .. _run-rivt:
 
-**[1]** Summary
+**[A.2]-1** Summary
 --------------------------------------------------------------------------------
 
 .. raw:: html
@@ -45,7 +45,7 @@ downloaded for local use
 
     <hr>
 
-**[2]** rivt file Anatomy 
+**[A.2]-2** rivt file Anatomy 
 -----------------------------------------------
  
 
@@ -114,7 +114,7 @@ creating a rivt file and compiling it to a doc.
 
 .. _download-rivt:
 
-**[3]** Download
+**[A.2]-3** Download
 --------------------------------------------------------------------------------
 
 .. raw:: html

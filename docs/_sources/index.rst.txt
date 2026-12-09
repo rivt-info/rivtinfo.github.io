@@ -51,10 +51,8 @@ Home
 
 
 
-.. _rivt: https://github.com/rivt-info/rivtStudio/releases/latest
-.. _rivtlib.py: https://pypi.org/project/rivtlib
-.. _rivtlib source: https://pypi.org/project/rivtlib/
-.. _zip file: https://github.com/rivt-info/rivtStudio/releases/latest
+.. _rivtlib: https://pypi.org/project/rivtlib
+.. _rivtlib source: https://github.com/rivtlib-dev/rivtlib/
 .. _Miniconda: https://www.anaconda.com/docs/getting-started/concepts/anaconda-or-miniconda#miniconda
 .. _VSCodium: https://vscodium.com/
 .. _openModels: https://openmodels.engineering
@@ -72,11 +70,10 @@ Home
 **rivt** is a a standalone desktop program for writing and sharing engineering
 documents and their sources. Similar to `Matlab`_ and `MathCad`_ it processes
 text, images, tables, equations and functions into formatted output. **rivt**
-processes a **rivt file** (.py) and its related sources. The output is a
-formatted text, PDF or HTML document (**doc**). **rivt Reports** are organized
-collections of **rivt docs**. This user manual is an example of an **HTML
-report**. Examples of **rivt files**, **docs** and **reports** are :ref:`here
-<rivt-tutor>`.
+processes a **rivt file** (.py) and outputs a text, PDF or HTML
+document (**doc**). **rivt Reports** are organized collections of **rivt
+docs**. This user manual is an example of an **HTML report**. Examples of
+**rivt files**, **docs** and **reports** are :ref:`here <rivt-tutor>`.
 
 **rivt** is distributed as an open source, cross-platform, portable zip file.
 
@@ -106,7 +103,7 @@ details on open source licenses.
    +----------------------------------------+----------------------------------------------------+
    |    distribution                        |               description                          |
    +----------------------------------------+----------------------------------------------------+
-   | |rivtdev_logo| |spaces| `rivtlib.py`_  |    Python library, similar to `Matlab runtime`_    |
+   | |rivtdev_logo| |spaces| `rivtlib`_     |    Python package, similar to `Matlab runtime`_    |
    +----------------------------------------+----------------------------------------------------+
    | |conda_logo| |spaces| `Miniconda`_     |    Python distribution with engineering libraries  |
    +----------------------------------------+----------------------------------------------------+

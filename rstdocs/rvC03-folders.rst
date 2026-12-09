@@ -1,10 +1,20 @@
-**C.3 |** Folders
+**[C.3 | Folders ]**
 ===============================================================================
+
+.. raw:: html
+
+    <hr>
+
 
 .. _rivt-folders:
 
-**[1]**  rivt Folders
+**[C.3]-1**  rivt Folders
 ------------------------------------------------------------------------------
+
+.. raw:: html
+
+    <hr>
+
 
 **Summary of rivt files and folders**
 
@@ -77,11 +87,21 @@ Reports are organized using the folllowing required folders and subfolders:
         Intermediate restructured text files written by *rivtlib*.
 
 
+
+.. raw:: html
+
+    <hr>
+
   
 .. _project-folders:
 
-**[2]** Project Folders
+**[C.3]-2** Project Folders
 -------------------------------------------------------------------------------
+
+.. raw:: html
+
+    <hr>
+
 
 A typical :term:`project folder` structure is shown below. The required *rivt
 file* names and prefixes are shown in brackets. 
@@ -111,10 +131,20 @@ file* names and prefixes are shown in brackets.
                 ├── [bk2-]chapter name/       chapter folder 
                 └── [bk3-]chapter name/       chapter folder
 
+.. raw:: html
+
+    <hr>
+
+
 .. _report-folders:
 
-**[3]**  Report Folders
+**[C.3]-3**  Report Folders
 -------------------------------------------------------
+
+.. raw:: html
+
+    <hr>
+
 
 A typical :term:`report folder` structure is shown below. The required 
 *rivt file* names and prefixes are shown in brackets.  For the
@@ -131,12 +161,20 @@ A new report folder is typically started by copying and editing a
 similar folder. rivt-folder examples can be downloaded at 
 `Google Drive <https://drive.google.com/drive/folders/1hwVOs0CVJqdZlTieV_Lt5bICbd3ywzWj?dmr=1&ec=wgc-drive-%5Bmodule%5D-goto>`__.
 
----------------------------------    
+
+.. raw:: html
+
+    <hr>
 
 .. _book-folder:
 
-**[4]** Handbook Folders
+**[C.3]-4** Handbook Folders
 ----------------------------------------------------------
+
+.. raw:: html
+
+    <hr>
+
 
 A :term:`handbook` collects *rivt files* sharing a common theme under a folder
 structure that allows direct copy and paste into *rivt docs* and *reports*. 
@@ -194,12 +232,19 @@ steps. To insert a *rivtbook subdivision* into a *rivt doc or report*:
    report, where further edits can be made.
 
 
------------------------------------------
+.. raw:: html
+
+    <hr>
 
 .. _complete-folders:
 
-**[5]** Complete Structure
+**[C.3]-5** Complete Structure
 ---------------------------------------------------------------------
+
+.. raw:: html
+
+    <hr>
+
 
 .. code-block:: bash
 
@@ -223,31 +268,33 @@ steps. To insert a *rivtbook subdivision* into a *rivt doc or report*:
             ├── [rvsrc]/                      author provided files and folders        
                 ├── [data]/                        tables    
                     ├── conc-vals.txt 
-                    └── steel-vals.csv    
-                ├── [img]/                         images              
+                    └── steel-vals.csv
+                ├── [file]/                       files
+                    ├── beam1.pdf    
+                    └── text.txt      
+                ├── [image]/                       images              
                     ├── doc1.pdf   
                     ├── favicon.png    
                     ├── covlogo1.png    
                     ├── runlogo1.png
                     ├── fig1.png
                     └── fig2.jpg                   
-                ├── [scripts]/                     scripts
+                └── [script]/                     scripts
+                    ├── opensees.sh  
                     ├── beam1.py    
-                    └── text.rst                                                                
-                ├── tools/                         OS shell commands               
-                    └── opensees.sh                                          
+                    └── text.rst                                                        
             ├── [_rvstor]/                     rivt-generated source files
-                ├── [values]/                        value files
+                ├── [data]/                        value files
                     ├── v101-1.csv
                     └── v102-3.csv
-                ├── [logs]/                        log files
-                    ├── rv101-log.txt
-                    └── rv102-log.txt
-                ├── [output]/                      rv.r output
+                ├── [image]/                         image files
                     ├── rv202-5d.txt  
                     ├── rv103-4t.txt                         
                     └── rv301-2r.txt               
-                └── [temp]/                         temp files
+                ├── [log]/                        log files
+                    ├── rv101-log.txt
+                    └── rv102-log.txt
+                └── [temp]/                        temp files
                     └── rv101-label3.tex       
             ├── [_published]/                  rivt-published docs and reports
                 ├── [docs]/                        html docs

@@ -1,16 +1,14 @@
 **[ A.1 | Start ]**
 ================================================================================
 
-
 .. raw:: html
 
     <hr>
 
-
 .. _rivt-overview:
 
 
-**[1]** Overview
+**[A.1]-1** Overview
 -------------------------------------------------------------------------------- 
 
 .. raw:: html
@@ -41,9 +39,9 @@ files through any cloud storage service. Examples are available at
 `openmodels.info <https://www.openmodels.info>` and on 
 :ref:`GitHub <search-interface>`.
 
-The tutorial :ref:`here <rivt-tutor>` provides an example of a 
-:ref:`rivt file <example-file>` and its associated :ref:`text <text-doc>`, 
-:ref:`PDF <pdf-doc>`, and :ref:`HTML <html-doc>` docs. 
+A :ref:`tutorial <rivt-tutor>` provides an example :ref:`rivt file <example-file>` 
+with associated :ref:`text <text-doc>`, :ref:`PDF <pdf-doc>`, 
+and :ref:`HTML <html-doc>` docs. 
 
 .. note::
 
@@ -58,7 +56,7 @@ The tutorial :ref:`here <rivt-tutor>` provides an example of a
 
 .. _rvmotivation:
  
-**[2]** Motivation
+**[A.1]-2** Motivation
 -------------------------------------------------------------------------------- 
 
 .. raw:: html
