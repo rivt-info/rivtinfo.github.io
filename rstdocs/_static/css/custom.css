@@ -196,29 +196,29 @@ table.v-align-middle th {
 .bd-article div[class*="highlight-"] {
     margin-bottom: 1.5rem !important;
     margin-block-end: 1.0rem !important;
+}
 
+/* 6. Admonitions (Note, Warning, Tip, etc.): prevent inner stacking and match 1rem bottom spacing */
+.bd-article .admonition> :last-child {
+    margin-bottom: 0 !important;
+}
 
-    /* 6. Admonitions (Note, Warning, Tip, etc.): prevent inner stacking and match 1rem bottom spacing */
-    .bd-article .admonition> :last-child {
-        margin-bottom: 0 !important;
-    }
+.bd-article .admonition {
+    margin-bottom: 1.0rem !important;
+    margin-block-end: 1.0rem !important;
+}
 
-    .bd-article .admonition {
-        margin-bottom: 1.0rem !important;
-        margin-block-end: 1.0rem !important;
-    }
+/* 7. Footnotes: prevent inner paragraph/table stacking and match 1rem bottom spacing */
+.bd-article aside.footnote> :last-child,
+.bd-article aside.footnote dd> :last-child,
+.bd-article dl.footnote>dd> :last-child,
+.bd-article table.footnote td> :last-child {
+    margin-bottom: 0 !important;
+}
 
-    /* 7. Footnotes: prevent inner paragraph/table stacking and match 1rem bottom spacing */
-    .bd-article aside.footnote> :last-child,
-    .bd-article aside.footnote dd> :last-child,
-    .bd-article dl.footnote>dd> :last-child,
-    .bd-article table.footnote td> :last-child {
-        margin-bottom: 0 !important;
-    }
-
-    .bd-article aside.footnote,
-    .bd-article dl.footnote,
-    .bd-article table.footnote {
-        margin-bottom: 1.0rem !important;
-        margin-block-end: 1.0rem !important;
-    }
+.bd-article aside.footnote,
+.bd-article dl.footnote,
+.bd-article table.footnote {
+    margin-bottom: 1.0rem !important;
+    margin-block-end: 1.0rem !important;
+}

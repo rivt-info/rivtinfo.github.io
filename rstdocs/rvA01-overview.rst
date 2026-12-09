@@ -39,7 +39,7 @@ files through any cloud storage service. Examples are available at
 `openmodels.info <https://www.openmodels.info>` and on 
 :ref:`GitHub <search-interface>`.
 
-The tutorial :ref:`here <rivt-tutor>` provides examples of a 
+The tutorial :ref:`here <rivt-tutor>` provides an example of a 
 :ref:`rivt file <example-file>` and its associated :ref:`text <text-doc>`, 
 :ref:`PDF <pdf-doc>`, and :ref:`HTML <html-doc>` docs. 
 
