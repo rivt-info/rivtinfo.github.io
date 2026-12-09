@@ -95,8 +95,6 @@ indented 4 spaces for readability and section folding. See :ref:`here
 **rv.S** and **rv.X** can be used for debugging.
 
 
-
-
 .. _rivt-settings:
 
 .. raw:: html

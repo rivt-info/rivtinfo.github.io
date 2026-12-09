@@ -169,3 +169,14 @@ table.v-align-middle th {
     margin-top: 1rem !important;
     margin-block-start: 1rem !important;
 }
+
+/* Match list bottom margin to standard paragraph spacing */
+.bd-article ul,
+.bd-article ol {
+    margin-bottom: 1rem !important;
+}
+
+/* Prevent the last paragraph inside a bullet item from doubling the bottom margin */
+.bd-article li>p:last-child {
+    margin-bottom: 0 !important;
+}
