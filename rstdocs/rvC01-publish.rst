@@ -3,9 +3,16 @@
 
 .. _rivt-publish:
 
+.. raw:: html
+
+    <hr>
+
 **[1]** Docs
 -------------------------------------------------------------------------------
 
+.. raw:: html
+
+    <hr>
 
 .. image:: _static/img/process2.png
     :class: dark-light
@@ -87,14 +94,19 @@ METADA block in the *rv.D()* API. An example is shown below.
     _[[END]]    
     """)
 
-----------------------------------------------------
-
 
 .. _rivt-report:
+
+.. raw:: html
+
+    <hr>
 
 **[2]** Report
 -------------------------------------------------------------------------------
 
+.. raw:: html
+
+    <hr>
 
 A *rivt report* is assembled using a :ref:`Python script <report-script>` and
 *rivt file numbers*. The file numbers organize reports into divisions and
@@ -125,14 +137,21 @@ the corresponding *doc numbers* in a report would be:
 - 1.5 (division 1, subdivision 5)
 - 2.12 (division 2, subdivision 12)
 
-----------------------------------------
-
 
 
 .. _report-script:
 
+.. raw:: html
+
+    <hr>
+
+
 **[3]** rivt-report.py
 ----------------------------------------------------------
+
+.. raw:: html
+
+    <hr>
 
 The Python *report script* includes settings that specify assembly parameters
 and override defaults. These include:
@@ -216,12 +235,17 @@ An example rivt-report.py script is shown below.
         else:
             # Loads the module for the very first time
             __import__(module_name)
-    
-------------------------------------------------
 
+.. raw:: html
+
+    <hr>
 
 **[4]** HTML and PDF Config (.py)
 --------------------------------------------------------------------- 
+
+.. raw:: html
+
+    <hr>
 
 The *conf.py* configuration file contains default configuration settings for 
 *rivt docs* and reports. A typical *conf.py* file looks like this:
@@ -377,12 +401,18 @@ The *conf.py* configuration file contains default configuration settings for
     pdf_smartquotes = 0
 
 
-----------------------------------
+.. raw:: html
+
+    <hr>
 
 
 **[5]** PDF Style File (.yaml)
 --------------------------------------------------------------------- 
 
+.. raw:: html
+
+    <hr>
+    
 The *rivtstyle.yaml* file contains default formats for PDF files.
 
  .. code-block:: yaml

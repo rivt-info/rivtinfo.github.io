@@ -396,9 +396,9 @@
                   
   <section id="c-1-publish">
 <h1><strong>| C.1 |</strong> Publish<a class="headerlink" href="#c-1-publish" title="Link to this heading">#</a></h1>
-<section id="docs">
-<span id="rivt-publish"></span><h2><strong>[1]</strong> Docs<a class="headerlink" href="#docs" title="Link to this heading">#</a></h2>
-<a class="dark-light reference internal image-reference" href="_images/process2.png"><img alt="rivt flow chart" class="align-center dark-light" src="_images/process2.png" style="width: 75%;" />
+<hr><section id="docs">
+<h2><strong>[1]</strong> Docs<a class="headerlink" href="#docs" title="Link to this heading">#</a></h2>
+<hr><a class="dark-light reference internal image-reference" href="_images/process2.png"><img alt="rivt flow chart" class="align-center dark-light" src="_images/process2.png" style="width: 75%;" />
 </a>
 <p class="center"><strong>rivt Doc Processing</strong></p>
 <p>Each <a class="reference internal" href="rvE02-terms.html#term-rivt-file"><span class="xref std std-term">rivt file</span></a> outputs a corresponding <a class="reference internal" href="rvE02-terms.html#term-doc"><span class="xref std std-term">doc</span></a> of the format
@@ -466,11 +466,10 @@ METADA block in the <em>rv.D()</em> API. An example is shown below.</p>
 <span class="s2">"""</span><span class="p">)</span>
 </pre></div>
 </div>
-</section>
-<hr class="docutils" />
+<hr></section>
 <section id="report">
-<span id="rivt-report"></span><h2><strong>[2]</strong> Report<a class="headerlink" href="#report" title="Link to this heading">#</a></h2>
-<p>A <em>rivt report</em> is assembled using a <a class="reference internal" href="#report-script"><span class="std std-ref">Python script</span></a> and
+<h2><strong>[2]</strong> Report<a class="headerlink" href="#report" title="Link to this heading">#</a></h2>
+<hr><p>A <em>rivt report</em> is assembled using a <a class="reference internal" href="#report-script"><span class="std std-ref">Python script</span></a> and
 <em>rivt file numbers</em>. The file numbers organize reports into divisions and
 subdivisions. Each <em>rivt file</em> or <em>doc</em> is a report subdivision. If the <em>rivt
 filenames</em> are:</p>
@@ -493,11 +492,10 @@ rv212-filename.py
 <li><p>1.5 (division 1, subdivision 5)</p></li>
 <li><p>2.12 (division 2, subdivision 12)</p></li>
 </ul>
-</section>
-<hr class="docutils" />
+<hr></section>
 <section id="rivt-report-py">
-<span id="report-script"></span><h2><strong>[3]</strong> rivt-report.py<a class="headerlink" href="#rivt-report-py" title="Link to this heading">#</a></h2>
-<p>The Python <em>report script</em> includes settings that specify assembly parameters
+<h2><strong>[3]</strong> rivt-report.py<a class="headerlink" href="#rivt-report-py" title="Link to this heading">#</a></h2>
+<hr><p>The Python <em>report script</em> includes settings that specify assembly parameters
 and override defaults. These include:</p>
 <ul class="simple">
 <li><p><em>Docs</em> to be included in the report</p></li>
@@ -577,11 +575,10 @@ the <em>report</em> appearance are determined at when generating <em>docs</em>.<
         <span class="nb">__import__</span><span class="p">(</span><span class="n">module_name</span><span class="p">)</span>
 </pre></div>
 </div>
-</section>
-<hr class="docutils" />
+<hr></section>
 <section id="html-and-pdf-config-py">
 <h2><strong>[4]</strong> HTML and PDF Config (.py)<a class="headerlink" href="#html-and-pdf-config-py" title="Link to this heading">#</a></h2>
-<p>The <em>conf.py</em> configuration file contains default configuration settings for
+<hr><p>The <em>conf.py</em> configuration file contains default configuration settings for
 <em>rivt docs</em> and reports. A typical <em>conf.py</em> file looks like this:</p>
 <div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="ch">#! python</span>
 
@@ -732,11 +729,10 @@ the <em>report</em> appearance are determined at when generating <em>docs</em>.<
 <span class="n">pdf_smartquotes</span> <span class="o">=</span> <span class="mi">0</span>
 </pre></div>
 </div>
-</section>
-<hr class="docutils" />
+<hr></section>
 <section id="pdf-style-file-yaml">
 <h2><strong>[5]</strong> PDF Style File (.yaml)<a class="headerlink" href="#pdf-style-file-yaml" title="Link to this heading">#</a></h2>
-<p>The <em>rivtstyle.yaml</em> file contains default formats for PDF files.</p>
+<hr><p>The <em>rivtstyle.yaml</em> file contains default formats for PDF files.</p>
 <blockquote>
 <div><div class="highlight-yaml notranslate"><div class="highlight"><pre><span></span><span class="nt">fontsAlias</span><span class="p">:</span>
 <span class="nt">fontSerif</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">DejaVuSans</span>
