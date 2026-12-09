@@ -1,4 +1,4 @@
-**[C.1 | Publish]**
+**[ C.1 | Publish ]**
 ======================
 
 .. _rivt-publish:
