@@ -1,6 +1,9 @@
 **| A.1 |** Start
 ==============================================
 
+.. raw:: html
+
+    <hr>
 
 .. _rivt-overview:
 
@@ -46,7 +49,10 @@ The tutorial :ref:`here <rivt-tutor>` provides examples of a
 .. [1] *rivt* includes provisions for selectively exporting *rivt file*
     sections to a *public rivt folder* intended for open-source distribution.
 
+.. raw:: html
 
+    <hr>
+    
 .. _rvmotivation:
  
 **[2]** Motivation

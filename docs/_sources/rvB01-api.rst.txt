@@ -1,7 +1,12 @@
 **| B.1 |** R-I-V-T
 =================================  
 
+
 .. _rivt-summary:
+
+.. raw:: html
+
+    <hr>
 
 **[1]** Summary
 -------------------------------------------------------------------------------- 
@@ -55,6 +60,10 @@ designed to be:
 
 .. _rivt-api:
 
+.. raw:: html
+
+    <hr>
+
 **[2]** API
 --------------------------------------------------------------------------------
 
@@ -89,6 +98,10 @@ indented 4 spaces for readability and section folding. See :ref:`here
 
 
 .. _rivt-settings:
+
+.. raw:: html
+
+    <hr>
 
 **[3]** File Structure
 --------------------------------------------------------------------------------
@@ -130,6 +143,10 @@ See :ref:`rivt markup <rivt-markup>` for further details.
 
 
 .. _rivt-header:
+
+.. raw:: html
+
+    <hr>
 
 **[4]** Header String 
 --------------------------------------------------------------------------------
@@ -215,6 +232,10 @@ Note: that section breaks at the *doc* level are specified in the
 
 
 .. _rivt-content:
+
+.. raw:: html
+
+    <hr>
 
 **[5]** Content String
 --------------------------------------------------------------------------------
