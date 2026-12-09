@@ -231,3 +231,14 @@ table.v-align-middle th {
     margin-bottom: 1.0rem !important;
     margin-block-end: 1.0rem !important;
 }
+
+/* Set different highlight background colors for light and dark modes */
+html[data-theme="light"] {
+    --pst-color-target: #d0ebff;
+    /* Example: light blue highlight */
+}
+
+html[data-theme="dark"] {
+    --pst-color-target: #1c4966;
+    /* Example: dark blue highlight */
+}
