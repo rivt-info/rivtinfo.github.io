@@ -8,7 +8,7 @@
 
 .. _Quick Reference:
 
-**[1]** Reference Summary
+**[1]** Reference
 --------------------------------------------------------------------- 
 
 .. raw:: html
@@ -112,6 +112,7 @@ The default parameters, when ommitted, are as follows:
 
 **[3]** Line Tags
 ---------------------------------------------------------------------------
+
 .. raw:: html
 
     <hr>
