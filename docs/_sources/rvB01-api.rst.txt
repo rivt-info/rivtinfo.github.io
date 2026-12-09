@@ -127,9 +127,6 @@ See :ref:`rivt markup <rivt-markup>` for further details.
     # rv set_width = 80; character width of text output (80)
     # rv no_tag = true; false; add an API symbol to the section number (false)
 
-
-.. code-block:: python
-
     # %% My Section Label
     rv._("""My Section Label
     
