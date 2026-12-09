@@ -161,22 +161,31 @@ table.v-align-middle th {
     vertical-align: middle !important;
 }
 
-/* Standardize top spacing for all section headings in PyData */
-.bd-article h1,
-.bd-article h2,
-.bd-article h3,
-.bd-article h4 {
-    margin-top: 1rem !important;
-    margin-block-start: 1rem !important;
-}
-
-/* Match list bottom margin to standard paragraph spacing */
-.bd-article ul,
-.bd-article ol {
-    margin-bottom: 1rem !important;
-}
-
-/* Prevent the last paragraph inside a bullet item from doubling the bottom margin */
-.bd-article li>p:last-child {
+/* 1. Strip bottom margin from whatever ends a section before a raw <hr> */
+.bd-article section:has(+ hr:not(.docutils))> :last-child,
+.bd-article section:has(+ hr:not(.docutils))> :last-child li:last-child,
+.bd-article section:has(+ hr:not(.docutils))> :last-child dl,
+.bd-article section:has(+ hr:not(.docutils))> :last-child dd,
+.bd-article section:has(+ hr:not(.docutils))> :last-child p:last-child {
     margin-bottom: 0 !important;
+    padding-bottom: 0 !important;
+}
+
+/* 2. Set uniform spacing on the top raw <hr> before a section */
+.bd-article hr:not(.docutils):has(+ section) {
+    margin-top: 2rem !important;
+    margin-bottom: 0.4rem !important;
+}
+
+/* 3. Set uniform spacing on the heading and bottom raw <hr> */
+.bd-article hr:not(.docutils)+section>h2,
+.bd-article hr:not(.docutils)+section>h3 {
+    margin-top: 0 !important;
+    margin-bottom: 0.4rem !important;
+}
+
+.bd-article hr:not(.docutils)+section>h2+hr:not(.docutils),
+.bd-article hr:not(.docutils)+section>h3+hr:not(.docutils) {
+    margin-top: 0 !important;
+    margin-bottom: 1rem !important;
 }
