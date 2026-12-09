@@ -161,31 +161,27 @@ table.v-align-middle th {
     vertical-align: middle !important;
 }
 
-/* 1. Strip bottom margin from whatever ends a section before a raw <hr> */
-.bd-article section:has(+ hr:not(.docutils))> :last-child,
-.bd-article section:has(+ hr:not(.docutils))> :last-child li:last-child,
-.bd-article section:has(+ hr:not(.docutils))> :last-child dl,
-.bd-article section:has(+ hr:not(.docutils))> :last-child dd,
-.bd-article section:has(+ hr:not(.docutils))> :last-child p:last-child {
+/* 1. Make bullet/definition lists end with the exact same 1rem space as a normal paragraph */
+.bd-article li>dl,
+.bd-article li>dl>dd,
+.bd-article li>dl>dd>p:last-child {
     margin-bottom: 0 !important;
-    padding-bottom: 0 !important;
 }
 
-/* 2. Set uniform spacing on the top raw <hr> before a section */
-.bd-article hr:not(.docutils):has(+ section) {
-    margin-top: 2rem !important;
-    margin-bottom: 0.4rem !important;
-}
-
-/* 3. Set uniform spacing on the heading and bottom raw <hr> */
-.bd-article hr:not(.docutils)+section>h2,
-.bd-article hr:not(.docutils)+section>h3 {
-    margin-top: 0 !important;
-    margin-bottom: 0.4rem !important;
-}
-
-.bd-article hr:not(.docutils)+section>h2+hr:not(.docutils),
-.bd-article hr:not(.docutils)+section>h3+hr:not(.docutils) {
-    margin-top: 0 !important;
+.bd-article ul {
     margin-bottom: 1rem !important;
+}
+
+/* 2. Set consistent spacing above and below your raw <hr> (leaves --- transitions untouched) */
+.bd-article hr:not(.docutils) {
+    margin-top: 1.5rem !important;
+    margin-bottom: 0.5rem !important;
+}
+
+/* 3. Remove the extra top margin on the heading right after a raw <hr> so the gap doesn't double */
+.bd-article hr:not(.docutils)+section> :first-child,
+.bd-article hr:not(.docutils)+*+section> :first-child {
+    margin-top: 0 !important;
+}
+
 }
